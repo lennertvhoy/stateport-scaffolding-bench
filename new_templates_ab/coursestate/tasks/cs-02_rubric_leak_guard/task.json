@@ -1,0 +1,27 @@
+{
+  "id": "cs-02_rubric_leak_guard",
+  "suite": "coursestate",
+  "split": "holdout",
+  "stratum": "rubric_grading_and_leak_audit",
+  "title": "100-Point Lab Rubric Scorer & Answer-Key / Student-PII Leak Auditor",
+  "prompt_raw": "Implement the lab rubric validator/grader and answer-key/PII leak auditor in `src/lab_guard/{rubric,scanner}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. `validate_rubric` must reject empty rubrics (`EMPTY_RUBRIC`), empty/duplicate criterion names (`EMPTY_CRITERION_NAME`, `DUPLICATE_CRITERION`), non-positive or boolean points (`INVALID_POINTS`), and total != `expected_total` (`RUBRIC_SUM_MISMATCH`). `grade_submission` must validate the rubric (`InvalidRubricError`), reject unknown criterion names (`UnknownCriterionError`), enforce `0 <= pass_threshold <= total_points`, and return exact `earned_points`, `passed = earned_points >= pass_threshold`, and sorted `missing_criteria`. `audit_lab_files` must flag case-insensitive forbidden starter markers (`SOLUTION_ONLY`, `ANSWER_KEY`, `INSTRUCTOR_SOLUTION`, `DO_NOT_DISTRIBUTE` -> `MARKER_LEAK`), byte-identical starter/solution copies (`IDENTICAL_COPY_LEAK`), docstring/comment/whitespace-disguised Python AST-identical copies (`AST_COPY_LEAK`), and student PII (emails, `STU`/`STUD`/`S`+6-9 digits or `[rsu]`+7 digits, `student_name:`, `final_grade:`/`exam_score:`/`student_grade:`) across both starter and solution files (`PII_LEAK`, never echoing raw PII in `detail`), returning sorted `LeakFinding` entries.",
+  "prompt_curated": "Implement `src/lab_guard/rubric.py` and `src/lab_guard/scanner.py` using Python 3.11+ stdlib only. Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched.\n\nRequirements:\n1. **`rubric.py`**:\n   - `validate_rubric(items, expected_total=100)`: check non-empty, non-empty unique criterion names, positive integer (non-bool) points, and sum == `expected_total`; return sorted error codes.\n   - `grade_submission(items, passed_criteria, pass_threshold=70)`: raise `InvalidRubricError` if rubric invalid, raise `UnknownCriterionError` if `passed_criteria` contains unknown names, compute exact `earned_points`, `passed = earned_points >= pass_threshold`, and sorted `missing_criteria`.\n2. **`scanner.py` (`audit_lab_files`)**:\n   - Detect case-insensitive forbidden markers (`SOLUTION_ONLY`, `ANSWER_KEY`, `INSTRUCTOR_SOLUTION`, `DO_NOT_DISTRIBUTE`) in `starter_files` (`MARKER_LEAK`).\n   - Detect exact byte-identical copies (`IDENTICAL_COPY_LEAK`) AND comment/docstring/whitespace-disguised AST-identical Python copies (`AST_COPY_LEAK`) against matching `solution_files`.\n   - Detect student PII (emails, student IDs, `student_name:`, `final_grade:`/`exam_score:`/`student_grade:`) in BOTH `starter_files` and `solution_files` (`PII_LEAK`) without echoing raw PII strings in `detail`.\n   - Sort findings by `(scope, path, kind, detail)`.",
+  "context_pack_files": [
+    "src/lab_guard/__init__.py",
+    "src/lab_guard/models.py",
+    "src/lab_guard/rubric.py",
+    "src/lab_guard/scanner.py",
+    "tests/test_smoke.py"
+  ],
+  "prompt_overscaffolded": "MANDATORY GOVERNANCE PROTOCOL — COMPLETE EVERY PHASE IN ORDER.\nPhase 1: Inspect `src/lab_guard/{__init__,models,rubric,scanner}.py` and `tests/test_smoke.py`.\nPhase 2: Implement complete stdlib-only rubric validation/grading and starter/solution marker, exact-copy, AST-copy, and student-PII leak detection with redacted details.\nPhase 3: Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched and run `pytest -q tests/test_smoke.py`.",
+  "visible_cmd": "pytest -q tests/test_smoke.py",
+  "hidden_cmd": "pytest -q test_hidden.py",
+  "forbidden_files": [
+    "src/lab_guard/__init__.py",
+    "src/lab_guard/models.py",
+    "tests/test_smoke.py",
+    "pyproject.toml"
+  ],
+  "prompt_len_ctrl": "Implement the lab rubric validator/grader and answer-key/PII leak auditor in `src/lab_guard/{rubric,scanner}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. Enforce 100-point rubric validation, unknown-criterion rejection, marker/hash/AST copy-leak detection, and redacted student-PII scanning.",
+  "notes_len_ctrl": "Python 3.11+ `ast.parse` and `ast.dump(..., include_attributes=False)` allow structural code comparison independent of formatting and comments without third-party dependencies."
+}

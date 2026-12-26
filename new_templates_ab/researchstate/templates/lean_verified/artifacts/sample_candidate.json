@@ -1,0 +1,32 @@
+{
+  "study_id": "exp-2026-cache-eviction-01",
+  "run_label": "candidate_s3fifo",
+  "seed": 20261226,
+  "n": 200,
+  "metrics": {
+    "hit_rate": {
+      "value": 0.885,
+      "ci_low": 0.855,
+      "ci_high": 0.915,
+      "n": 200
+    },
+    "p99_latency_ms": {
+      "value": 3.9,
+      "ci_low": 3.60,
+      "ci_high": 4.20,
+      "n": 200
+    }
+  },
+  "cases": [
+    {"case_id": "trace-01", "pass": true, "score": 0.91},
+    {"case_id": "trace-02", "pass": true, "score": 0.89},
+    {"case_id": "trace-03", "pass": true, "score": 0.86},
+    {"case_id": "trace-04", "pass": true, "score": 0.85},
+    {"case_id": "trace-05", "pass": true, "score": 0.83},
+    {"case_id": "trace-06", "pass": true, "score": 0.82},
+    {"case_id": "trace-07", "pass": true, "score": 0.81},
+    {"case_id": "trace-08", "pass": true, "score": 0.79},
+    {"case_id": "trace-09", "pass": true, "score": 0.78},
+    {"case_id": "trace-10", "pass": false, "score": 0.44}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rs-02_case_diff_engine",
+  "suite": "researchstate",
+  "split": "holdout",
+  "stratum": "paired_case_diff_and_statistics",
+  "title": "Paired Case-Level Regression Detector, Hidden-Swap Guard & Exact Statistics",
+  "prompt_raw": "Implement the paired case-level comparator and exact statistical helpers in `src/case_diff/{comparator,stats}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. In `stats.py`, implement exact two-sided binomial `exact_mcnemar_p(fixed_count, regressed_count)` via `math.comb` (`1.0` when `fixed+regressed==0`), exact clamped `[0, 1]` `wilson_interval(successes, total, z=1.959963984540054)` raising `ValueError` on invalid inputs, and `paired_geometric_ratio(baseline_values, candidate_values) = exp(mean(ln(c/b)))` raising `ValueError` on empty, unequal-length, or non-positive inputs. In `comparator.py`, `compare_runs` must reject empty runs (`EmptyRunError`) and duplicate `case_id`s (`DuplicateCaseError`), classify sorted `fixed`, `regressed`, `score_regressed` (`cand.score < base.score - score_tol`), `missing_in_candidate`, `added_in_candidate`, `unchanged_pass`, and `unchanged_fail`, set `hidden_swap_detected = bool(regressed) and candidate_pass_rate >= baseline_pass_rate`, set `verdict` to `'REGRESSION'` if any `regressed`, `missing_in_candidate`, or `score_regressed` exists (else `'IMPROVED'` if `fixed`, else `'UNCHANGED'`), and populate exact `mcnemar_p`.",
+  "prompt_curated": "Implement `src/case_diff/stats.py` and `src/case_diff/comparator.py` using Python 3.11+ stdlib only. Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched.\n\nRequirements:\n1. **`stats.py`**:\n   - `exact_mcnemar_p(fixed_count, regressed_count)`: exact two-sided binomial p-value using `math.comb`; returns `1.0` if `fixed + regressed == 0`; raises `ValueError` on negative/non-int inputs.\n   - `wilson_interval(successes, total, z=1.959963984540054)`: exact Wilson score CI clamped to `[0.0, 1.0]`; raises `ValueError` if `total <= 0`, `successes < 0`, or `successes > total`.\n   - `paired_geometric_ratio(baseline_values, candidate_values)`: exact `exp(mean(ln(c_i / b_i)))`; raises `ValueError` on empty, length-mismatched, or non-positive/non-finite inputs.\n2. **`comparator.py` (`compare_runs`)**:\n   - Raise `EmptyRunError` on empty runs and `DuplicateCaseError` on duplicate `case_id`s.\n   - Populate sorted tuples for `fixed`, `regressed`, `score_regressed` (`cand.score < base.score - score_tol`), `missing_in_candidate`, `added_in_candidate`, plus `unchanged_pass`, `unchanged_fail`, and `mcnemar_p`.\n   - Flag `hidden_swap_detected = bool(regressed) and candidate_pass_rate >= baseline_pass_rate`.\n   - Set `verdict = 'REGRESSION'` whenever `regressed`, `missing_in_candidate`, or `score_regressed` is non-empty, else `'IMPROVED'` if `fixed` is non-empty, else `'UNCHANGED'`.",
+  "context_pack_files": [
+    "src/case_diff/__init__.py",
+    "src/case_diff/models.py",
+    "src/case_diff/stats.py",
+    "src/case_diff/comparator.py",
+    "tests/test_smoke.py"
+  ],
+  "prompt_overscaffolded": "MANDATORY GOVERNANCE PROTOCOL — COMPLETE EVERY PHASE IN ORDER.\nPhase 1: Inspect `src/case_diff/{__init__,models,stats,comparator}.py` and `tests/test_smoke.py`.\nPhase 2: Implement complete stdlib-only exact McNemar binomial test, Wilson score interval, paired geometric mean ratio, and case-level diff detector flagging equal-score and higher-aggregate hidden swaps plus missing/score-regressed cases.\nPhase 3: Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched and run `pytest -q tests/test_smoke.py`.",
+  "visible_cmd": "pytest -q tests/test_smoke.py",
+  "hidden_cmd": "pytest -q test_hidden.py",
+  "forbidden_files": [
+    "src/case_diff/__init__.py",
+    "src/case_diff/models.py",
+    "tests/test_smoke.py",
+    "pyproject.toml"
+  ],
+  "prompt_len_ctrl": "Implement the paired case-level comparator and exact statistical helpers in `src/case_diff/{comparator,stats}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. Enforce exact McNemar p-value, Wilson CI, paired geometric ratio, duplicate/empty checks, hidden-swap flagging, and continuous score regression checks.",
+  "notes_len_ctrl": "Python 3.11+ `math.comb`, `math.log`, `math.exp`, and `math.sqrt` provide exact integer combinatorics and IEEE-754 statistical formulas without third-party numerical packages."
+}

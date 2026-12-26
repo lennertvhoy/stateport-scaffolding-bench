@@ -1,0 +1,23 @@
+schema_version: 1
+study_id: exp-2026-cache-eviction-01
+title: Deterministic LRU vs S3-FIFO Hit-Rate Comparison
+status: locked
+random_seed: 20261226
+sample_size_target: 200
+primary_metrics:
+- hit_rate
+- p99_latency_ms
+hypotheses:
+- id: H1
+  statement: S3-FIFO achieves higher hit_rate than LRU on mixed scan-heavy traces.
+  direction: greater
+  min_effect_size: 0.02
+- id: H2
+  statement: S3-FIFO p99_latency_ms does not exceed LRU p99_latency_ms by more than
+    0.25 ms.
+  direction: less_or_equal
+  min_effect_size: 0.25
+exclusion_rules:
+- Exclude traces truncated before 1000 requests due to I/O abort.
+- Exclude runs with mismatched seed or incomplete case_id set.
+lock_sha256: e2db2a2fc7520fe9f6e485d6579d297234b56d691e7a71fd193314fafe0c98f4

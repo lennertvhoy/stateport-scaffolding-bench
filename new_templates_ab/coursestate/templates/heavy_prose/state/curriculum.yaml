@@ -1,0 +1,26 @@
+schema_version: 1
+course_title: "Applied Network Diagnostics Workshop"
+target_audience: "Second-year IT students and junior systems administrators"
+total_session_minutes: 180
+buffer_minutes: 15
+modules:
+  - id: mod-01-cidr
+    title: "IPv4 CIDR Notation and Subnet Boundaries"
+    duration_minutes: 45
+    prerequisites: []
+    lab_id: lab01_subnet_check
+
+  - id: mod-02-routing
+    title: "Routing Tables and Longest-Prefix Match"
+    duration_minutes: 60
+    prerequisites:
+      - mod-01-cidr
+    lab_id: null
+
+  - id: mod-03-triage
+    title: "Guided Packet Triage Lab"
+    duration_minutes: 55
+    prerequisites:
+      - mod-01-cidr
+      - mod-02-routing
+    lab_id: null

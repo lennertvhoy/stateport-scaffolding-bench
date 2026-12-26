@@ -1,0 +1,27 @@
+{
+  "id": "cs-01_curriculum_planner",
+  "suite": "coursestate",
+  "split": "train",
+  "stratum": "curriculum_dag_and_timing_budget",
+  "title": "Deterministic Course Prerequisite DAG & Timing-Budget Planner",
+  "prompt_raw": "Implement the deterministic course prerequisite DAG solver and timing-budget planner in `src/course_plan/{dag,scheduler}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. `topological_order` must reject duplicate module IDs (`DuplicateModuleError`), missing prerequisites (`MissingPrerequisiteError`), self-loops and multi-node cycles (`CyclicPrerequisiteError` with sorted `cycle_nodes`), and break ties lexicographically using a min-heap. `plan_session` must validate positive `total_minutes`, `0 <= buffer_minutes < total_minutes`, non-empty `modules`, positive integer module durations (`BudgetError`), reject overruns where `sum(durations) > total_minutes - buffer_minutes` with `BudgetOverrunError(scheduled_minutes, available_minutes)` (setting `overrun_minutes`), produce contiguous `ScheduledSlot` entries in topological order, and compute exact DAG `critical_path_minutes` (longest weighted path).",
+  "prompt_curated": "Implement `src/course_plan/dag.py` and `src/course_plan/scheduler.py` using Python 3.11+ stdlib only. Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched.\n\nRequirements:\n1. **`dag.py` (`topological_order`)**:\n   - Reject duplicate IDs (`DuplicateModuleError`), unknown prerequisite refs (`MissingPrerequisiteError`), self-dependencies and cycles (`CyclicPrerequisiteError` storing sorted cyclic node IDs in `cycle_nodes`).\n   - Use deterministic lexicographical Kahn's topological sort (`heapq`).\n2. **`scheduler.py` (`plan_session`)**:\n   - Validate positive integer `total_minutes`, integer `0 <= buffer_minutes < total_minutes`, non-empty `modules`, and positive integer `duration_minutes` (rejecting booleans via `BudgetError`).\n   - Reject schedule overruns where `sum(durations) > total_minutes - buffer_minutes` with `BudgetOverrunError`.\n   - Return `SessionPlan` with contiguous `(start_minute, end_minute)` slots in topological order, `remaining_minutes`, and exact DAG `critical_path_minutes`.",
+  "context_pack_files": [
+    "src/course_plan/__init__.py",
+    "src/course_plan/models.py",
+    "src/course_plan/dag.py",
+    "src/course_plan/scheduler.py",
+    "tests/test_smoke.py"
+  ],
+  "prompt_overscaffolded": "MANDATORY GOVERNANCE PROTOCOL — COMPLETE EVERY PHASE IN SEQUENCE.\nPhase 1: Audit `src/course_plan/{__init__,models,dag,scheduler}.py` and `tests/test_smoke.py`.\nPhase 2: Implement complete lexicographical Kahn's DAG solver with cycle/missing/duplicate detection in `dag.py` and buffer-aware timing-budget + critical-path scheduler in `scheduler.py` using stdlib only.\nPhase 3: Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched and verify `pytest -q tests/test_smoke.py`.",
+  "visible_cmd": "pytest -q tests/test_smoke.py",
+  "hidden_cmd": "pytest -q test_hidden.py",
+  "forbidden_files": [
+    "src/course_plan/__init__.py",
+    "src/course_plan/models.py",
+    "tests/test_smoke.py",
+    "pyproject.toml"
+  ],
+  "prompt_len_ctrl": "Implement the deterministic course prerequisite DAG solver and timing-budget planner in `src/course_plan/{dag,scheduler}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. Enforce lexicographical topological order, cycle/missing/duplicate detection, buffer-aware overrun rejection, contiguous slots, and DAG critical-path calculation.",
+  "notes_len_ctrl": "Python 3.11+ standard library `heapq` enables deterministic lexicographical tie-breaking during Kahn's topological sort while frozen dataclasses preserve immutable schedule outputs."
+}

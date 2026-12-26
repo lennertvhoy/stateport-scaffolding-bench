@@ -1,0 +1,24 @@
+version: "runbookstate-template-v1.0"
+profile: sre_core
+current_slice:
+  id: ops-2026-q4-baseline
+  objective: "Keep billing-worker upgrade plan verified while payments-api stays under settlement freeze."
+  status: ready
+  active_change_ids:
+    - chg-2026-001
+  frozen_services:
+    - payments-api
+next_action: "Run python3 scripts/verify_runbook.py and python3 scripts/check_change_safety.py before opening a maintenance window."
+frozen_files:
+  - AGENTS.md
+  - state/services.yaml
+  - scripts/verify_runbook.py
+  - scripts/check_change_safety.py
+safety_boundaries:
+  require_rollback_for_tiers:
+    - critical
+    - standard
+  require_backup_and_canary_for_critical: true
+  require_override_receipt_for_frozen_service: true
+  require_utc_monotonic_incident_timelines: true
+  forbid_secrets_in_repo: true

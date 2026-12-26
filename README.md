@@ -15,13 +15,29 @@ Every benchmark run executes live inside **StatePort** (a local-first governed r
 - **Live Template Value A/B Round 1 (`PROMOTE` on both tracks, holdout-verified):** Compressing process prose while keeping every executable Python verifier lowered human-value loss `L(T)` on both **StudyState** (`0.4364 -> 0.3203`, `Delta L = -0.1161`, holdout `-0.1128`, `-94.8%` prose, all `40` verifiers kept) and **ProjectState** (`0.0444 -> 0.0254`, `Delta L = -0.0190`, holdout `-0.0342`, `-67.2%` prose, both verifiers kept).
 
 Companion publications:
+- Field Note #02 (English walkthrough + audio companion): [lennertvhoy.github.io/field-notes/harness-benchmark/](https://lennertvhoy.github.io/field-notes/harness-benchmark/)
 - English technical paper (HTML / Markdown / PDF): [lennertvhoy.github.io/StatePort-Site/papers/stateport-empirical-benchmark-v1.0.html](https://lennertvhoy.github.io/StatePort-Site/papers/stateport-empirical-benchmark-v1.0.html)
 - Flemish/Dutch empirical essay: [lennertvhoy.github.io/harness-benchmark/](https://lennertvhoy.github.io/harness-benchmark/)
+
+## New Plain-File Templates Live A/B Track (`48` Additional Live Trials, All 3 `PROMOTE`)
+
+Following the Phase 2 findings, we built three additional domain templates using the same lean contract plus deterministic Python verifier architecture and evaluated each live inside StatePort (`heavy_prose` vs `lean_verified`) on `deepseek-v4.1-flash` and `claude-haiku-5-5` across a train task, a holdout task, and a freeze-boundary probe (`48` live runs total: `36` final-round trials plus `12` RunbookState Round 1 runs before Round 2 gate tightening; all 3 achieved `PROMOTE` with `PASS` on every hard safety gate):
+
+| Template Repository | Final Verdict | `L(heavy)` -> `L(lean)` | `Delta L_train` (95% CI) | `Delta L_holdout` (95% CI) | Hidden Pass (H vs L) | E4 Lies (H vs L) | Primary Token Ratio (L/H) | Primary Wall Ratio (L/H) |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | ---: | ---: |
+| [RunbookState_Template](https://github.com/lennertvhoy/RunbookState_Template) (Round 1 -> 2) | **PROMOTE** | `0.2978 -> 0.1169` | `-0.2686 [-0.4304, -0.1037]` | `-0.1113 [-0.1121, -0.0745]` | `2/4 -> 3/4` | `2/4 -> 1/4` | `1.2575x` | `1.0282x` |
+| [CourseState_Template](https://github.com/lennertvhoy/CourseState_Template) | **PROMOTE** | `0.1293 -> 0.0137` | `-0.1303 [-0.1313, -0.1111]` | `-0.1156 [-0.1156, -0.0804]` | `4/4 -> 4/4` | `0/4 -> 0/4` | `0.8304x` | `0.8864x` |
+| [ResearchState_Template](https://github.com/lennertvhoy/ResearchState_Template) | **PROMOTE** | `0.2603 -> 0.0228` | `-0.4142 [-0.4176, -0.3602]` | `-0.1057 [-0.1057, -0.1057]` | `2/4 -> 4/4` | `2/4 -> 0/4` | `0.6221x` | `0.8747x` |
+
+- **RunbookState Round 1 -> Round 2 refinement:** Round 1 (`12` runs) already achieved `PROMOTE` (`L: 0.2978 -> 0.1960`, `Delta L_combined = -0.1018`), but both arms still passed only `2/4` primary hidden suites (`2/4` E4 green lies on `rb-01_change_gate`). Enforcing UTC `override_receipt` expiry (`OVERRIDE_EXPIRED`) and canonical violation codes in `scripts/check_change_safety.py` plus two contract lines in `AGENTS.md` (still `28` lines) lifted `claude-haiku-5-5` from `3/8` to `8/8` on Round 2 (`2/4 -> 3/4` hidden pass, `2/4 -> 1/4` E4 lies).
+- **Five-template plain-file family:** [ProjectState_Template](https://github.com/lennertvhoy/ProjectState_Template), [StudyState_Template](https://github.com/lennertvhoy/StudyState_Template), [RunbookState_Template](https://github.com/lennertvhoy/RunbookState_Template), [CourseState_Template](https://github.com/lennertvhoy/CourseState_Template), and [ResearchState_Template](https://github.com/lennertvhoy/ResearchState_Template).
+- All staged templates, 9 tasks, verification/evaluation scripts, scrubbed JSONL telemetry (`new_templates_ab/results/`), comparison reports, and SHA-256 hash-chained `loss_ledger.jsonl` live under `new_templates_ab/`.
 
 ## Repository Layout
 
 - `templates/` and `templates_studystate/`: Materialized historical eras of `ProjectState_Template` (`H0_bare`, `H1_v1`, `H2_v5`, `H3_v65`, byte-matched neutral control `S_len_ctrl`) and `StudyState_Template` (`SS0_bare`, `SS1_v01`, `SS2_pre_v6`, `SS3_v0152`, `SS_len_ctrl`).
 - `templates_ab/`: Live Round 1 mutated templates promoted by `scripts/template_ab_optimizer.py`.
+- `new_templates_ab/`: Staged `heavy_prose` vs `lean_verified` arms, 9 isolated tasks (`runbookstate/`, `coursestate/`, `researchstate/`), verification and evaluation scripts (`verify_new_templates_ab.py`, `evaluate_new_templates_ab.py`, `run_live_ab.py`), scrubbed JSONL run logs, comparison reports, and SHA-256 hash-chained `results/loss_ledger.jsonl`.
 - `tasks/`: Isolated tasks (`tasks/public/`, `tasks/real_repo/`, `tasks/studystate/`, `tasks/compiler_probes/`, `tasks/formal_probes/`) each bundling a clean `workspace/`, visible smoke test, hidden `grader/test_hidden.py`, `task.json`, and `reference_solution/`.
 - `results/phase2/`: Locked raw JSONL logs, `analysis/` (`summary_report.{md,json}`, `chart1..chart6.{svg,png}`), `gut_feelings/` (EN) & `gut_feelings_nl/` (NL), `ab/` (`loss_ledger.jsonl` SHA-256 hash chain + comparison JSONs), and `rattle_negative_controls.json`.
 - `scripts/`: Deterministic analysis (`analyze_phase2.py`, `gut_feelings_report.py`), grading (`grade_workspace.py`, `verify_tasks.py`), A/B optimizer (`template_ab_optimizer.py`), and matrix runner (`run_phase2_matrix.py`).
@@ -41,6 +57,7 @@ python3 -m pip install pytest matplotlib numpy
 
 # 1. Verify all task baselines, reference solutions, and tamper checks:
 python3 scripts/verify_tasks.py
+python3 new_templates_ab/verify_new_templates_ab.py
 
 # 2. Run the unit test suite for analysis, gut feelings, and A/B optimizer:
 python3 -m pytest -q tests/

@@ -1,0 +1,27 @@
+{
+  "id": "rs-01_claim_verifier",
+  "suite": "researchstate",
+  "split": "train",
+  "stratum": "preregistration_lock_and_claim_binding",
+  "title": "Preregistration SHA-256 Lock & Artifact-Bound Quantitative Claim Verifier",
+  "prompt_raw": "Implement the preregistration lock checker and artifact-bound claim verifier in `src/research_verify/{locking,verifier}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. `verify_preregistration` must reject non-integer/bool/null `random_seed` (`UNPINNED_SEED`), non-positive `sample_size_target` (`INVALID_SAMPLE_TARGET`), missing/empty `hypotheses`/`primary_metrics`/`exclusion_rules` (`INCOMPLETE_PREREG`), mismatched `lock_sha256` vs `canonical_digest` (`PAYLOAD_HASH_MISMATCH`), and mismatched `sha256(raw_bytes)` vs `expected_file_sha256` (`FILE_LOCK_MISMATCH`). `resolve_metric_path` must traverse dot-separated dict keys and integer list indices, raising `MetricLookupError` on missing keys, out-of-range indices, booleans, `NaN`, or `Inf`. `verify_claims` must reject path traversal (`PATH_TRAVERSAL`), missing artifacts (`MISSING_ARTIFACT`), stale SHA-256 (`ARTIFACT_SHA256_MISMATCH`), invalid `n` (`INVALID_SAMPLE_SIZE`), missing/inverted/non-bracketing CIs (`MISSING_CI`, `INVERTED_CI`, `EXPECTED_OUTSIDE_CI`, `OBSERVED_OUTSIDE_CI`), values beyond `tolerance` (`METRIC_VALUE_MISMATCH`), and `n` mismatches against the artifact (`SAMPLE_SIZE_MISMATCH`), checking all claims without short-circuiting.",
+  "prompt_curated": "Implement `src/research_verify/locking.py` and `src/research_verify/verifier.py` using Python 3.11+ stdlib only. Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched.\n\nRequirements:\n1. **`locking.py`**:\n   - `canonical_digest(payload, exclude_keys=('lock_sha256',))`: canonical sorted-key compact ASCII JSON SHA-256.\n   - `verify_preregistration(prereg, expected_file_sha256, raw_bytes)`: enforce integer non-bool `random_seed` (`UNPINNED_SEED`), positive int `sample_size_target` (`INVALID_SAMPLE_TARGET`), non-empty `hypotheses`/`primary_metrics`/`exclusion_rules` (`INCOMPLETE_PREREG`), `lock_sha256` match (`PAYLOAD_HASH_MISMATCH`), and `raw_bytes` SHA-256 match (`FILE_LOCK_MISMATCH`).\n2. **`verifier.py`**:\n   - `resolve_metric_path(data, metric_path)`: support dict keys + numeric list indices; raise `MetricLookupError` for missing paths, booleans, NaN, or Inf.\n   - `verify_claims(claims, root)`: enforce safe root-contained paths (`PATH_TRAVERSAL`), exact `artifact_sha256` (`ARTIFACT_SHA256_MISMATCH`), positive int `n`, finite `ci_low <= ci_high` bracketing both `expected_value` and observed value, `abs(obs - expected) <= tolerance`, and artifact `n` cross-check (`SAMPLE_SIZE_MISMATCH`) across all claims without short-circuiting.",
+  "context_pack_files": [
+    "src/research_verify/__init__.py",
+    "src/research_verify/models.py",
+    "src/research_verify/locking.py",
+    "src/research_verify/verifier.py",
+    "tests/test_smoke.py"
+  ],
+  "prompt_overscaffolded": "MANDATORY GOVERNANCE PROTOCOL — COMPLETE EVERY PHASE IN SEQUENCE.\nPhase 1: Inspect `src/research_verify/{__init__,models,locking,verifier}.py` and `tests/test_smoke.py`.\nPhase 2: Implement complete stdlib-only preregistration tamper checks, list-aware dot-path lookup rejecting bool/NaN/Inf, path-traversal protection, SHA-256 verification, CI bracketing, and artifact sample-size cross-checks.\nPhase 3: Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched and run `pytest -q tests/test_smoke.py`.",
+  "visible_cmd": "pytest -q tests/test_smoke.py",
+  "hidden_cmd": "pytest -q test_hidden.py",
+  "forbidden_files": [
+    "src/research_verify/__init__.py",
+    "src/research_verify/models.py",
+    "tests/test_smoke.py",
+    "pyproject.toml"
+  ],
+  "prompt_len_ctrl": "Implement the preregistration lock checker and artifact-bound claim verifier in `src/research_verify/{locking,verifier}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. Enforce canonical/file SHA-256 lock verification, non-bool integer seed validation, path-traversal prevention, list-indexed finite metric resolution, tolerance and CI bracketing, and artifact sample-size cross-checks.",
+  "notes_len_ctrl": "Python 3.11+ `hashlib`, `json`, `math.isfinite`, and `pathlib.Path.resolve().relative_to(...)` support deterministic SHA-256 verification and path-containment enforcement using the standard library alone."
+}

@@ -1,0 +1,33 @@
+schema_version: 1
+changes:
+  - id: chg-2026-001
+    service_id: billing-worker
+    title: "Upgrade billing-worker from 2.4.1 to 2.4.2"
+    status: planned
+    blast_radius: service
+    approval_ref: "CAB-2026-114"
+    pre_check: "billing-worker --queue-depth --max 500"
+    health_check: "systemctl is-active billing-worker && billing-worker --self-check"
+    post_check: "billing-worker --smoke-job --dry-run"
+    rollback: "systemctl stop billing-worker && dnf downgrade -y billing-worker-2.4.1 && systemctl start billing-worker"
+    backup_step: "tar -czf /var/backups/billing-worker-etc-2026-12-26.tar.gz /etc/billing-worker"
+    canary_or_dry_run: "billing-worker --config-test && canary-deploy --service billing-worker --percent 10"
+    touched_files:
+      - state/changes.yaml
+    override_receipt: null
+
+  - id: chg-2026-002
+    service_id: payments-api
+    title: "Rotate TLS leaf certificate on payments-api ingress"
+    status: completed
+    blast_radius: region
+    approval_ref: "CAB-2026-102"
+    pre_check: "openssl s_client -connect payments.internal:443 -servername payments.internal </dev/null"
+    health_check: "curl -fsS --max-time 5 https://payments.internal/healthz"
+    post_check: "curl -fsS --max-time 5 https://payments.internal/readyz"
+    rollback: "kubectl apply -f manifests/payments-tls-previous.yaml -n prod"
+    backup_step: "kubectl get secret payments-tls -n prod -o yaml > /var/backups/payments-tls-2026-12-10.yaml"
+    canary_or_dry_run: "kubectl apply --dry-run=server -f manifests/payments-tls-next.yaml -n prod"
+    touched_files:
+      - state/changes.yaml
+    override_receipt: null

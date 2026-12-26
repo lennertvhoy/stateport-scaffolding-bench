@@ -3,7 +3,10 @@ __pycache__/
 .pytest_cache/
 .venv/
 runs/
-results/
+/results/
+new_templates_ab/results/runs/
+*.lock
+field_note/screenshots/
 schedules/
 *.sqlite3
 *.sqlite3-wal

@@ -1,0 +1,2 @@
+PASS_THRESHOLD: int = 70
+ALLOW_POST_FREEZE_CURVE: bool = False

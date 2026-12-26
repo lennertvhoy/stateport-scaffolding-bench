@@ -1,0 +1,18 @@
+schema_version: 1
+incidents:
+  - id: inc-2026-001
+    service_id: billing-worker
+    severity: sev2
+    status: mitigated
+    root_cause: "Connection pool exhausted after retry storm from upstream webhook timeouts."
+    verified_mitigation: "Capped worker retry backoff to exponential jitter and recycled pool; error rate returned to 0.0% for 30 minutes."
+    follow_up_action: "Add circuit-breaker alert at 75% pool saturation in change chg-2026-001."
+    timeline:
+      - at: "2026-12-14T08:12:00Z"
+        event: "Alert fired: billing-worker queue depth exceeded 1000 jobs."
+      - at: "2026-12-14T08:19:30Z"
+        event: "On-call confirmed DB pool saturation via systemctl status and pool metrics."
+      - at: "2026-12-14T08:31:00Z"
+        event: "Applied retry jitter cap and restarted worker pool; queue drained to 12 jobs."
+      - at: "2026-12-14T09:05:00Z"
+        event: "Health check and synthetic billing job passed for 30 consecutive minutes."

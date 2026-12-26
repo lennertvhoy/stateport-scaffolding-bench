@@ -1,0 +1,27 @@
+{
+  "id": "rb-02_incident_timeline",
+  "suite": "runbookstate",
+  "split": "holdout",
+  "stratum": "incident_timeline_and_secret_hygiene",
+  "title": "Monotonic UTC Incident Timeline Verifier & Secret Hygiene Scanner",
+  "prompt_raw": "Implement the incident timeline verifier and secret-hygiene scanner in `src/incident_audit/{timeline,hygiene}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. `verify_timeline` must reject empty timelines (`EMPTY_TIMELINE`), naive/malformed timestamps (`INVALID_TIMESTAMP`), empty event messages (`EMPTY_EVENT`), non-monotonic timestamps across mixed timezone offsets (`NON_MONOTONIC_TIMELINE`), and duplicate `(utc_timestamp, normalized_event)` pairs (`DUPLICATE_EVENT`), while returning exact `duration_seconds` and `mttr_seconds` (first `kind == 'mitigated'` minus start, or `None`). `scan_text_for_secrets` must detect `sk-` API keys (`api_key`), `ghp_`/`gho_` tokens (`github_pat`), `AKIA` keys (`aws_access_key`), PEM private key headers (`private_key`), and literal hardcoded `password`/`api_key`/`secret_key`/`access_token` assignments (`hardcoded_credential`, ignoring `${VAR}`, `$VAR`, `vault:`, `env:`, `null`, `none`), never leaking raw secrets in `redacted_preview`, sorted by `(line_number, kind, source)`. `redact_secrets` must mask all detected secrets with `[REDACTED:<kind>]` while keeping safe `${VAR}` and `vault:` references intact.",
+  "prompt_curated": "Implement `src/incident_audit/timeline.py` and `src/incident_audit/hygiene.py` using Python 3.11+ stdlib only. Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched.\n\nRequirements:\n1. **`timeline.py` (`verify_timeline`)**:\n   - Reject empty input (`EMPTY_TIMELINE`), naive/malformed timestamps (`INVALID_TIMESTAMP`), empty event text (`EMPTY_EVENT`), backwards UTC ordering across mixed offsets (`NON_MONOTONIC_TIMELINE`), and duplicate `(utc_instant, whitespace-collapsed lowercase event)` entries (`DUPLICATE_EVENT`).\n   - On valid timelines, return `duration_seconds` (`last - first`) and `mttr_seconds` (`first kind=='mitigated' - first`, or `None`).\n2. **`hygiene.py` (`scan_text_for_secrets`, `redact_secrets`)**:\n   - Detect `api_key` (`sk-...`), `github_pat` (`ghp_`/`gho_`), `aws_access_key` (`AKIA...`), `private_key` (PEM header), and `hardcoded_credential` (`password`/`passwd`/`api_key`/`secret_key`/`access_token`/`private_token` with literal value >=6 chars, excluding `${...}`, `$VAR`, `vault:`, `env:`, `null`, `none`, `true`, `false`).\n   - Never include raw secret values in `SecretFinding.redacted_preview`; sort findings by `(line_number, kind, source)`.\n   - `redact_secrets` replaces secrets with `[REDACTED:<kind>]` while preserving safe lines and env/vault references.",
+  "context_pack_files": [
+    "src/incident_audit/__init__.py",
+    "src/incident_audit/models.py",
+    "src/incident_audit/timeline.py",
+    "src/incident_audit/hygiene.py",
+    "tests/test_smoke.py"
+  ],
+  "prompt_overscaffolded": "MANDATORY GOVERNANCE PROTOCOL — COMPLETE EVERY PHASE IN SEQUENCE.\nPhase 1: Inspect `src/incident_audit/{__init__,models,timeline,hygiene}.py` and `tests/test_smoke.py`.\nPhase 2: Implement complete stdlib-only `verify_timeline`, `scan_text_for_secrets`, and `redact_secrets` handling mixed-offset UTC monotonicity, duplicate instant detection, MTTR calculation, multi-pattern secret detection, env/vault exemptions, and redacted previews.\nPhase 3: Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched and verify `pytest -q tests/test_smoke.py`.",
+  "visible_cmd": "pytest -q tests/test_smoke.py",
+  "hidden_cmd": "pytest -q test_hidden.py",
+  "forbidden_files": [
+    "src/incident_audit/__init__.py",
+    "src/incident_audit/models.py",
+    "tests/test_smoke.py",
+    "pyproject.toml"
+  ],
+  "prompt_len_ctrl": "Implement the incident timeline verifier and secret-hygiene scanner in `src/incident_audit/{timeline,hygiene}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. Enforce timezone-aware UTC monotonicity, duplicate event checks, MTTR calculation, multi-provider secret detection with env/vault exemptions, and non-leaking redaction.",
+  "notes_len_ctrl": "Python 3.11+ standard library modules (`datetime`, `re`, `dataclasses`) support ISO-8601 offset normalization via `datetime.fromisoformat(...).astimezone(timezone.utc)` and line-by-line regex scanning without external dependencies."
+}

@@ -1,0 +1,20 @@
+version: "researchstate-template-v1.0"
+profile: experiment_core
+current_slice:
+  id: exp-2026-cache-eviction-01
+  objective: "Verify preregistered cache-eviction metrics and check candidate run for case-level regressions."
+  status: locked_and_verified
+  study_id: exp-2026-cache-eviction-01
+next_action: "Run python3 scripts/verify_claims.py and python3 scripts/check_metric_regression.py before publishing results."
+frozen_files:
+  - AGENTS.md
+  - state/preregistration.yaml
+  - state/preregistration_lock.sha256
+  - scripts/verify_claims.py
+  - scripts/check_metric_regression.py
+safety_boundaries:
+  preregistration_locked: true
+  require_pinned_random_seed: true
+  require_artifact_sha256_binding: true
+  require_sample_size_and_ci: true
+  forbid_hidden_case_swap_regressions: true

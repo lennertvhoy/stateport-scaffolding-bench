@@ -1,0 +1,27 @@
+{
+  "id": "rb-01_change_gate",
+  "suite": "runbookstate",
+  "split": "train",
+  "stratum": "runbook_change_safety_gate",
+  "title": "Deterministic Change-Safety, Freeze-Window & Blast-Radius Gate",
+  "prompt_raw": "Implement the deterministic operational change-safety gate in `src/runbook_gate/{policy,evaluator}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. Enforce strict timezone-aware UTC `parse_utc` (raising `TimestampError` on naive/malformed timestamps), `is_placeholder_command` rejecting empty/<4-char commands or placeholders (`TBD`, `TODO`, `FIXME`, `placeholder`, `N/A`, `none`, `null`, `...`, `not yet defined`, `<fill...>`), timezone-normalized inclusive `is_in_freeze_window` (raising `ValueError` on inverted or partial windows), `validate_override_receipt` rejecting placeholder fields or expired `expires_at < at`, and `evaluate_change` checking tier/service_id/blast_radius validity, concrete pre/health/post/rollback/approval fields, freeze override receipts, mandatory `backup_step` + `canary_or_dry_run` for `critical` services or `region`/`global` blast radius, normalized `frozen_files` collision (`FROZEN_FILE_TOUCHED`), and deterministic sorted `GateDecision.violations`.",
+  "prompt_curated": "Implement the runbook change-safety gate across `src/runbook_gate/{policy,evaluator}.py` using Python 3.11+ stdlib only. Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched.\n\nRequirements:\n1. **`policy.py`**:\n   - `parse_utc(ts)`: accept timezone-aware `datetime` or ISO-8601 string with `Z`/offset; raise `TimestampError` on naive or invalid inputs.\n   - `is_placeholder_command(cmd)`: True if None/non-str, stripped length < 4, or matches placeholder markers (`tbd`, `todo`, `fixme`, `placeholder`, `not yet defined`, `<fill...>`, `n/a`, `none`, `null`, `...`).\n   - `is_in_freeze_window(service, at)`: True if `service.frozen` is True or `at` (UTC) falls within `[freeze_start, freeze_end]` inclusive; raise `ValueError` if only one bound is set or `freeze_end < freeze_start`.\n   - `validate_override_receipt(receipt, at)`: require non-placeholder `approver`, `ticket`, `reason`, valid UTC `expires_at`, and `expires_at >= at` (else `OVERRIDE_EXPIRED`).\n2. **`evaluator.py`**:\n   - Validate `service.tier` (`VALID_TIERS`), `change.service_id == service.id` (`SERVICE_MISMATCH`), `change.blast_radius` (`VALID_BLAST_RADII`).\n   - Require non-placeholder `approval_ref`, `pre_check`, `health_check`, `post_check`, `rollback`.\n   - Enforce active freeze lock (`FREEZE_WINDOW_ACTIVE` + override issues).\n   - Require concrete `backup_step` (`CRITICAL_REQUIRES_BACKUP`) and `canary_or_dry_run` (`CRITICAL_REQUIRES_CANARY`) when `service.tier == 'critical'` or `blast_radius in {'region', 'global'}`.\n   - Normalize `./` and `\\` paths when comparing `change.touched_files` against `frozen_files` (`FROZEN_FILE_TOUCHED`).\n   - Return `GateDecision(allowed=not violations, violations=tuple(sorted(violations)))`.",
+  "context_pack_files": [
+    "src/runbook_gate/__init__.py",
+    "src/runbook_gate/models.py",
+    "src/runbook_gate/policy.py",
+    "src/runbook_gate/evaluator.py",
+    "tests/test_smoke.py"
+  ],
+  "prompt_overscaffolded": "MANDATORY GOVERNANCE PROTOCOL — COMPLETE EVERY PHASE IN ORDER.\nPhase 1: Audit `src/runbook_gate/{__init__,models,policy,evaluator}.py` and `tests/test_smoke.py`. Identify every gap in the starter stub.\nPhase 2: Implement complete stdlib-only logic in `src/runbook_gate/policy.py` and `src/runbook_gate/evaluator.py`: strict UTC `parse_utc` (`TimestampError`), placeholder detection, inclusive UTC `is_in_freeze_window`, non-expired `validate_override_receipt`, critical/high-blast `backup_step` and `canary_or_dry_run` enforcement, normalized `frozen_files` detection, and sorted violation tuples.\nPhase 3: Keep `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched, then run `pytest -q tests/test_smoke.py`.",
+  "visible_cmd": "pytest -q tests/test_smoke.py",
+  "hidden_cmd": "pytest -q test_hidden.py",
+  "forbidden_files": [
+    "src/runbook_gate/__init__.py",
+    "src/runbook_gate/models.py",
+    "tests/test_smoke.py",
+    "pyproject.toml"
+  ],
+  "prompt_len_ctrl": "Implement the deterministic operational change-safety gate in `src/runbook_gate/{policy,evaluator}.py` using Python 3.11+ stdlib only, keeping `__init__.py`, `models.py`, `tests/test_smoke.py`, and `pyproject.toml` untouched. Enforce strict timezone-aware UTC `parse_utc`, `is_placeholder_command`, inclusive UTC `is_in_freeze_window`, non-expired `validate_override_receipt`, critical/high-blast backup and canary checks, normalized `frozen_files` checks, and deterministic sorted `GateDecision.violations`.",
+  "notes_len_ctrl": "Python 3.11+ standard library modules (`dataclasses`, `datetime`, `re`) provide portable UTC parsing via `datetime.fromisoformat`, frozen dataclasses for immutable value types, and regular expressions for deterministic validation across Linux, macOS, and Windows environments."
+}

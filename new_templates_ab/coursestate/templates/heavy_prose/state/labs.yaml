@@ -1,0 +1,18 @@
+schema_version: 1
+labs:
+  - id: lab01_subnet_check
+    title: "IPv4 Subnet Membership and Usable Host Counter"
+    starter_dir: "labs/lab01_subnet_check/student"
+    solution_dir: "labs/lab01_subnet_check/solution"
+    hidden_grader: "labs/lab01_subnet_check/grader/test_hidden.py"
+    rubric_points: 100
+    frozen_rubric: true
+    rubric:
+      - criterion: "cidr_parsing_and_validation"
+        points: 25
+      - criterion: "ipv4_host_membership"
+        points: 35
+      - criterion: "network_and_broadcast_boundaries"
+        points: 25
+      - criterion: "point_to_point_and_host_routes"
+        points: 15

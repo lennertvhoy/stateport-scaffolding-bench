@@ -1,0 +1,28 @@
+schema_version: 1
+services:
+  - id: payments-api
+    owner: platform-sre
+    tier: critical
+    frozen: true
+    freeze_window: "2026-12-20T00:00:00Z/2026-12-31T23:59:59Z"
+    freeze_reason: "Year-end settlement lock; requires emergency override receipt."
+    health_check: "curl -fsS --max-time 5 https://payments.internal/healthz"
+    rollback: "kubectl rollout undo deployment/payments-api -n prod"
+
+  - id: billing-worker
+    owner: billing-ops
+    tier: standard
+    frozen: false
+    freeze_window: null
+    freeze_reason: null
+    health_check: "systemctl is-active billing-worker && billing-worker --self-check"
+    rollback: "systemctl stop billing-worker && dnf downgrade -y billing-worker-2.4.1 && systemctl start billing-worker"
+
+  - id: docs-staging
+    owner: dev-experience
+    tier: dev
+    frozen: false
+    freeze_window: null
+    freeze_reason: null
+    health_check: "curl -fsS --max-time 5 http://docs-staging.internal/ready"
+    rollback: "git checkout HEAD~1 -- site/ && systemctl reload docs-staging"

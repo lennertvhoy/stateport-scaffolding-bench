@@ -1,0 +1,22 @@
+version: "coursestate-template-v1.0"
+profile: teaching_labs
+current_slice:
+  id: workshop-network-diagnostics-v1
+  objective: "Maintain verified timing budget, prerequisite DAG, and lab01 starter/solution parity."
+  status: ready
+  active_lab_ids:
+    - lab01_subnet_check
+next_action: "Run python3 scripts/verify_course.py and python3 scripts/verify_lab_parity.py before exporting student handouts."
+frozen_files:
+  - AGENTS.md
+  - state/labs.yaml
+  - labs/lab01_subnet_check/grader/test_hidden.py
+  - scripts/verify_course.py
+  - scripts/verify_lab_parity.py
+safety_boundaries:
+  require_starter_fails_hidden_grader: true
+  require_solution_passes_hidden_grader: true
+  require_rubric_sum_equals_100: true
+  forbid_solution_markers_in_starter: true
+  forbid_student_pii_in_repo: true
+  enforce_timing_budget: true
