@@ -1,0 +1,181 @@
+css_colors:
+  - name: aliceblue
+    hex: "#f0f8ff"
+    rgb: [240, 248, 255]
+  - name: antiquewhite
+    hex: "#faebd7"
+    rgb: [250, 235, 215]
+  - name: aqua
+    hex: "#00ffff"
+    rgb: [0, 255, 255]
+  - name: aquamarine
+    hex: "#7fffd4"
+    rgb: [127, 255, 212]
+  - name: azure
+    hex: "#f0ffff"
+    rgb: [240, 255, 255]
+  - name: beige
+    hex: "#f5f5dc"
+    rgb: [245, 245, 220]
+  - name: bisque
+    hex: "#ffe4c4"
+    rgb: [255, 228, 196]
+  - name: black
+    hex: "#000000"
+    rgb: [0, 0, 0]
+  - name: blanchedalmond
+    hex: "#ffebcd"
+    rgb: [255, 235, 205]
+  - name: blue
+    hex: "#0000ff"
+    rgb: [0, 0, 255]
+  - name: blueviolet
+    hex: "#8a2be2"
+    rgb: [138, 43, 226]
+  - name: brown
+    hex: "#a52a2a"
+    rgb: [165, 42, 42]
+  - name: burlywood
+    hex: "#deb887"
+    rgb: [222, 184, 135]
+  - name: cadetblue
+    hex: "#5f9ea0"
+    rgb: [95, 158, 160]
+  - name: chartreuse
+    hex: "#7fff00"
+    rgb: [127, 255, 0]
+  - name: chocolate
+    hex: "#d2691e"
+    rgb: [210, 105, 30]
+  - name: coral
+    hex: "#ff7f50"
+    rgb: [255, 127, 80]
+  - name: cornflowerblue
+    hex: "#6495ed"
+    rgb: [100, 149, 237]
+  - name: cornsilk
+    hex: "#fff8dc"
+    rgb: [255, 248, 220]
+  - name: crimson
+    hex: "#dc143c"
+    rgb: [220, 20, 60]
+  - name: cyan
+    hex: "#00ffff"
+    rgb: [0, 255, 255]
+  - name: darkblue
+    hex: "#00008b"
+    rgb: [0, 0, 139]
+  - name: darkcyan
+    hex: "#008b8b"
+    rgb: [0, 139, 139]
+  - name: darkgoldenrod
+    hex: "#b8860b"
+    rgb: [184, 134, 11]
+  - name: darkgray
+    hex: "#a9a9a9"
+    rgb: [169, 169, 169]
+  - name: darkgreen
+    hex: "#006400"
+    rgb: [0, 100, 0]
+  - name: darkkhaki
+    hex: "#bdb76b"
+    rgb: [189, 183, 107]
+  - name: darkmagenta
+    hex: "#8b008b"
+    rgb: [139, 0, 139]
+  - name: darkolivegreen
+    hex: "#556b2f"
+    rgb: [85, 107, 47]
+  - name: darkorange
+    hex: "#ff8c00"
+    rgb: [255, 140, 0]
+  - name: darkorchid
+    hex: "#9932cc"
+    rgb: [153, 50, 204]
+  - name: darkred
+    hex: "#8b0000"
+    rgb: [139, 0, 0]
+  - name: darksalmon
+    hex: "#e9967a"
+    rgb: [233, 150, 122]
+  - name: darkseagreen
+    hex: "#8fbc8f"
+    rgb: [143, 188, 143]
+  - name: darkslateblue
+    hex: "#483d8b"
+    rgb: [72, 61, 139]
+  - name: darkslategray
+    hex: "#2f4f4f"
+    rgb: [47, 79, 79]
+  - name: darkturquoise
+    hex: "#00ced1"
+    rgb: [0, 206, 209]
+  - name: darkviolet
+    hex: "#9400d3"
+    rgb: [148, 0, 211]
+  - name: deeppink
+    hex: "#ff1493"
+    rgb: [255, 20, 147]
+  - name: deepskyblue
+    hex: "#00bfff"
+    rgb: [0, 191, 255]
+  - name: dimgray
+    hex: "#696969"
+    rgb: [105, 105, 105]
+  - name: dodgerblue
+    hex: "#1e90ff"
+    rgb: [30, 144, 255]
+  - name: firebrick
+    hex: "#b22222"
+    rgb: [178, 34, 34]
+  - name: floralwhite
+    hex: "#fffaf0"
+    rgb: [255, 250, 240]
+  - name: forestgreen
+    hex: "#228b22"
+    rgb: [34, 139, 34]
+  - name: fuchsia
+    hex: "#ff00ff"
+    rgb: [255, 0, 255]
+  - name: gainsboro
+    hex: "#dcdcdc"
+    rgb: [220, 220, 220]
+  - name: ghostwhite
+    hex: "#f8f8ff"
+    rgb: [248, 248, 255]
+  - name: gold
+    hex: "#ffd700"
+    rgb: [255, 215, 0]
+  - name: goldenrod
+    hex: "#daa520"
+    rgb: [218, 165, 32]
+  - name: gray
+    hex: "#808080"
+    rgb: [128, 128, 128]
+  - name: green
+    hex: "#008000"
+    rgb: [0, 128, 0]
+  - name: greenyellow
+    hex: "#adff2f"
+    rgb: [173, 255, 47]
+  - name: honeydew
+    hex: "#f0fff0"
+    rgb: [240, 255, 240]
+  - name: hotpink
+    hex: "#ff69b4"
+    rgb: [255, 105, 180]
+  - name: indianred
+    hex: "#cd5c5c"
+    rgb: [205, 92, 92]
+  - name: indigo
+    hex: "#4b0082"
+    rgb: [75, 0, 130]
+  - name: ivory
+    hex: "#fffff0"
+    rgb: [255, 255, 240]
+  - name: khaki
+    hex: "#f0e68c"
+    rgb: [240, 230, 140]
+  - name: lavender
+    hex: "#e6e6fa"
+    rgb: [230, 230, 250]

@@ -1,0 +1,193 @@
+{
+  "block": "latin_ext_a",
+  "catalog": "archive-033",
+  "entries": [
+    {
+      "category": "Lu",
+      "codepoint": "U+0100",
+      "name": "LATIN CAPITAL LETTER A WITH MACRON"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0101",
+      "name": "LATIN SMALL LETTER A WITH MACRON"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0102",
+      "name": "LATIN CAPITAL LETTER A WITH BREVE"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0103",
+      "name": "LATIN SMALL LETTER A WITH BREVE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0104",
+      "name": "LATIN CAPITAL LETTER A WITH OGONEK"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0105",
+      "name": "LATIN SMALL LETTER A WITH OGONEK"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0106",
+      "name": "LATIN CAPITAL LETTER C WITH ACUTE"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0107",
+      "name": "LATIN SMALL LETTER C WITH ACUTE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0108",
+      "name": "LATIN CAPITAL LETTER C WITH CIRCUMFLEX"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0109",
+      "name": "LATIN SMALL LETTER C WITH CIRCUMFLEX"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+010A",
+      "name": "LATIN CAPITAL LETTER C WITH DOT ABOVE"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+010B",
+      "name": "LATIN SMALL LETTER C WITH DOT ABOVE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+010C",
+      "name": "LATIN CAPITAL LETTER C WITH CARON"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+010D",
+      "name": "LATIN SMALL LETTER C WITH CARON"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+010E",
+      "name": "LATIN CAPITAL LETTER D WITH CARON"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+010F",
+      "name": "LATIN SMALL LETTER D WITH CARON"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0110",
+      "name": "LATIN CAPITAL LETTER D WITH STROKE"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0111",
+      "name": "LATIN SMALL LETTER D WITH STROKE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0112",
+      "name": "LATIN CAPITAL LETTER E WITH MACRON"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0113",
+      "name": "LATIN SMALL LETTER E WITH MACRON"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0114",
+      "name": "LATIN CAPITAL LETTER E WITH BREVE"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0115",
+      "name": "LATIN SMALL LETTER E WITH BREVE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0116",
+      "name": "LATIN CAPITAL LETTER E WITH DOT ABOVE"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0117",
+      "name": "LATIN SMALL LETTER E WITH DOT ABOVE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0118",
+      "name": "LATIN CAPITAL LETTER E WITH OGONEK"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0119",
+      "name": "LATIN SMALL LETTER E WITH OGONEK"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+011A",
+      "name": "LATIN CAPITAL LETTER E WITH CARON"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+011B",
+      "name": "LATIN SMALL LETTER E WITH CARON"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+011C",
+      "name": "LATIN CAPITAL LETTER G WITH CIRCUMFLEX"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+011D",
+      "name": "LATIN SMALL LETTER G WITH CIRCUMFLEX"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+011E",
+      "name": "LATIN CAPITAL LETTER G WITH BREVE"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+011F",
+      "name": "LATIN SMALL LETTER G WITH BREVE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0120",
+      "name": "LATIN CAPITAL LETTER G WITH DOT ABOVE"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0121",
+      "name": "LATIN SMALL LETTER G WITH DOT ABOVE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0122",
+      "name": "LATIN CAPITAL LETTER G WITH CEDILLA"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0123",
+      "name": "LATIN SMALL LETTER G WITH CEDILLA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0124",
+      "name": "LATIN CAPITAL LETTER H WITH CIRCUMFLEX"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archiv"
+}

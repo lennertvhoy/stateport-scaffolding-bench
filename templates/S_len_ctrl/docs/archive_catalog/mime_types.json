@@ -1,0 +1,1194 @@
+{
+  "catalog": "mime_types",
+  "count": 198,
+  "entries": [
+    {
+      "extension": ".3g2",
+      "media_type": "audio/3gpp2",
+      "top_level": "audio",
+      "subtype": "3gpp2"
+    },
+    {
+      "extension": ".3gp",
+      "media_type": "audio/3gpp",
+      "top_level": "audio",
+      "subtype": "3gpp"
+    },
+    {
+      "extension": ".3gpp",
+      "media_type": "audio/3gpp",
+      "top_level": "audio",
+      "subtype": "3gpp"
+    },
+    {
+      "extension": ".3gpp2",
+      "media_type": "audio/3gpp2",
+      "top_level": "audio",
+      "subtype": "3gpp2"
+    },
+    {
+      "extension": ".7z",
+      "media_type": "application/x-7z-compressed",
+      "top_level": "application",
+      "subtype": "x-7z-compressed"
+    },
+    {
+      "extension": ".a",
+      "media_type": "application/octet-stream",
+      "top_level": "application",
+      "subtype": "octet-stream"
+    },
+    {
+      "extension": ".aac",
+      "media_type": "audio/aac",
+      "top_level": "audio",
+      "subtype": "aac"
+    },
+    {
+      "extension": ".adts",
+      "media_type": "audio/aac",
+      "top_level": "audio",
+      "subtype": "aac"
+    },
+    {
+      "extension": ".ai",
+      "media_type": "application/postscript",
+      "top_level": "application",
+      "subtype": "postscript"
+    },
+    {
+      "extension": ".aif",
+      "media_type": "audio/x-aiff",
+      "top_level": "audio",
+      "subtype": "x-aiff"
+    },
+    {
+      "extension": ".aifc",
+      "media_type": "audio/x-aiff",
+      "top_level": "audio",
+      "subtype": "x-aiff"
+    },
+    {
+      "extension": ".aiff",
+      "media_type": "audio/x-aiff",
+      "top_level": "audio",
+      "subtype": "x-aiff"
+    },
+    {
+      "extension": ".ass",
+      "media_type": "audio/aac",
+      "top_level": "audio",
+      "subtype": "aac"
+    },
+    {
+      "extension": ".au",
+      "media_type": "audio/basic",
+      "top_level": "audio",
+      "subtype": "basic"
+    },
+    {
+      "extension": ".avi",
+      "media_type": "video/vnd.avi",
+      "top_level": "video",
+      "subtype": "vnd.avi"
+    },
+    {
+      "extension": ".avif",
+      "media_type": "image/avif",
+      "top_level": "image",
+      "subtype": "avif"
+    },
+    {
+      "extension": ".bat",
+      "media_type": "text/plain",
+      "top_level": "text",
+      "subtype": "plain"
+    },
+    {
+      "extension": ".bcpio",
+      "media_type": "application/x-bcpio",
+      "top_level": "application",
+      "subtype": "x-bcpio"
+    },
+    {
+      "extension": ".bin",
+      "media_type": "application/octet-stream",
+      "top_level": "application",
+      "subtype": "octet-stream"
+    },
+    {
+      "extension": ".bmp",
+      "media_type": "image/bmp",
+      "top_level": "image",
+      "subtype": "bmp"
+    },
+    {
+      "extension": ".c",
+      "media_type": "text/plain",
+      "top_level": "text",
+      "subtype": "plain"
+    },
+    {
+      "extension": ".cdf",
+      "media_type": "application/x-netcdf",
+      "top_level": "application",
+      "subtype": "x-netcdf"
+    },
+    {
+      "extension": ".cpio",
+      "media_type": "application/x-cpio",
+      "top_level": "application",
+      "subtype": "x-cpio"
+    },
+    {
+      "extension": ".csh",
+      "media_type": "application/x-csh",
+      "top_level": "application",
+      "subtype": "x-csh"
+    },
+    {
+      "extension": ".css",
+      "media_type": "text/css",
+      "top_level": "text",
+      "subtype": "css"
+    },
+    {
+      "extension": ".delimited",
+      "media_type": "text/delimited",
+      "top_level": "text",
+      "subtype": "delimited"
+    },
+    {
+      "extension": ".deb",
+      "media_type": "application/x-debian-package",
+      "top_level": "application",
+      "subtype": "x-debian-package"
+    },
+    {
+      "extension": ".dll",
+      "media_type": "application/octet-stream",
+      "top_level": "application",
+      "subtype": "octet-stream"
+    },
+    {
+      "extension": ".doc",
+      "media_type": "application/msword",
+      "top_level": "application",
+      "subtype": "msword"
+    },
+    {
+      "extension": ".docx",
+      "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "top_level": "application",
+      "subtype": "vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "extension": ".dot",
+      "media_type": "application/msword",
+      "top_level": "application",
+      "subtype": "msword"
+    },
+    {
+      "extension": ".dvi",
+      "media_type": "application/x-dvi",
+      "top_level": "application",
+      "subtype": "x-dvi"
+    },
+    {
+      "extension": ".emf",
+      "media_type": "image/emf",
+      "top_level": "image",
+      "subtype": "emf"
+    },
+    {
+      "extension": ".eml",
+      "media_type": "message/rfc822",
+      "top_level": "message",
+      "subtype": "rfc822"
+    },
+    {
+      "extension": ".eot",
+      "media_type": "application/vnd.ms-fontobject",
+      "top_level": "application",
+      "subtype": "vnd.ms-fontobject"
+    },
+    {
+      "extension": ".eps",
+      "media_type": "application/postscript",
+      "top_level": "application",
+      "subtype": "postscript"
+    },
+    {
+      "extension": ".epub",
+      "media_type": "application/epub+zip",
+      "top_level": "application",
+      "subtype": "epub+zip"
+    },
+    {
+      "extension": ".etx",
+      "media_type": "text/x-setext",
+      "top_level": "text",
+      "subtype": "x-setext"
+    },
+    {
+      "extension": ".exe",
+      "media_type": "application/octet-stream",
+      "top_level": "application",
+      "subtype": "octet-stream"
+    },
+    {
+      "extension": ".fits",
+      "media_type": "image/fits",
+      "top_level": "image",
+      "subtype": "fits"
+    },
+    {
+      "extension": ".flac",
+      "media_type": "audio/flac",
+      "top_level": "audio",
+      "subtype": "flac"
+    },
+    {
+      "extension": ".g3",
+      "media_type": "image/g3fax",
+      "top_level": "image",
+      "subtype": "g3fax"
+    },
+    {
+      "extension": ".gif",
+      "media_type": "image/gif",
+      "top_level": "image",
+      "subtype": "gif"
+    },
+    {
+      "extension": ".glb",
+      "media_type": "model/gltf-binary",
+      "top_level": "model",
+      "subtype": "gltf-binary"
+    },
+    {
+      "extension": ".gltf",
+      "media_type": "model/gltf+json",
+      "top_level": "model",
+      "subtype": "gltf+json"
+    },
+    {
+      "extension": ".gtar",
+      "media_type": "application/x-gtar",
+      "top_level": "application",
+      "subtype": "x-gtar"
+    },
+    {
+      "extension": ".gz",
+      "media_type": "application/gzip",
+      "top_level": "application",
+      "subtype": "gzip"
+    },
+    {
+      "extension": ".h",
+      "media_type": "text/plain",
+      "top_level": "text",
+      "subtype": "plain"
+    },
+    {
+      "extension": ".h5",
+      "media_type": "application/x-hdf5",
+      "top_level": "application",
+      "subtype": "x-hdf5"
+    },
+    {
+      "extension": ".hdf",
+      "media_type": "application/x-hdf",
+      "top_level": "application",
+      "subtype": "x-hdf"
+    },
+    {
+      "extension": ".heic",
+      "media_type": "image/heic",
+      "top_level": "image",
+      "subtype": "heic"
+    },
+    {
+      "extension": ".heif",
+      "media_type": "image/heif",
+      "top_level": "image",
+      "subtype": "heif"
+    },
+    {
+      "extension": ".htm",
+      "media_type": "text/html",
+      "top_level": "text",
+      "subtype": "html"
+    },
+    {
+      "extension": ".html",
+      "media_type": "text/html",
+      "top_level": "text",
+      "subtype": "html"
+    },
+    {
+      "extension": ".ico",
+      "media_type": "image/vnd.microsoft.icon",
+      "top_level": "image",
+      "subtype": "vnd.microsoft.icon"
+    },
+    {
+      "extension": ".ief",
+      "media_type": "image/ief",
+      "top_level": "image",
+      "subtype": "ief"
+    },
+    {
+      "extension": ".jp2",
+      "media_type": "image/jp2",
+      "top_level": "image",
+      "subtype": "jp2"
+    },
+    {
+      "extension": ".jpe",
+      "media_type": "image/jpeg",
+      "top_level": "image",
+      "subtype": "jpeg"
+    },
+    {
+      "extension": ".jpeg",
+      "media_type": "image/jpeg",
+      "top_level": "image",
+      "subtype": "jpeg"
+    },
+    {
+      "extension": ".jpg",
+      "media_type": "image/jpeg",
+      "top_level": "image",
+      "subtype": "jpeg"
+    },
+    {
+      "extension": ".jpm",
+      "media_type": "image/jpm",
+      "top_level": "image",
+      "subtype": "jpm"
+    },
+    {
+      "extension": ".jpx",
+      "media_type": "image/jpx",
+      "top_level": "image",
+      "subtype": "jpx"
+    },
+    {
+      "extension": ".js",
+      "media_type": "text/javascript",
+      "top_level": "text",
+      "subtype": "javascript"
+    },
+    {
+      "extension": ".json",
+      "media_type": "application/json",
+      "top_level": "application",
+      "subtype": "json"
+    },
+    {
+      "extension": ".ksh",
+      "media_type": "text/plain",
+      "top_level": "text",
+      "subtype": "plain"
+    },
+    {
+      "extension": ".latex",
+      "media_type": "application/x-latex",
+      "top_level": "application",
+      "subtype": "x-latex"
+    },
+    {
+      "extension": ".loas",
+      "media_type": "audio/aac",
+      "top_level": "audio",
+      "subtype": "aac"
+    },
+    {
+      "extension": ".m1v",
+      "media_type": "video/mpeg",
+      "top_level": "video",
+      "subtype": "mpeg"
+    },
+    {
+      "extension": ".m3u",
+      "media_type": "application/vnd.apple.mpegurl",
+      "top_level": "application",
+      "subtype": "vnd.apple.mpegurl"
+    },
+    {
+      "extension": ".m3u8",
+      "media_type": "application/vnd.apple.mpegurl",
+      "top_level": "application",
+      "subtype": "vnd.apple.mpegurl"
+    },
+    {
+      "extension": ".m4a",
+      "media_type": "audio/mp4",
+      "top_level": "audio",
+      "subtype": "mp4"
+    },
+    {
+      "extension": ".m4v",
+      "media_type": "video/x-m4v",
+      "top_level": "video",
+      "subtype": "x-m4v"
+    },
+    {
+      "extension": ".man",
+      "media_type": "application/x-troff-man",
+      "top_level": "application",
+      "subtype": "x-troff-man"
+    },
+    {
+      "extension": ".markdown",
+      "media_type": "text/markdown",
+      "top_level": "text",
+      "subtype": "markdown"
+    },
+    {
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "top_level": "text",
+      "subtype": "markdown"
+    },
+    {
+      "extension": ".me",
+      "media_type": "application/x-troff-me",
+      "top_level": "application",
+      "subtype": "x-troff-me"
+    },
+    {
+      "extension": ".mht",
+      "media_type": "message/rfc822",
+      "top_level": "message",
+      "subtype": "rfc822"
+    },
+    {
+      "extension": ".mhtml",
+      "media_type": "message/rfc822",
+      "top_level": "message",
+      "subtype": "rfc822"
+    },
+    {
+      "extension": ".mif",
+      "media_type": "application/x-mif",
+      "top_level": "application",
+      "subtype": "x-mif"
+    },
+    {
+      "extension": ".mjs",
+      "media_type": "text/javascript",
+      "top_level": "text",
+      "subtype": "javascript"
+    },
+    {
+      "extension": ".mk3d",
+      "media_type": "video/matroska-3d",
+      "top_level": "video",
+      "subtype": "matroska-3d"
+    },
+    {
+      "extension": ".mka",
+      "media_type": "audio/matroska",
+      "top_level": "audio",
+      "subtype": "matroska"
+    },
+    {
+      "extension": ".mkv",
+      "media_type": "video/matroska",
+      "top_level": "video",
+      "subtype": "matroska"
+    },
+    {
+      "extension": ".mov",
+      "media_type": "video/quicktime",
+      "top_level": "video",
+      "subtype": "quicktime"
+    },
+    {
+      "extension": ".movie",
+      "media_type": "video/x-sgi-movie",
+      "top_level": "video",
+      "subtype": "x-sgi-movie"
+    },
+    {
+      "extension": ".mp2",
+      "media_type": "audio/mpeg",
+      "top_level": "audio",
+      "subtype": "mpeg"
+    },
+    {
+      "extension": ".mp3",
+      "media_type": "audio/mpeg",
+      "top_level": "audio",
+      "subtype": "mpeg"
+    },
+    {
+      "extension": ".mp4",
+      "media_type": "video/mp4",
+      "top_level": "video",
+      "subtype": "mp4"
+    },
+    {
+      "extension": ".mpa",
+      "media_type": "video/mpeg",
+      "top_level": "video",
+      "subtype": "mpeg"
+    },
+    {
+      "extension": ".mpe",
+      "media_type": "video/mpeg",
+      "top_level": "video",
+      "subtype": "mpeg"
+    },
+    {
+      "extension": ".mpeg",
+      "media_type": "video/mpeg",
+      "top_level": "video",
+      "subtype": "mpeg"
+    },
+    {
+      "extension": ".mpg",
+      "media_type": "video/mpeg",
+      "top_level": "video",
+      "subtype": "mpeg"
+    },
+    {
+      "extension": ".ms",
+      "media_type": "application/x-troff-ms",
+      "top_level": "application",
+      "subtype": "x-troff-ms"
+    },
+    {
+      "extension": ".n3",
+      "media_type": "text/n3",
+      "top_level": "text",
+      "subtype": "n3"
+    },
+    {
+      "extension": ".nc",
+      "media_type": "application/x-netcdf",
+      "top_level": "application",
+      "subtype": "x-netcdf"
+    },
+    {
+      "extension": ".nq",
+      "media_type": "application/n-quads",
+      "top_level": "application",
+      "subtype": "n-quads"
+    },
+    {
+      "extension": ".nt",
+      "media_type": "application/n-triples",
+      "top_level": "application",
+      "subtype": "n-triples"
+    },
+    {
+      "extension": ".nws",
+      "media_type": "message/rfc822",
+      "top_level": "message",
+      "subtype": "rfc822"
+    },
+    {
+      "extension": ".o",
+      "media_type": "application/octet-stream",
+      "top_level": "application",
+      "subtype": "octet-stream"
+    },
+    {
+      "extension": ".obj",
+      "media_type": "application/octet-stream",
+      "top_level": "application",
+      "subtype": "octet-stream"
+    },
+    {
+      "extension": ".oda",
+      "media_type": "application/oda",
+      "top_level": "application",
+      "subtype": "oda"
+    },
+    {
+      "extension": ".odg",
+      "media_type": "application/vnd.oasis.opendocument.graphics",
+      "top_level": "application",
+      "subtype": "vnd.oasis.opendocument.graphics"
+    },
+    {
+      "extension": ".odp",
+      "media_type": "application/vnd.oasis.opendocument.presentation",
+      "top_level": "application",
+      "subtype": "vnd.oasis.opendocument.presentation"
+    },
+    {
+      "extension": ".ods",
+      "media_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "top_level": "application",
+      "subtype": "vnd.oasis.opendocument.spreadsheet"
+    },
+    {
+      "extension": ".odt",
+      "media_type": "application/vnd.oasis.opendocument.text",
+      "top_level": "application",
+      "subtype": "vnd.oasis.opendocument.text"
+    },
+    {
+      "extension": ".ogg",
+      "media_type": "audio/ogg",
+      "top_level": "audio",
+      "subtype": "ogg"
+    },
+    {
+      "extension": ".ogv",
+      "media_type": "video/ogg",
+      "top_level": "video",
+      "subtype": "ogg"
+    },
+    {
+      "extension": ".ogx",
+      "media_type": "application/ogg",
+      "top_level": "application",
+      "subtype": "ogg"
+    },
+    {
+      "extension": ".opus",
+      "media_type": "audio/opus",
+      "top_level": "audio",
+      "subtype": "opus"
+    },
+    {
+      "extension": ".otf",
+      "media_type": "font/otf",
+      "top_level": "font",
+      "subtype": "otf"
+    },
+    {
+      "extension": ".p12",
+      "media_type": "application/x-pkcs12",
+      "top_level": "application",
+      "subtype": "x-pkcs12"
+    },
+    {
+      "extension": ".p7c",
+      "media_type": "application/pkcs7-mime",
+      "top_level": "application",
+      "subtype": "pkcs7-mime"
+    },
+    {
+      "extension": ".pbm",
+      "media_type": "image/x-portable-bitmap",
+      "top_level": "image",
+      "subtype": "x-portable-bitmap"
+    },
+    {
+      "extension": ".pdf",
+      "media_type": "application/pdf",
+      "top_level": "application",
+      "subtype": "pdf"
+    },
+    {
+      "extension": ".pfx",
+      "media_type": "application/x-pkcs12",
+      "top_level": "application",
+      "subtype": "x-pkcs12"
+    },
+    {
+      "extension": ".pgm",
+      "media_type": "image/x-portable-graymap",
+      "top_level": "image",
+      "subtype": "x-portable-graymap"
+    },
+    {
+      "extension": ".php",
+      "media_type": "application/x-httpd-php",
+      "top_level": "application",
+      "subtype": "x-httpd-php"
+    },
+    {
+      "extension": ".pl",
+      "media_type": "text/plain",
+      "top_level": "text",
+      "subtype": "plain"
+    },
+    {
+      "extension": ".png",
+      "media_type": "image/png",
+      "top_level": "image",
+      "subtype": "png"
+    },
+    {
+      "extension": ".pnm",
+      "media_type": "image/x-portable-anymap",
+      "top_level": "image",
+      "subtype": "x-portable-anymap"
+    },
+    {
+      "extension": ".pot",
+      "media_type": "application/vnd.ms-powerpoint",
+      "top_level": "application",
+      "subtype": "vnd.ms-powerpoint"
+    },
+    {
+      "extension": ".ppa",
+      "media_type": "application/vnd.ms-powerpoint",
+      "top_level": "application",
+      "subtype": "vnd.ms-powerpoint"
+    },
+    {
+      "extension": ".ppm",
+      "media_type": "image/x-portable-pixmap",
+      "top_level": "image",
+      "subtype": "x-portable-pixmap"
+    },
+    {
+      "extension": ".pps",
+      "media_type": "application/vnd.ms-powerpoint",
+      "top_level": "application",
+      "subtype": "vnd.ms-powerpoint"
+    },
+    {
+      "extension": ".ppt",
+      "media_type": "application/vnd.ms-powerpoint",
+      "top_level": "application",
+      "subtype": "vnd.ms-powerpoint"
+    },
+    {
+      "extension": ".pptx",
+      "media_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "top_level": "application",
+      "subtype": "vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "extension": ".ps",
+      "media_type": "application/postscript",
+      "top_level": "application",
+      "subtype": "postscript"
+    },
+    {
+      "extension": ".pwz",
+      "media_type": "application/vnd.ms-powerpoint",
+      "top_level": "application",
+      "subtype": "vnd.ms-powerpoint"
+    },
+    {
+      "extension": ".py",
+      "media_type": "text/x-python",
+      "top_level": "text",
+      "subtype": "x-python"
+    },
+    {
+      "extension": ".pyc",
+      "media_type": "application/x-python-code",
+      "top_level": "application",
+      "subtype": "x-python-code"
+    },
+    {
+      "extension": ".pyo",
+      "media_type": "application/x-python-code",
+      "top_level": "application",
+      "subtype": "x-python-code"
+    },
+    {
+      "extension": ".qt",
+      "media_type": "video/quicktime",
+      "top_level": "video",
+      "subtype": "quicktime"
+    },
+    {
+      "extension": ".ra",
+      "media_type": "audio/x-pn-realaudio",
+      "top_level": "audio",
+      "subtype": "x-pn-realaudio"
+    },
+    {
+      "extension": ".ram",
+      "media_type": "application/x-pn-realaudio",
+      "top_level": "application",
+      "subtype": "x-pn-realaudio"
+    },
+    {
+      "extension": ".rar",
+      "media_type": "application/vnd.rar",
+      "top_level": "application",
+      "subtype": "vnd.rar"
+    },
+    {
+      "extension": ".ras",
+      "media_type": "image/x-cmu-raster",
+      "top_level": "image",
+      "subtype": "x-cmu-raster"
+    },
+    {
+      "extension": ".rdf",
+      "media_type": "application/xml",
+      "top_level": "application",
+      "subtype": "xml"
+    },
+    {
+      "extension": ".rgb",
+      "media_type": "image/x-rgb",
+      "top_level": "image",
+      "subtype": "x-rgb"
+    },
+    {
+      "extension": ".roff",
+      "media_type": "application/x-troff",
+      "top_level": "application",
+      "subtype": "x-troff"
+    },
+    {
+      "extension": ".rpm",
+      "media_type": "application/x-rpm",
+      "top_level": "application",
+      "subtype": "x-rpm"
+    },
+    {
+      "extension": ".rst",
+      "media_type": "text/x-rst",
+      "top_level": "text",
+      "subtype": "x-rst"
+    },
+    {
+      "extension": ".rtf",
+      "media_type": "text/rtf",
+      "top_level": "text",
+      "subtype": "rtf"
+    },
+    {
+      "extension": ".rtx",
+      "media_type": "text/richtext",
+      "top_level": "text",
+      "subtype": "richtext"
+    },
+    {
+      "extension": ".sgm",
+      "media_type": "text/x-sgml",
+      "top_level": "text",
+      "subtype": "x-sgml"
+    },
+    {
+      "extension": ".sgml",
+      "media_type": "text/x-sgml",
+      "top_level": "text",
+      "subtype": "x-sgml"
+    },
+    {
+      "extension": ".sh",
+      "media_type": "application/x-sh",
+      "top_level": "application",
+      "subtype": "x-sh"
+    },
+    {
+      "extension": ".shar",
+      "media_type": "application/x-shar",
+      "top_level": "application",
+      "subtype": "x-shar"
+    },
+    {
+      "extension": ".snd",
+      "media_type": "audio/basic",
+      "top_level": "audio",
+      "subtype": "basic"
+    },
+    {
+      "extension": ".so",
+      "media_type": "application/octet-stream",
+      "top_level": "application",
+      "subtype": "octet-stream"
+    },
+    {
+      "extension": ".src",
+      "media_type": "application/x-wais-source",
+      "top_level": "application",
+      "subtype": "x-wais-source"
+    },
+    {
+      "extension": ".srt",
+      "media_type": "text/plain",
+      "top_level": "text",
+      "subtype": "plain"
+    },
+    {
+      "extension": ".stl",
+      "media_type": "model/stl",
+      "top_level": "model",
+      "subtype": "stl"
+    },
+    {
+      "extension": ".sv4cpio",
+      "media_type": "application/x-sv4cpio",
+      "top_level": "application",
+      "subtype": "x-sv4cpio"
+    },
+    {
+      "extension": ".sv4crc",
+      "media_type": "application/x-sv4crc",
+      "top_level": "application",
+      "subtype": "x-sv4crc"
+    },
+    {
+      "extension": ".svg",
+      "media_type": "image/svg+xml",
+      "top_level": "image",
+      "subtype": "svg+xml"
+    },
+    {
+      "extension": ".swf",
+      "media_type": "application/x-shockwave-flash",
+      "top_level": "application",
+      "subtype": "x-shockwave-flash"
+    },
+    {
+      "extension": ".t",
+      "media_type": "application/x-troff",
+      "top_level": "application",
+      "subtype": "x-troff"
+    },
+    {
+      "extension": ".t38",
+      "media_type": "image/t38",
+      "top_level": "image",
+      "subtype": "t38"
+    },
+    {
+      "extension": ".tar",
+      "media_type": "application/x-tar",
+      "top_level": "application",
+      "subtype": "x-tar"
+    },
+    {
+      "extension": ".tcl",
+      "media_type": "application/x-tcl",
+      "top_level": "application",
+      "subtype": "x-tcl"
+    },
+    {
+      "extension": ".tex",
+      "media_type": "application/x-tex",
+      "top_level": "application",
+      "subtype": "x-tex"
+    },
+    {
+      "extension": ".texi",
+      "media_type": "application/x-texinfo",
+      "top_level": "application",
+      "subtype": "x-texinfo"
+    },
+    {
+      "extension": ".texinfo",
+      "media_type": "application/x-texinfo",
+      "top_level": "application",
+      "subtype": "x-texinfo"
+    },
+    {
+      "extension": ".tfx",
+      "media_type": "image/tiff-fx",
+      "top_level": "image",
+      "subtype": "tiff-fx"
+    },
+    {
+      "extension": ".tif",
+      "media_type": "image/tiff",
+      "top_level": "image",
+      "subtype": "tiff"
+    },
+    {
+      "extension": ".tiff",
+      "media_type": "image/tiff",
+      "top_level": "image",
+      "subtype": "tiff"
+    },
+    {
+      "extension": ".tr",
+      "media_type": "application/x-troff",
+      "top_level": "application",
+      "subtype": "x-troff"
+    },
+    {
+      "extension": ".trig",
+      "media_type": "application/trig",
+      "top_level": "application",
+      "subtype": "trig"
+    },
+    {
+      "extension": ".tsv",
+      "media_type": "text/tab-separated-values",
+      "top_level": "text",
+      "subtype": "tab-separated-values"
+    },
+    {
+      "extension": ".ttf",
+      "media_type": "font/ttf",
+      "top_level": "font",
+      "subtype": "ttf"
+    },
+    {
+      "extension": ".txt",
+      "media_type": "text/plain",
+      "top_level": "text",
+      "subtype": "plain"
+    },
+    {
+      "extension": ".ustar",
+      "media_type": "application/x-ustar",
+      "top_level": "application",
+      "subtype": "x-ustar"
+    },
+    {
+      "extension": ".vcf",
+      "media_type": "text/x-vcard",
+      "top_level": "text",
+      "subtype": "x-vcard"
+    },
+    {
+      "extension": ".vtt",
+      "media_type": "text/vtt",
+      "top_level": "text",
+      "subtype": "vtt"
+    },
+    {
+      "extension": ".wasm",
+      "media_type": "application/wasm",
+      "top_level": "application",
+      "subtype": "wasm"
+    },
+    {
+      "extension": ".wav",
+      "media_type": "audio/vnd.wave",
+      "top_level": "audio",
+      "subtype": "vnd.wave"
+    },
+    {
+      "extension": ".weba",
+      "media_type": "audio/webm",
+      "top_level": "audio",
+      "subtype": "webm"
+    },
+    {
+      "extension": ".webm",
+      "media_type": "video/webm",
+      "top_level": "video",
+      "subtype": "webm"
+    },
+    {
+      "extension": ".webmanifest",
+      "media_type": "application/manifest+json",
+      "top_level": "application",
+      "subtype": "manifest+json"
+    },
+    {
+      "extension": ".webp",
+      "media_type": "image/webp",
+      "top_level": "image",
+      "subtype": "webp"
+    },
+    {
+      "extension": ".wiz",
+      "media_type": "application/msword",
+      "top_level": "application",
+      "subtype": "msword"
+    },
+    {
+      "extension": ".wmf",
+      "media_type": "image/wmf",
+      "top_level": "image",
+      "subtype": "wmf"
+    },
+    {
+      "extension": ".wmv",
+      "media_type": "video/x-ms-wmv",
+      "top_level": "video",
+      "subtype": "x-ms-wmv"
+    },
+    {
+      "extension": ".woff",
+      "media_type": "font/woff",
+      "top_level": "font",
+      "subtype": "woff"
+    },
+    {
+      "extension": ".woff2",
+      "media_type": "font/woff2",
+      "top_level": "font",
+      "subtype": "woff2"
+    },
+    {
+      "extension": ".wsdl",
+      "media_type": "application/xml",
+      "top_level": "application",
+      "subtype": "xml"
+    },
+    {
+      "extension": ".xbm",
+      "media_type": "image/x-xbitmap",
+      "top_level": "image",
+      "subtype": "x-xbitmap"
+    },
+    {
+      "extension": ".xlb",
+      "media_type": "application/vnd.ms-excel",
+      "top_level": "application",
+      "subtype": "vnd.ms-excel"
+    },
+    {
+      "extension": ".xls",
+      "media_type": "application/vnd.ms-excel",
+      "top_level": "application",
+      "subtype": "vnd.ms-excel"
+    },
+    {
+      "extension": ".xlsx",
+      "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "top_level": "application",
+      "subtype": "vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "extension": ".xml",
+      "media_type": "text/xml",
+      "top_level": "text",
+      "subtype": "xml"
+    },
+    {
+      "extension": ".xpdl",
+      "media_type": "application/xml",
+      "top_level": "application",
+      "subtype": "xml"
+    },
+    {
+      "extension": ".xpm",
+      "media_type": "image/x-xpixmap",
+      "top_level": "image",
+      "subtype": "x-xpixmap"
+    },
+    {
+      "extension": ".xsl",
+      "media_type": "application/xml",
+      "top_level": "application",
+      "subtype": "xml"
+    },
+    {
+      "extension": ".xwd",
+      "media_type": "image/x-xwindowdump",
+      "top_level": "image",
+      "subtype": "x-xwindowdump"
+    },
+    {
+      "extension": ".yaml",
+      "media_type": "application/yaml",
+      "top_level": "application",
+      "subtype": "yaml"
+    },
+    {
+      "extension": ".yml",
+      "media_type": "application/yaml",
+      "top_level": "application",
+      "subtype": "yaml"
+    },
+    {
+      "extension": ".zip",
+      "media_type": "application/zip",
+      "top_level": "application",
+      "subtype": "zip"
+    }
+  ]
+}

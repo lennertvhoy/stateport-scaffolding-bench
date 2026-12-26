@@ -1,0 +1,2567 @@
+{
+  "block": "Mathematical Operators",
+  "range": "U+2200..U+22FF",
+  "count": 256,
+  "characters": [
+    {
+      "code_point": "U+2200",
+      "decimal": 8704,
+      "hex": "0x2200",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FOR ALL"
+    },
+    {
+      "code_point": "U+2201",
+      "decimal": 8705,
+      "hex": "0x2201",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "COMPLEMENT"
+    },
+    {
+      "code_point": "U+2202",
+      "decimal": 8706,
+      "hex": "0x2202",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "PARTIAL DIFFERENTIAL"
+    },
+    {
+      "code_point": "U+2203",
+      "decimal": 8707,
+      "hex": "0x2203",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "THERE EXISTS"
+    },
+    {
+      "code_point": "U+2204",
+      "decimal": 8708,
+      "hex": "0x2204",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "THERE DOES NOT EXIST"
+    },
+    {
+      "code_point": "U+2205",
+      "decimal": 8709,
+      "hex": "0x2205",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EMPTY SET"
+    },
+    {
+      "code_point": "U+2206",
+      "decimal": 8710,
+      "hex": "0x2206",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INCREMENT"
+    },
+    {
+      "code_point": "U+2207",
+      "decimal": 8711,
+      "hex": "0x2207",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NABLA"
+    },
+    {
+      "code_point": "U+2208",
+      "decimal": 8712,
+      "hex": "0x2208",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ELEMENT OF"
+    },
+    {
+      "code_point": "U+2209",
+      "decimal": 8713,
+      "hex": "0x2209",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT AN ELEMENT OF"
+    },
+    {
+      "code_point": "U+220A",
+      "decimal": 8714,
+      "hex": "0x220a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SMALL ELEMENT OF"
+    },
+    {
+      "code_point": "U+220B",
+      "decimal": 8715,
+      "hex": "0x220b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CONTAINS AS MEMBER"
+    },
+    {
+      "code_point": "U+220C",
+      "decimal": 8716,
+      "hex": "0x220c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT CONTAIN AS MEMBER"
+    },
+    {
+      "code_point": "U+220D",
+      "decimal": 8717,
+      "hex": "0x220d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SMALL CONTAINS AS MEMBER"
+    },
+    {
+      "code_point": "U+220E",
+      "decimal": 8718,
+      "hex": "0x220e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "END OF PROOF"
+    },
+    {
+      "code_point": "U+220F",
+      "decimal": 8719,
+      "hex": "0x220f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "N-ARY PRODUCT"
+    },
+    {
+      "code_point": "U+2210",
+      "decimal": 8720,
+      "hex": "0x2210",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "N-ARY COPRODUCT"
+    },
+    {
+      "code_point": "U+2211",
+      "decimal": 8721,
+      "hex": "0x2211",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "N-ARY SUMMATION"
+    },
+    {
+      "code_point": "U+2212",
+      "decimal": 8722,
+      "hex": "0x2212",
+      "category": "Sm",
+      "bidi": "ES",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MINUS SIGN"
+    },
+    {
+      "code_point": "U+2213",
+      "decimal": 8723,
+      "hex": "0x2213",
+      "category": "Sm",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MINUS-OR-PLUS SIGN"
+    },
+    {
+      "code_point": "U+2214",
+      "decimal": 8724,
+      "hex": "0x2214",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOT PLUS"
+    },
+    {
+      "code_point": "U+2215",
+      "decimal": 8725,
+      "hex": "0x2215",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DIVISION SLASH"
+    },
+    {
+      "code_point": "U+2216",
+      "decimal": 8726,
+      "hex": "0x2216",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SET MINUS"
+    },
+    {
+      "code_point": "U+2217",
+      "decimal": 8727,
+      "hex": "0x2217",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ASTERISK OPERATOR"
+    },
+    {
+      "code_point": "U+2218",
+      "decimal": 8728,
+      "hex": "0x2218",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RING OPERATOR"
+    },
+    {
+      "code_point": "U+2219",
+      "decimal": 8729,
+      "hex": "0x2219",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BULLET OPERATOR"
+    },
+    {
+      "code_point": "U+221A",
+      "decimal": 8730,
+      "hex": "0x221a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SQUARE ROOT"
+    },
+    {
+      "code_point": "U+221B",
+      "decimal": 8731,
+      "hex": "0x221b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CUBE ROOT"
+    },
+    {
+      "code_point": "U+221C",
+      "decimal": 8732,
+      "hex": "0x221c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "FOURTH ROOT"
+    },
+    {
+      "code_point": "U+221D",
+      "decimal": 8733,
+      "hex": "0x221d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "PROPORTIONAL TO"
+    },
+    {
+      "code_point": "U+221E",
+      "decimal": 8734,
+      "hex": "0x221e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INFINITY"
+    },
+    {
+      "code_point": "U+221F",
+      "decimal": 8735,
+      "hex": "0x221f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT ANGLE"
+    },
+    {
+      "code_point": "U+2220",
+      "decimal": 8736,
+      "hex": "0x2220",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ANGLE"
+    },
+    {
+      "code_point": "U+2221",
+      "decimal": 8737,
+      "hex": "0x2221",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEASURED ANGLE"
+    },
+    {
+      "code_point": "U+2222",
+      "decimal": 8738,
+      "hex": "0x2222",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SPHERICAL ANGLE"
+    },
+    {
+      "code_point": "U+2223",
+      "decimal": 8739,
+      "hex": "0x2223",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIVIDES"
+    },
+    {
+      "code_point": "U+2224",
+      "decimal": 8740,
+      "hex": "0x2224",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT DIVIDE"
+    },
+    {
+      "code_point": "U+2225",
+      "decimal": 8741,
+      "hex": "0x2225",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PARALLEL TO"
+    },
+    {
+      "code_point": "U+2226",
+      "decimal": 8742,
+      "hex": "0x2226",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT PARALLEL TO"
+    },
+    {
+      "code_point": "U+2227",
+      "decimal": 8743,
+      "hex": "0x2227",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOGICAL AND"
+    },
+    {
+      "code_point": "U+2228",
+      "decimal": 8744,
+      "hex": "0x2228",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOGICAL OR"
+    },
+    {
+      "code_point": "U+2229",
+      "decimal": 8745,
+      "hex": "0x2229",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INTERSECTION"
+    },
+    {
+      "code_point": "U+222A",
+      "decimal": 8746,
+      "hex": "0x222a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UNION"
+    },
+    {
+      "code_point": "U+222B",
+      "decimal": 8747,
+      "hex": "0x222b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "INTEGRAL"
+    },
+    {
+      "code_point": "U+222C",
+      "decimal": 8748,
+      "hex": "0x222c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOUBLE INTEGRAL"
+    },
+    {
+      "code_point": "U+222D",
+      "decimal": 8749,
+      "hex": "0x222d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "TRIPLE INTEGRAL"
+    },
+    {
+      "code_point": "U+222E",
+      "decimal": 8750,
+      "hex": "0x222e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CONTOUR INTEGRAL"
+    },
+    {
+      "code_point": "U+222F",
+      "decimal": 8751,
+      "hex": "0x222f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SURFACE INTEGRAL"
+    },
+    {
+      "code_point": "U+2230",
+      "decimal": 8752,
+      "hex": "0x2230",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "VOLUME INTEGRAL"
+    },
+    {
+      "code_point": "U+2231",
+      "decimal": 8753,
+      "hex": "0x2231",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CLOCKWISE INTEGRAL"
+    },
+    {
+      "code_point": "U+2232",
+      "decimal": 8754,
+      "hex": "0x2232",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CLOCKWISE CONTOUR INTEGRAL"
+    },
+    {
+      "code_point": "U+2233",
+      "decimal": 8755,
+      "hex": "0x2233",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ANTICLOCKWISE CONTOUR INTEGRAL"
+    },
+    {
+      "code_point": "U+2234",
+      "decimal": 8756,
+      "hex": "0x2234",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THEREFORE"
+    },
+    {
+      "code_point": "U+2235",
+      "decimal": 8757,
+      "hex": "0x2235",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BECAUSE"
+    },
+    {
+      "code_point": "U+2236",
+      "decimal": 8758,
+      "hex": "0x2236",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RATIO"
+    },
+    {
+      "code_point": "U+2237",
+      "decimal": 8759,
+      "hex": "0x2237",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PROPORTION"
+    },
+    {
+      "code_point": "U+2238",
+      "decimal": 8760,
+      "hex": "0x2238",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOT MINUS"
+    },
+    {
+      "code_point": "U+2239",
+      "decimal": 8761,
+      "hex": "0x2239",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "EXCESS"
+    },
+    {
+      "code_point": "U+223A",
+      "decimal": 8762,
+      "hex": "0x223a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GEOMETRIC PROPORTION"
+    },
+    {
+      "code_point": "U+223B",
+      "decimal": 8763,
+      "hex": "0x223b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "HOMOTHETIC"
+    },
+    {
+      "code_point": "U+223C",
+      "decimal": 8764,
+      "hex": "0x223c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "TILDE OPERATOR"
+    },
+    {
+      "code_point": "U+223D",
+      "decimal": 8765,
+      "hex": "0x223d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "REVERSED TILDE"
+    },
+    {
+      "code_point": "U+223E",
+      "decimal": 8766,
+      "hex": "0x223e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "INVERTED LAZY S"
+    },
+    {
+      "code_point": "U+223F",
+      "decimal": 8767,
+      "hex": "0x223f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SINE WAVE"
+    },
+    {
+      "code_point": "U+2240",
+      "decimal": 8768,
+      "hex": "0x2240",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "WREATH PRODUCT"
+    },
+    {
+      "code_point": "U+2241",
+      "decimal": 8769,
+      "hex": "0x2241",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT TILDE"
+    },
+    {
+      "code_point": "U+2242",
+      "decimal": 8770,
+      "hex": "0x2242",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MINUS TILDE"
+    },
+    {
+      "code_point": "U+2243",
+      "decimal": 8771,
+      "hex": "0x2243",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ASYMPTOTICALLY EQUAL TO"
+    },
+    {
+      "code_point": "U+2244",
+      "decimal": 8772,
+      "hex": "0x2244",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT ASYMPTOTICALLY EQUAL TO"
+    },
+    {
+      "code_point": "U+2245",
+      "decimal": 8773,
+      "hex": "0x2245",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "APPROXIMATELY EQUAL TO"
+    },
+    {
+      "code_point": "U+2246",
+      "decimal": 8774,
+      "hex": "0x2246",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "APPROXIMATELY BUT NOT ACTUALLY EQUAL TO"
+    },
+    {
+      "code_point": "U+2247",
+      "decimal": 8775,
+      "hex": "0x2247",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER APPROXIMATELY NOR ACTUALLY EQUAL TO"
+    },
+    {
+      "code_point": "U+2248",
+      "decimal": 8776,
+      "hex": "0x2248",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ALMOST EQUAL TO"
+    },
+    {
+      "code_point": "U+2249",
+      "decimal": 8777,
+      "hex": "0x2249",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT ALMOST EQUAL TO"
+    },
+    {
+      "code_point": "U+224A",
+      "decimal": 8778,
+      "hex": "0x224a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ALMOST EQUAL OR EQUAL TO"
+    },
+    {
+      "code_point": "U+224B",
+      "decimal": 8779,
+      "hex": "0x224b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "TRIPLE TILDE"
+    },
+    {
+      "code_point": "U+224C",
+      "decimal": 8780,
+      "hex": "0x224c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ALL EQUAL TO"
+    },
+    {
+      "code_point": "U+224D",
+      "decimal": 8781,
+      "hex": "0x224d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+224E",
+      "decimal": 8782,
+      "hex": "0x224e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GEOMETRICALLY EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+224F",
+      "decimal": 8783,
+      "hex": "0x224f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIFFERENCE BETWEEN"
+    },
+    {
+      "code_point": "U+2250",
+      "decimal": 8784,
+      "hex": "0x2250",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "APPROACHES THE LIMIT"
+    },
+    {
+      "code_point": "U+2251",
+      "decimal": 8785,
+      "hex": "0x2251",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GEOMETRICALLY EQUAL TO"
+    },
+    {
+      "code_point": "U+2252",
+      "decimal": 8786,
+      "hex": "0x2252",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "APPROXIMATELY EQUAL TO OR THE IMAGE OF"
+    },
+    {
+      "code_point": "U+2253",
+      "decimal": 8787,
+      "hex": "0x2253",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "IMAGE OF OR APPROXIMATELY EQUAL TO"
+    },
+    {
+      "code_point": "U+2254",
+      "decimal": 8788,
+      "hex": "0x2254",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "COLON EQUALS"
+    },
+    {
+      "code_point": "U+2255",
+      "decimal": 8789,
+      "hex": "0x2255",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "EQUALS COLON"
+    },
+    {
+      "code_point": "U+2256",
+      "decimal": 8790,
+      "hex": "0x2256",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RING IN EQUAL TO"
+    },
+    {
+      "code_point": "U+2257",
+      "decimal": 8791,
+      "hex": "0x2257",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RING EQUAL TO"
+    },
+    {
+      "code_point": "U+2258",
+      "decimal": 8792,
+      "hex": "0x2258",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CORRESPONDS TO"
+    },
+    {
+      "code_point": "U+2259",
+      "decimal": 8793,
+      "hex": "0x2259",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ESTIMATES"
+    },
+    {
+      "code_point": "U+225A",
+      "decimal": 8794,
+      "hex": "0x225a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EQUIANGULAR TO"
+    },
+    {
+      "code_point": "U+225B",
+      "decimal": 8795,
+      "hex": "0x225b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "STAR EQUALS"
+    },
+    {
+      "code_point": "U+225C",
+      "decimal": 8796,
+      "hex": "0x225c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DELTA EQUAL TO"
+    },
+    {
+      "code_point": "U+225D",
+      "decimal": 8797,
+      "hex": "0x225d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EQUAL TO BY DEFINITION"
+    },
+    {
+      "code_point": "U+225E",
+      "decimal": 8798,
+      "hex": "0x225e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MEASURED BY"
+    },
+    {
+      "code_point": "U+225F",
+      "decimal": 8799,
+      "hex": "0x225f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "QUESTIONED EQUAL TO"
+    },
+    {
+      "code_point": "U+2260",
+      "decimal": 8800,
+      "hex": "0x2260",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT EQUAL TO"
+    },
+    {
+      "code_point": "U+2261",
+      "decimal": 8801,
+      "hex": "0x2261",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDENTICAL TO"
+    },
+    {
+      "code_point": "U+2262",
+      "decimal": 8802,
+      "hex": "0x2262",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT IDENTICAL TO"
+    },
+    {
+      "code_point": "U+2263",
+      "decimal": 8803,
+      "hex": "0x2263",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "STRICTLY EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+2264",
+      "decimal": 8804,
+      "hex": "0x2264",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LESS-THAN OR EQUAL TO"
+    },
+    {
+      "code_point": "U+2265",
+      "decimal": 8805,
+      "hex": "0x2265",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "GREATER-THAN OR EQUAL TO"
+    },
+    {
+      "code_point": "U+2266",
+      "decimal": 8806,
+      "hex": "0x2266",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LESS-THAN OVER EQUAL TO"
+    },
+    {
+      "code_point": "U+2267",
+      "decimal": 8807,
+      "hex": "0x2267",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "GREATER-THAN OVER EQUAL TO"
+    },
+    {
+      "code_point": "U+2268",
+      "decimal": 8808,
+      "hex": "0x2268",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LESS-THAN BUT NOT EQUAL TO"
+    },
+    {
+      "code_point": "U+2269",
+      "decimal": 8809,
+      "hex": "0x2269",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "GREATER-THAN BUT NOT EQUAL TO"
+    },
+    {
+      "code_point": "U+226A",
+      "decimal": 8810,
+      "hex": "0x226a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MUCH LESS-THAN"
+    },
+    {
+      "code_point": "U+226B",
+      "decimal": 8811,
+      "hex": "0x226b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MUCH GREATER-THAN"
+    },
+    {
+      "code_point": "U+226C",
+      "decimal": 8812,
+      "hex": "0x226c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BETWEEN"
+    },
+    {
+      "code_point": "U+226D",
+      "decimal": 8813,
+      "hex": "0x226d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+226E",
+      "decimal": 8814,
+      "hex": "0x226e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT LESS-THAN"
+    },
+    {
+      "code_point": "U+226F",
+      "decimal": 8815,
+      "hex": "0x226f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT GREATER-THAN"
+    },
+    {
+      "code_point": "U+2270",
+      "decimal": 8816,
+      "hex": "0x2270",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER LESS-THAN NOR EQUAL TO"
+    },
+    {
+      "code_point": "U+2271",
+      "decimal": 8817,
+      "hex": "0x2271",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER GREATER-THAN NOR EQUAL TO"
+    },
+    {
+      "code_point": "U+2272",
+      "decimal": 8818,
+      "hex": "0x2272",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LESS-THAN OR EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+2273",
+      "decimal": 8819,
+      "hex": "0x2273",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "GREATER-THAN OR EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+2274",
+      "decimal": 8820,
+      "hex": "0x2274",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER LESS-THAN NOR EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+2275",
+      "decimal": 8821,
+      "hex": "0x2275",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER GREATER-THAN NOR EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+2276",
+      "decimal": 8822,
+      "hex": "0x2276",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LESS-THAN OR GREATER-THAN"
+    },
+    {
+      "code_point": "U+2277",
+      "decimal": 8823,
+      "hex": "0x2277",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "GREATER-THAN OR LESS-THAN"
+    },
+    {
+      "code_point": "U+2278",
+      "decimal": 8824,
+      "hex": "0x2278",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER LESS-THAN NOR GREATER-THAN"
+    },
+    {
+      "code_point": "U+2279",
+      "decimal": 8825,
+      "hex": "0x2279",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER GREATER-THAN NOR LESS-THAN"
+    },
+    {
+      "code_point": "U+227A",
+      "decimal": 8826,
+      "hex": "0x227a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "PRECEDES"
+    },
+    {
+      "code_point": "U+227B",
+      "decimal": 8827,
+      "hex": "0x227b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUCCEEDS"
+    },
+    {
+      "code_point": "U+227C",
+      "decimal": 8828,
+      "hex": "0x227c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "PRECEDES OR EQUAL TO"
+    },
+    {
+      "code_point": "U+227D",
+      "decimal": 8829,
+      "hex": "0x227d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUCCEEDS OR EQUAL TO"
+    },
+    {
+      "code_point": "U+227E",
+      "decimal": 8830,
+      "hex": "0x227e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "PRECEDES OR EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+227F",
+      "decimal": 8831,
+      "hex": "0x227f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUCCEEDS OR EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+2280",
+      "decimal": 8832,
+      "hex": "0x2280",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT PRECEDE"
+    },
+    {
+      "code_point": "U+2281",
+      "decimal": 8833,
+      "hex": "0x2281",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT SUCCEED"
+    },
+    {
+      "code_point": "U+2282",
+      "decimal": 8834,
+      "hex": "0x2282",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUBSET OF"
+    },
+    {
+      "code_point": "U+2283",
+      "decimal": 8835,
+      "hex": "0x2283",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUPERSET OF"
+    },
+    {
+      "code_point": "U+2284",
+      "decimal": 8836,
+      "hex": "0x2284",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT A SUBSET OF"
+    },
+    {
+      "code_point": "U+2285",
+      "decimal": 8837,
+      "hex": "0x2285",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT A SUPERSET OF"
+    },
+    {
+      "code_point": "U+2286",
+      "decimal": 8838,
+      "hex": "0x2286",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUBSET OF OR EQUAL TO"
+    },
+    {
+      "code_point": "U+2287",
+      "decimal": 8839,
+      "hex": "0x2287",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUPERSET OF OR EQUAL TO"
+    },
+    {
+      "code_point": "U+2288",
+      "decimal": 8840,
+      "hex": "0x2288",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER A SUBSET OF NOR EQUAL TO"
+    },
+    {
+      "code_point": "U+2289",
+      "decimal": 8841,
+      "hex": "0x2289",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEITHER A SUPERSET OF NOR EQUAL TO"
+    },
+    {
+      "code_point": "U+228A",
+      "decimal": 8842,
+      "hex": "0x228a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUBSET OF WITH NOT EQUAL TO"
+    },
+    {
+      "code_point": "U+228B",
+      "decimal": 8843,
+      "hex": "0x228b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUPERSET OF WITH NOT EQUAL TO"
+    },
+    {
+      "code_point": "U+228C",
+      "decimal": 8844,
+      "hex": "0x228c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MULTISET"
+    },
+    {
+      "code_point": "U+228D",
+      "decimal": 8845,
+      "hex": "0x228d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MULTISET MULTIPLICATION"
+    },
+    {
+      "code_point": "U+228E",
+      "decimal": 8846,
+      "hex": "0x228e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MULTISET UNION"
+    },
+    {
+      "code_point": "U+228F",
+      "decimal": 8847,
+      "hex": "0x228f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SQUARE IMAGE OF"
+    },
+    {
+      "code_point": "U+2290",
+      "decimal": 8848,
+      "hex": "0x2290",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SQUARE ORIGINAL OF"
+    },
+    {
+      "code_point": "U+2291",
+      "decimal": 8849,
+      "hex": "0x2291",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SQUARE IMAGE OF OR EQUAL TO"
+    },
+    {
+      "code_point": "U+2292",
+      "decimal": 8850,
+      "hex": "0x2292",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SQUARE ORIGINAL OF OR EQUAL TO"
+    },
+    {
+      "code_point": "U+2293",
+      "decimal": 8851,
+      "hex": "0x2293",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE CAP"
+    },
+    {
+      "code_point": "U+2294",
+      "decimal": 8852,
+      "hex": "0x2294",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE CUP"
+    },
+    {
+      "code_point": "U+2295",
+      "decimal": 8853,
+      "hex": "0x2295",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED PLUS"
+    },
+    {
+      "code_point": "U+2296",
+      "decimal": 8854,
+      "hex": "0x2296",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED MINUS"
+    },
+    {
+      "code_point": "U+2297",
+      "decimal": 8855,
+      "hex": "0x2297",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED TIMES"
+    },
+    {
+      "code_point": "U+2298",
+      "decimal": 8856,
+      "hex": "0x2298",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CIRCLED DIVISION SLASH"
+    },
+    {
+      "code_point": "U+2299",
+      "decimal": 8857,
+      "hex": "0x2299",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED DOT OPERATOR"
+    },
+    {
+      "code_point": "U+229A",
+      "decimal": 8858,
+      "hex": "0x229a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED RING OPERATOR"
+    },
+    {
+      "code_point": "U+229B",
+      "decimal": 8859,
+      "hex": "0x229b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED ASTERISK OPERATOR"
+    },
+    {
+      "code_point": "U+229C",
+      "decimal": 8860,
+      "hex": "0x229c",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED EQUALS"
+    },
+    {
+      "code_point": "U+229D",
+      "decimal": 8861,
+      "hex": "0x229d",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED DASH"
+    },
+    {
+      "code_point": "U+229E",
+      "decimal": 8862,
+      "hex": "0x229e",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARED PLUS"
+    },
+    {
+      "code_point": "U+229F",
+      "decimal": 8863,
+      "hex": "0x229f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARED MINUS"
+    },
+    {
+      "code_point": "U+22A0",
+      "decimal": 8864,
+      "hex": "0x22a0",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARED TIMES"
+    },
+    {
+      "code_point": "U+22A1",
+      "decimal": 8865,
+      "hex": "0x22a1",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARED DOT OPERATOR"
+    },
+    {
+      "code_point": "U+22A2",
+      "decimal": 8866,
+      "hex": "0x22a2",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT TACK"
+    },
+    {
+      "code_point": "U+22A3",
+      "decimal": 8867,
+      "hex": "0x22a3",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT TACK"
+    },
+    {
+      "code_point": "U+22A4",
+      "decimal": 8868,
+      "hex": "0x22a4",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWN TACK"
+    },
+    {
+      "code_point": "U+22A5",
+      "decimal": 8869,
+      "hex": "0x22a5",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UP TACK"
+    },
+    {
+      "code_point": "U+22A6",
+      "decimal": 8870,
+      "hex": "0x22a6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ASSERTION"
+    },
+    {
+      "code_point": "U+22A7",
+      "decimal": 8871,
+      "hex": "0x22a7",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MODELS"
+    },
+    {
+      "code_point": "U+22A8",
+      "decimal": 8872,
+      "hex": "0x22a8",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "TRUE"
+    },
+    {
+      "code_point": "U+22A9",
+      "decimal": 8873,
+      "hex": "0x22a9",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "FORCES"
+    },
+    {
+      "code_point": "U+22AA",
+      "decimal": 8874,
+      "hex": "0x22aa",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "TRIPLE VERTICAL BAR RIGHT TURNSTILE"
+    },
+    {
+      "code_point": "U+22AB",
+      "decimal": 8875,
+      "hex": "0x22ab",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE"
+    },
+    {
+      "code_point": "U+22AC",
+      "decimal": 8876,
+      "hex": "0x22ac",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT PROVE"
+    },
+    {
+      "code_point": "U+22AD",
+      "decimal": 8877,
+      "hex": "0x22ad",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT TRUE"
+    },
+    {
+      "code_point": "U+22AE",
+      "decimal": 8878,
+      "hex": "0x22ae",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT FORCE"
+    },
+    {
+      "code_point": "U+22AF",
+      "decimal": 8879,
+      "hex": "0x22af",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NEGATED DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE"
+    },
+    {
+      "code_point": "U+22B0",
+      "decimal": 8880,
+      "hex": "0x22b0",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "PRECEDES UNDER RELATION"
+    },
+    {
+      "code_point": "U+22B1",
+      "decimal": 8881,
+      "hex": "0x22b1",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUCCEEDS UNDER RELATION"
+    },
+    {
+      "code_point": "U+22B2",
+      "decimal": 8882,
+      "hex": "0x22b2",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NORMAL SUBGROUP OF"
+    },
+    {
+      "code_point": "U+22B3",
+      "decimal": 8883,
+      "hex": "0x22b3",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CONTAINS AS NORMAL SUBGROUP"
+    },
+    {
+      "code_point": "U+22B4",
+      "decimal": 8884,
+      "hex": "0x22b4",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NORMAL SUBGROUP OF OR EQUAL TO"
+    },
+    {
+      "code_point": "U+22B5",
+      "decimal": 8885,
+      "hex": "0x22b5",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CONTAINS AS NORMAL SUBGROUP OR EQUAL TO"
+    },
+    {
+      "code_point": "U+22B6",
+      "decimal": 8886,
+      "hex": "0x22b6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ORIGINAL OF"
+    },
+    {
+      "code_point": "U+22B7",
+      "decimal": 8887,
+      "hex": "0x22b7",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "IMAGE OF"
+    },
+    {
+      "code_point": "U+22B8",
+      "decimal": 8888,
+      "hex": "0x22b8",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MULTIMAP"
+    },
+    {
+      "code_point": "U+22B9",
+      "decimal": 8889,
+      "hex": "0x22b9",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HERMITIAN CONJUGATE MATRIX"
+    },
+    {
+      "code_point": "U+22BA",
+      "decimal": 8890,
+      "hex": "0x22ba",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INTERCALATE"
+    },
+    {
+      "code_point": "U+22BB",
+      "decimal": 8891,
+      "hex": "0x22bb",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "XOR"
+    },
+    {
+      "code_point": "U+22BC",
+      "decimal": 8892,
+      "hex": "0x22bc",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NAND"
+    },
+    {
+      "code_point": "U+22BD",
+      "decimal": 8893,
+      "hex": "0x22bd",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NOR"
+    },
+    {
+      "code_point": "U+22BE",
+      "decimal": 8894,
+      "hex": "0x22be",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT ANGLE WITH ARC"
+    },
+    {
+      "code_point": "U+22BF",
+      "decimal": 8895,
+      "hex": "0x22bf",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT TRIANGLE"
+    },
+    {
+      "code_point": "U+22C0",
+      "decimal": 8896,
+      "hex": "0x22c0",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "N-ARY LOGICAL AND"
+    },
+    {
+      "code_point": "U+22C1",
+      "decimal": 8897,
+      "hex": "0x22c1",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "N-ARY LOGICAL OR"
+    },
+    {
+      "code_point": "U+22C2",
+      "decimal": 8898,
+      "hex": "0x22c2",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "N-ARY INTERSECTION"
+    },
+    {
+      "code_point": "U+22C3",
+      "decimal": 8899,
+      "hex": "0x22c3",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "N-ARY UNION"
+    },
+    {
+      "code_point": "U+22C4",
+      "decimal": 8900,
+      "hex": "0x22c4",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIAMOND OPERATOR"
+    },
+    {
+      "code_point": "U+22C5",
+      "decimal": 8901,
+      "hex": "0x22c5",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOT OPERATOR"
+    },
+    {
+      "code_point": "U+22C6",
+      "decimal": 8902,
+      "hex": "0x22c6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "STAR OPERATOR"
+    },
+    {
+      "code_point": "U+22C7",
+      "decimal": 8903,
+      "hex": "0x22c7",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIVISION TIMES"
+    },
+    {
+      "code_point": "U+22C8",
+      "decimal": 8904,
+      "hex": "0x22c8",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOWTIE"
+    },
+    {
+      "code_point": "U+22C9",
+      "decimal": 8905,
+      "hex": "0x22c9",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT NORMAL FACTOR SEMIDIRECT PRODUCT"
+    },
+    {
+      "code_point": "U+22CA",
+      "decimal": 8906,
+      "hex": "0x22ca",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT NORMAL FACTOR SEMIDIRECT PRODUCT"
+    },
+    {
+      "code_point": "U+22CB",
+      "decimal": 8907,
+      "hex": "0x22cb",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT SEMIDIRECT PRODUCT"
+    },
+    {
+      "code_point": "U+22CC",
+      "decimal": 8908,
+      "hex": "0x22cc",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT SEMIDIRECT PRODUCT"
+    },
+    {
+      "code_point": "U+22CD",
+      "decimal": 8909,
+      "hex": "0x22cd",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "REVERSED TILDE EQUALS"
+    },
+    {
+      "code_point": "U+22CE",
+      "decimal": 8910,
+      "hex": "0x22ce",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CURLY LOGICAL OR"
+    },
+    {
+      "code_point": "U+22CF",
+      "decimal": 8911,
+      "hex": "0x22cf",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CURLY LOGICAL AND"
+    },
+    {
+      "code_point": "U+22D0",
+      "decimal": 8912,
+      "hex": "0x22d0",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOUBLE SUBSET"
+    },
+    {
+      "code_point": "U+22D1",
+      "decimal": 8913,
+      "hex": "0x22d1",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOUBLE SUPERSET"
+    },
+    {
+      "code_point": "U+22D2",
+      "decimal": 8914,
+      "hex": "0x22d2",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE INTERSECTION"
+    },
+    {
+      "code_point": "U+22D3",
+      "decimal": 8915,
+      "hex": "0x22d3",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE UNION"
+    },
+    {
+      "code_point": "U+22D4",
+      "decimal": 8916,
+      "hex": "0x22d4",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PITCHFORK"
+    },
+    {
+      "code_point": "U+22D5",
+      "decimal": 8917,
+      "hex": "0x22d5",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EQUAL AND PARALLEL TO"
+    },
+    {
+      "code_point": "U+22D6",
+      "decimal": 8918,
+      "hex": "0x22d6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LESS-THAN WITH DOT"
+    },
+    {
+      "code_point": "U+22D7",
+      "decimal": 8919,
+      "hex": "0x22d7",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "GREATER-THAN WITH DOT"
+    },
+    {
+      "code_point": "U+22D8",
+      "decimal": 8920,
+      "hex": "0x22d8",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "VERY MUCH LESS-THAN"
+    },
+    {
+      "code_point": "U+22D9",
+      "decimal": 8921,
+      "hex": "0x22d9",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "VERY MUCH GREATER-THAN"
+    },
+    {
+      "code_point": "U+22DA",
+      "decimal": 8922,
+      "hex": "0x22da",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LESS-THAN EQUAL TO OR GREATER-THAN"
+    },
+    {
+      "code_point": "U+22DB",
+      "decimal": 8923,
+      "hex": "0x22db",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "GREATER-THAN EQUAL TO OR LESS-THAN"
+    },
+    {
+      "code_point": "U+22DC",
+      "decimal": 8924,
+      "hex": "0x22dc",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "EQUAL TO OR LESS-THAN"
+    },
+    {
+      "code_point": "U+22DD",
+      "decimal": 8925,
+      "hex": "0x22dd",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "EQUAL TO OR GREATER-THAN"
+    },
+    {
+      "code_point": "U+22DE",
+      "decimal": 8926,
+      "hex": "0x22de",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "EQUAL TO OR PRECEDES"
+    },
+    {
+      "code_point": "U+22DF",
+      "decimal": 8927,
+      "hex": "0x22df",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "EQUAL TO OR SUCCEEDS"
+    },
+    {
+      "code_point": "U+22E0",
+      "decimal": 8928,
+      "hex": "0x22e0",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT PRECEDE OR EQUAL"
+    },
+    {
+      "code_point": "U+22E1",
+      "decimal": 8929,
+      "hex": "0x22e1",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT SUCCEED OR EQUAL"
+    },
+    {
+      "code_point": "U+22E2",
+      "decimal": 8930,
+      "hex": "0x22e2",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT SQUARE IMAGE OF OR EQUAL TO"
+    },
+    {
+      "code_point": "U+22E3",
+      "decimal": 8931,
+      "hex": "0x22e3",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT SQUARE ORIGINAL OF OR EQUAL TO"
+    },
+    {
+      "code_point": "U+22E4",
+      "decimal": 8932,
+      "hex": "0x22e4",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SQUARE IMAGE OF OR NOT EQUAL TO"
+    },
+    {
+      "code_point": "U+22E5",
+      "decimal": 8933,
+      "hex": "0x22e5",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SQUARE ORIGINAL OF OR NOT EQUAL TO"
+    },
+    {
+      "code_point": "U+22E6",
+      "decimal": 8934,
+      "hex": "0x22e6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LESS-THAN BUT NOT EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+22E7",
+      "decimal": 8935,
+      "hex": "0x22e7",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "GREATER-THAN BUT NOT EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+22E8",
+      "decimal": 8936,
+      "hex": "0x22e8",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "PRECEDES BUT NOT EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+22E9",
+      "decimal": 8937,
+      "hex": "0x22e9",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SUCCEEDS BUT NOT EQUIVALENT TO"
+    },
+    {
+      "code_point": "U+22EA",
+      "decimal": 8938,
+      "hex": "0x22ea",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT NORMAL SUBGROUP OF"
+    },
+    {
+      "code_point": "U+22EB",
+      "decimal": 8939,
+      "hex": "0x22eb",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT CONTAIN AS NORMAL SUBGROUP"
+    },
+    {
+      "code_point": "U+22EC",
+      "decimal": 8940,
+      "hex": "0x22ec",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "NOT NORMAL SUBGROUP OF OR EQUAL TO"
+    },
+    {
+      "code_point": "U+22ED",
+      "decimal": 8941,
+      "hex": "0x22ed",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOES NOT CONTAIN AS NORMAL SUBGROUP OR EQUAL"
+    },
+    {
+      "code_point": "U+22EE",
+      "decimal": 8942,
+      "hex": "0x22ee",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL ELLIPSIS"
+    },
+    {
+      "code_point": "U+22EF",
+      "decimal": 8943,
+      "hex": "0x22ef",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MIDLINE HORIZONTAL ELLIPSIS"
+    },
+    {
+      "code_point": "U+22F0",
+      "decimal": 8944,
+      "hex": "0x22f0",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "UP RIGHT DIAGONAL ELLIPSIS"
+    },
+    {
+      "code_point": "U+22F1",
+      "decimal": 8945,
+      "hex": "0x22f1",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOWN RIGHT DIAGONAL ELLIPSIS"
+    },
+    {
+      "code_point": "U+22F2",
+      "decimal": 8946,
+      "hex": "0x22f2",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ELEMENT OF WITH LONG HORIZONTAL STROKE"
+    },
+    {
+      "code_point": "U+22F3",
+      "decimal": 8947,
+      "hex": "0x22f3",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ELEMENT OF WITH VERTICAL BAR AT END OF HORIZONTAL STROKE"
+    },
+    {
+      "code_point": "U+22F4",
+      "decimal": 8948,
+      "hex": "0x22f4",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SMALL ELEMENT OF WITH VERTICAL BAR AT END OF HORIZONTAL STROKE"
+    },
+    {
+      "code_point": "U+22F5",
+      "decimal": 8949,
+      "hex": "0x22f5",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ELEMENT OF WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+22F6",
+      "decimal": 8950,
+      "hex": "0x22f6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ELEMENT OF WITH OVERBAR"
+    },
+    {
+      "code_point": "U+22F7",
+      "decimal": 8951,
+      "hex": "0x22f7",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SMALL ELEMENT OF WITH OVERBAR"
+    },
+    {
+      "code_point": "U+22F8",
+      "decimal": 8952,
+      "hex": "0x22f8",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ELEMENT OF WITH UNDERBAR"
+    },
+    {
+      "code_point": "U+22F9",
+      "decimal": 8953,
+      "hex": "0x22f9",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "ELEMENT OF WITH TWO HORIZONTAL STROKES"
+    },
+    {
+      "code_point": "U+22FA",
+      "decimal": 8954,
+      "hex": "0x22fa",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CONTAINS WITH LONG HORIZONTAL STROKE"
+    },
+    {
+      "code_point": "U+22FB",
+      "decimal": 8955,
+      "hex": "0x22fb",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CONTAINS WITH VERTICAL BAR AT END OF HORIZONTAL STROKE"
+    },
+    {
+      "code_point": "U+22FC",
+      "decimal": 8956,
+      "hex": "0x22fc",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SMALL CONTAINS WITH VERTICAL BAR AT END OF HORIZONTAL STROKE"
+    },
+    {
+      "code_point": "U+22FD",
+      "decimal": 8957,
+      "hex": "0x22fd",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "CONTAINS WITH OVERBAR"
+    },
+    {
+      "code_point": "U+22FE",
+      "decimal": 8958,
+      "hex": "0x22fe",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SMALL CONTAINS WITH OVERBAR"
+    },
+    {
+      "code_point": "U+22FF",
+      "decimal": 8959,
+      "hex": "0x22ff",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "Z NOTATION BAG MEMBERSHIP"
+    }
+  ]
+}

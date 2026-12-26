@@ -1,0 +1,17 @@
+schema: passive-reference-index-v1
+repository_type: reference_archive
+primary_language: en
+encoding: utf-8
+directories:
+  - path: docs
+    topic: encoding, calendars, typography, packaging
+  - path: docs/adr
+    topic: historical documentation notes
+  - path: docs/reference
+    topic: concise lookup tables
+  - path: docs/archive_catalog
+    topic: static JSON and TXT data tables
+  - path: profiles
+    topic: locale and paper formatting profiles
+  - path: notes
+    topic: PEP history and release logs

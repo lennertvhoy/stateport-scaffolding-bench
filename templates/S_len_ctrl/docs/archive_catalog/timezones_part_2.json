@@ -1,0 +1,906 @@
+{
+  "catalog": "iana_timezones_part_2",
+  "count": 150,
+  "zones": [
+    {
+      "id": "Africa/Accra",
+      "region": "Africa",
+      "city": "Accra",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Asmera",
+      "region": "Africa",
+      "city": "Asmera",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Bissau",
+      "region": "Africa",
+      "city": "Bissau",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Cairo",
+      "region": "Africa",
+      "city": "Cairo",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Dakar",
+      "region": "Africa",
+      "city": "Dakar",
+      "segments": 2
+    },
+    {
+      "id": "Africa/El_Aaiun",
+      "region": "Africa",
+      "city": "El Aaiun",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Johannesburg",
+      "region": "Africa",
+      "city": "Johannesburg",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Kigali",
+      "region": "Africa",
+      "city": "Kigali",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Lome",
+      "region": "Africa",
+      "city": "Lome",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Malabo",
+      "region": "Africa",
+      "city": "Malabo",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Mogadishu",
+      "region": "Africa",
+      "city": "Mogadishu",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Niamey",
+      "region": "Africa",
+      "city": "Niamey",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Sao_Tome",
+      "region": "Africa",
+      "city": "Sao Tome",
+      "segments": 2
+    },
+    {
+      "id": "Africa/Windhoek",
+      "region": "Africa",
+      "city": "Windhoek",
+      "segments": 2
+    },
+    {
+      "id": "America/Antigua",
+      "region": "America",
+      "city": "Antigua",
+      "segments": 2
+    },
+    {
+      "id": "America/Argentina/ComodRivadavia",
+      "region": "America",
+      "city": "ComodRivadavia",
+      "segments": 3
+    },
+    {
+      "id": "America/Argentina/Mendoza",
+      "region": "America",
+      "city": "Mendoza",
+      "segments": 3
+    },
+    {
+      "id": "America/Argentina/San_Luis",
+      "region": "America",
+      "city": "San Luis",
+      "segments": 3
+    },
+    {
+      "id": "America/Asuncion",
+      "region": "America",
+      "city": "Asuncion",
+      "segments": 2
+    },
+    {
+      "id": "America/Bahia_Banderas",
+      "region": "America",
+      "city": "Bahia Banderas",
+      "segments": 2
+    },
+    {
+      "id": "America/Blanc-Sablon",
+      "region": "America",
+      "city": "Blanc-Sablon",
+      "segments": 2
+    },
+    {
+      "id": "America/Buenos_Aires",
+      "region": "America",
+      "city": "Buenos Aires",
+      "segments": 2
+    },
+    {
+      "id": "America/Caracas",
+      "region": "America",
+      "city": "Caracas",
+      "segments": 2
+    },
+    {
+      "id": "America/Chicago",
+      "region": "America",
+      "city": "Chicago",
+      "segments": 2
+    },
+    {
+      "id": "America/Cordoba",
+      "region": "America",
+      "city": "Cordoba",
+      "segments": 2
+    },
+    {
+      "id": "America/Cuiaba",
+      "region": "America",
+      "city": "Cuiaba",
+      "segments": 2
+    },
+    {
+      "id": "America/Dawson_Creek",
+      "region": "America",
+      "city": "Dawson Creek",
+      "segments": 2
+    },
+    {
+      "id": "America/Edmonton",
+      "region": "America",
+      "city": "Edmonton",
+      "segments": 2
+    },
+    {
+      "id": "America/Fort_Nelson",
+      "region": "America",
+      "city": "Fort Nelson",
+      "segments": 2
+    },
+    {
+      "id": "America/Godthab",
+      "region": "America",
+      "city": "Godthab",
+      "segments": 2
+    },
+    {
+      "id": "America/Guadeloupe",
+      "region": "America",
+      "city": "Guadeloupe",
+      "segments": 2
+    },
+    {
+      "id": "America/Halifax",
+      "region": "America",
+      "city": "Halifax",
+      "segments": 2
+    },
+    {
+      "id": "America/Indiana/Knox",
+      "region": "America",
+      "city": "Knox",
+      "segments": 3
+    },
+    {
+      "id": "America/Indiana/Vevay",
+      "region": "America",
+      "city": "Vevay",
+      "segments": 3
+    },
+    {
+      "id": "America/Inuvik",
+      "region": "America",
+      "city": "Inuvik",
+      "segments": 2
+    },
+    {
+      "id": "America/Juneau",
+      "region": "America",
+      "city": "Juneau",
+      "segments": 2
+    },
+    {
+      "id": "America/Kralendijk",
+      "region": "America",
+      "city": "Kralendijk",
+      "segments": 2
+    },
+    {
+      "id": "America/Louisville",
+      "region": "America",
+      "city": "Louisville",
+      "segments": 2
+    },
+    {
+      "id": "America/Manaus",
+      "region": "America",
+      "city": "Manaus",
+      "segments": 2
+    },
+    {
+      "id": "America/Mazatlan",
+      "region": "America",
+      "city": "Mazatlan",
+      "segments": 2
+    },
+    {
+      "id": "America/Metlakatla",
+      "region": "America",
+      "city": "Metlakatla",
+      "segments": 2
+    },
+    {
+      "id": "America/Monterrey",
+      "region": "America",
+      "city": "Monterrey",
+      "segments": 2
+    },
+    {
+      "id": "America/Nassau",
+      "region": "America",
+      "city": "Nassau",
+      "segments": 2
+    },
+    {
+      "id": "America/Noronha",
+      "region": "America",
+      "city": "Noronha",
+      "segments": 2
+    },
+    {
+      "id": "America/Nuuk",
+      "region": "America",
+      "city": "Nuuk",
+      "segments": 2
+    },
+    {
+      "id": "America/Paramaribo",
+      "region": "America",
+      "city": "Paramaribo",
+      "segments": 2
+    },
+    {
+      "id": "America/Porto_Acre",
+      "region": "America",
+      "city": "Porto Acre",
+      "segments": 2
+    },
+    {
+      "id": "America/Rainy_River",
+      "region": "America",
+      "city": "Rainy River",
+      "segments": 2
+    },
+    {
+      "id": "America/Resolute",
+      "region": "America",
+      "city": "Resolute",
+      "segments": 2
+    },
+    {
+      "id": "America/Santarem",
+      "region": "America",
+      "city": "Santarem",
+      "segments": 2
+    },
+    {
+      "id": "America/Scoresbysund",
+      "region": "America",
+      "city": "Scoresbysund",
+      "segments": 2
+    },
+    {
+      "id": "America/St_Johns",
+      "region": "America",
+      "city": "St Johns",
+      "segments": 2
+    },
+    {
+      "id": "America/St_Vincent",
+      "region": "America",
+      "city": "St Vincent",
+      "segments": 2
+    },
+    {
+      "id": "America/Thunder_Bay",
+      "region": "America",
+      "city": "Thunder Bay",
+      "segments": 2
+    },
+    {
+      "id": "America/Vancouver",
+      "region": "America",
+      "city": "Vancouver",
+      "segments": 2
+    },
+    {
+      "id": "America/Yakutat",
+      "region": "America",
+      "city": "Yakutat",
+      "segments": 2
+    },
+    {
+      "id": "Antarctica/DumontDUrville",
+      "region": "Antarctica",
+      "city": "DumontDUrville",
+      "segments": 2
+    },
+    {
+      "id": "Antarctica/Palmer",
+      "region": "Antarctica",
+      "city": "Palmer",
+      "segments": 2
+    },
+    {
+      "id": "Antarctica/Troll",
+      "region": "Antarctica",
+      "city": "Troll",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Almaty",
+      "region": "Asia",
+      "city": "Almaty",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Aqtobe",
+      "region": "Asia",
+      "city": "Aqtobe",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Baghdad",
+      "region": "Asia",
+      "city": "Baghdad",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Barnaul",
+      "region": "Asia",
+      "city": "Barnaul",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Calcutta",
+      "region": "Asia",
+      "city": "Calcutta",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Chungking",
+      "region": "Asia",
+      "city": "Chungking",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Dhaka",
+      "region": "Asia",
+      "city": "Dhaka",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Famagusta",
+      "region": "Asia",
+      "city": "Famagusta",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Ho_Chi_Minh",
+      "region": "Asia",
+      "city": "Ho Chi Minh",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Istanbul",
+      "region": "Asia",
+      "city": "Istanbul",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Kabul",
+      "region": "Asia",
+      "city": "Kabul",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Kathmandu",
+      "region": "Asia",
+      "city": "Kathmandu",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Krasnoyarsk",
+      "region": "Asia",
+      "city": "Krasnoyarsk",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Macao",
+      "region": "Asia",
+      "city": "Macao",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Manila",
+      "region": "Asia",
+      "city": "Manila",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Novosibirsk",
+      "region": "Asia",
+      "city": "Novosibirsk",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Pontianak",
+      "region": "Asia",
+      "city": "Pontianak",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Qyzylorda",
+      "region": "Asia",
+      "city": "Qyzylorda",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Sakhalin",
+      "region": "Asia",
+      "city": "Sakhalin",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Singapore",
+      "region": "Asia",
+      "city": "Singapore",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Tbilisi",
+      "region": "Asia",
+      "city": "Tbilisi",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Thimphu",
+      "region": "Asia",
+      "city": "Thimphu",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Ulaanbaatar",
+      "region": "Asia",
+      "city": "Ulaanbaatar",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Vientiane",
+      "region": "Asia",
+      "city": "Vientiane",
+      "segments": 2
+    },
+    {
+      "id": "Asia/Yekaterinburg",
+      "region": "Asia",
+      "city": "Yekaterinburg",
+      "segments": 2
+    },
+    {
+      "id": "Atlantic/Canary",
+      "region": "Atlantic",
+      "city": "Canary",
+      "segments": 2
+    },
+    {
+      "id": "Atlantic/Jan_Mayen",
+      "region": "Atlantic",
+      "city": "Jan Mayen",
+      "segments": 2
+    },
+    {
+      "id": "Atlantic/St_Helena",
+      "region": "Atlantic",
+      "city": "St Helena",
+      "segments": 2
+    },
+    {
+      "id": "Australia/Brisbane",
+      "region": "Australia",
+      "city": "Brisbane",
+      "segments": 2
+    },
+    {
+      "id": "Australia/Darwin",
+      "region": "Australia",
+      "city": "Darwin",
+      "segments": 2
+    },
+    {
+      "id": "Australia/Lindeman",
+      "region": "Australia",
+      "city": "Lindeman",
+      "segments": 2
+    },
+    {
+      "id": "Australia/North",
+      "region": "Australia",
+      "city": "North",
+      "segments": 2
+    },
+    {
+      "id": "Australia/Sydney",
+      "region": "Australia",
+      "city": "Sydney",
+      "segments": 2
+    },
+    {
+      "id": "Australia/Yancowinna",
+      "region": "Australia",
+      "city": "Yancowinna",
+      "segments": 2
+    },
+    {
+      "id": "Brazil/West",
+      "region": "Brazil",
+      "city": "West",
+      "segments": 2
+    },
+    {
+      "id": "Canada/Central",
+      "region": "Canada",
+      "city": "Central",
+      "segments": 2
+    },
+    {
+      "id": "Canada/Pacific",
+      "region": "Canada",
+      "city": "Pacific",
+      "segments": 2
+    },
+    {
+      "id": "Chile/EasterIsland",
+      "region": "Chile",
+      "city": "EasterIsland",
+      "segments": 2
+    },
+    {
+      "id": "EST5EDT",
+      "region": "Etc",
+      "city": "EST5EDT",
+      "segments": 1
+    },
+    {
+      "id": "Etc/GMT+0",
+      "region": "Etc",
+      "city": "GMT+0",
+      "segments": 2
+    },
+    {
+      "id": "Etc/GMT+12",
+      "region": "Etc",
+      "city": "GMT+12",
+      "segments": 2
+    },
+    {
+      "id": "Etc/GMT+5",
+      "region": "Etc",
+      "city": "GMT+5",
+      "segments": 2
+    },
+    {
+      "id": "Etc/GMT+9",
+      "region": "Etc",
+      "city": "GMT+9",
+      "segments": 2
+    },
+    {
+      "id": "Etc/GMT-11",
+      "region": "Etc",
+      "city": "GMT-11",
+      "segments": 2
+    },
+    {
+      "id": "Etc/GMT-2",
+      "region": "Etc",
+      "city": "GMT-2",
+      "segments": 2
+    },
+    {
+      "id": "Etc/GMT-6",
+      "region": "Etc",
+      "city": "GMT-6",
+      "segments": 2
+    },
+    {
+      "id": "Etc/GMT0",
+      "region": "Etc",
+      "city": "GMT0",
+      "segments": 2
+    },
+    {
+      "id": "Etc/Universal",
+      "region": "Etc",
+      "city": "Universal",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Astrakhan",
+      "region": "Europe",
+      "city": "Astrakhan",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Berlin",
+      "region": "Europe",
+      "city": "Berlin",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Budapest",
+      "region": "Europe",
+      "city": "Budapest",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Dublin",
+      "region": "Europe",
+      "city": "Dublin",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Isle_of_Man",
+      "region": "Europe",
+      "city": "Isle of Man",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Kiev",
+      "region": "Europe",
+      "city": "Kiev",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Ljubljana",
+      "region": "Europe",
+      "city": "Ljubljana",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Malta",
+      "region": "Europe",
+      "city": "Malta",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Moscow",
+      "region": "Europe",
+      "city": "Moscow",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Podgorica",
+      "region": "Europe",
+      "city": "Podgorica",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Samara",
+      "region": "Europe",
+      "city": "Samara",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Simferopol",
+      "region": "Europe",
+      "city": "Simferopol",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Tallinn",
+      "region": "Europe",
+      "city": "Tallinn",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Uzhgorod",
+      "region": "Europe",
+      "city": "Uzhgorod",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Vilnius",
+      "region": "Europe",
+      "city": "Vilnius",
+      "segments": 2
+    },
+    {
+      "id": "Europe/Zaporozhye",
+      "region": "Europe",
+      "city": "Zaporozhye",
+      "segments": 2
+    },
+    {
+      "id": "GB-Eire",
+      "region": "Etc",
+      "city": "GB-Eire",
+      "segments": 1
+    },
+    {
+      "id": "GMT0",
+      "region": "Etc",
+      "city": "GMT0",
+      "segments": 1
+    },
+    {
+      "id": "Iceland",
+      "region": "Etc",
+      "city": "Iceland",
+      "segments": 1
+    },
+    {
+      "id": "Indian/Cocos",
+      "region": "Indian",
+      "city": "Cocos",
+      "segments": 2
+    },
+    {
+      "id": "Indian/Maldives",
+      "region": "Indian",
+      "city": "Maldives",
+      "segments": 2
+    },
+    {
+      "id": "Iran",
+      "region": "Etc",
+      "city": "Iran",
+      "segments": 1
+    },
+    {
+      "id": "Kwajalein",
+      "region": "Etc",
+      "city": "Kwajalein",
+      "segments": 1
+    },
+    {
+      "id": "MST7MDT",
+      "region": "Etc",
+      "city": "MST7MDT",
+      "segments": 1
+    },
+    {
+      "id": "NZ",
+      "region": "Etc",
+      "city": "NZ",
+      "segments": 1
+    },
+    {
+      "id": "PST8PDT",
+      "region": "Etc",
+      "city": "PST8PDT",
+      "segments": 1
+    },
+    {
+      "id": "Pacific/Chatham",
+      "region": "Pacific",
+      "city": "Chatham",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Enderbury",
+      "region": "Pacific",
+      "city": "Enderbury",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Galapagos",
+      "region": "Pacific",
+      "city": "Galapagos",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Honolulu",
+      "region": "Pacific",
+      "city": "Honolulu",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Kosrae",
+      "region": "Pacific",
+      "city": "Kosrae",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Midway",
+      "region": "Pacific",
+      "city": "Midway",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Noumea",
+      "region": "Pacific",
+      "city": "Noumea",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Pohnpei",
+      "region": "Pacific",
+      "city": "Pohnpei",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Saipan",
+      "region": "Pacific",
+      "city": "Saipan",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Tongatapu",
+      "region": "Pacific",
+      "city": "Tongatapu",
+      "segments": 2
+    },
+    {
+      "id": "Pacific/Yap",
+      "region": "Pacific",
+      "city": "Yap",
+      "segments": 2
+    },
+    {
+      "id": "ROK",
+      "region": "Etc",
+      "city": "ROK",
+      "segments": 1
+    },
+    {
+      "id": "US/Alaska",
+      "region": "US",
+      "city": "Alaska",
+      "segments": 2
+    },
+    {
+      "id": "US/East-Indiana",
+      "region": "US",
+      "city": "East-Indiana",
+      "segments": 2
+    },
+    {
+      "id": "US/Michigan",
+      "region": "US",
+      "city": "Michigan",
+      "segments": 2
+    },
+    {
+      "id": "UTC",
+      "region": "Etc",
+      "city": "UTC",
+      "segments": 1
+    },
+    {
+      "id": "Zulu",
+      "region": "Etc",
+      "city": "Zulu",
+      "segments": 1
+    }
+  ]
+}

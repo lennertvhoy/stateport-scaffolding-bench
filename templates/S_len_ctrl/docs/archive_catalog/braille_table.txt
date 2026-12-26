@@ -1,0 +1,10 @@
+Braille Patterns Reference Table
+================================
+Code point range: U+2800 .. U+28FF
+Columns: CODE_POINT | DEC | CAT | BIDI | NAME
+------------------------------------------------------------------------
+    U+2800 | 10240 |  So |    L | BRAILLE PATTERN BLANK
+    U+2801 | 10241 |  So |    L | BRAILLE PATTERN DOTS-1
+    U+2802 | 10242 |  So |    L | BRAILLE PATTERN DOTS-2
+    U+2803 | 10243 |  So |    L | BRAILLE PATTERN DOTS-12
+    U+2804 | 10244 |  So |    L | BRAILLE PATTERN DOTS-3

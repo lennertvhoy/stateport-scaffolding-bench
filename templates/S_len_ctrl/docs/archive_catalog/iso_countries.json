@@ -1,0 +1,598 @@
+{
+  "standard": "ISO-3166-1",
+  "count": 74,
+  "entries": [
+    {
+      "alpha2": "AD",
+      "alpha3": "AND",
+      "name": "Andorra",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "ca"
+    },
+    {
+      "alpha2": "AE",
+      "alpha3": "ARE",
+      "name": "United Arab Emirates",
+      "continent": "Asia",
+      "currency": "AED",
+      "lang": "ar"
+    },
+    {
+      "alpha2": "AF",
+      "alpha3": "AFG",
+      "name": "Afghanistan",
+      "continent": "Asia",
+      "currency": "AFN",
+      "lang": "fa"
+    },
+    {
+      "alpha2": "AL",
+      "alpha3": "ALB",
+      "name": "Albania",
+      "continent": "Europe",
+      "currency": "ALL",
+      "lang": "sq"
+    },
+    {
+      "alpha2": "AM",
+      "alpha3": "ARM",
+      "name": "Armenia",
+      "continent": "Asia",
+      "currency": "AMD",
+      "lang": "hy"
+    },
+    {
+      "alpha2": "AR",
+      "alpha3": "ARG",
+      "name": "Argentina",
+      "continent": "South America",
+      "currency": "ARS",
+      "lang": "es"
+    },
+    {
+      "alpha2": "AT",
+      "alpha3": "AUT",
+      "name": "Austria",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "de"
+    },
+    {
+      "alpha2": "AU",
+      "alpha3": "AUS",
+      "name": "Australia",
+      "continent": "Oceania",
+      "currency": "AUD",
+      "lang": "en"
+    },
+    {
+      "alpha2": "AZ",
+      "alpha3": "AZE",
+      "name": "Azerbaijan",
+      "continent": "Asia",
+      "currency": "AZN",
+      "lang": "az"
+    },
+    {
+      "alpha2": "BA",
+      "alpha3": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "currency": "BAM",
+      "lang": "bs"
+    },
+    {
+      "alpha2": "BD",
+      "alpha3": "BGD",
+      "name": "Bangladesh",
+      "continent": "Asia",
+      "currency": "BDT",
+      "lang": "bn"
+    },
+    {
+      "alpha2": "BE",
+      "alpha3": "BEL",
+      "name": "Belgium",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "nl"
+    },
+    {
+      "alpha2": "BG",
+      "alpha3": "BGR",
+      "name": "Bulgaria",
+      "continent": "Europe",
+      "currency": "BGN",
+      "lang": "bg"
+    },
+    {
+      "alpha2": "BH",
+      "alpha3": "BHR",
+      "name": "Bahrain",
+      "continent": "Asia",
+      "currency": "BHD",
+      "lang": "ar"
+    },
+    {
+      "alpha2": "BR",
+      "alpha3": "BRA",
+      "name": "Brazil",
+      "continent": "South America",
+      "currency": "BRL",
+      "lang": "pt"
+    },
+    {
+      "alpha2": "CA",
+      "alpha3": "CAN",
+      "name": "Canada",
+      "continent": "North America",
+      "currency": "CAD",
+      "lang": "en"
+    },
+    {
+      "alpha2": "CH",
+      "alpha3": "CHE",
+      "name": "Switzerland",
+      "continent": "Europe",
+      "currency": "CHF",
+      "lang": "de"
+    },
+    {
+      "alpha2": "CL",
+      "alpha3": "CHL",
+      "name": "Chile",
+      "continent": "South America",
+      "currency": "CLP",
+      "lang": "es"
+    },
+    {
+      "alpha2": "CN",
+      "alpha3": "CHN",
+      "name": "China",
+      "continent": "Asia",
+      "currency": "CNY",
+      "lang": "zh"
+    },
+    {
+      "alpha2": "CO",
+      "alpha3": "COL",
+      "name": "Colombia",
+      "continent": "South America",
+      "currency": "COP",
+      "lang": "es"
+    },
+    {
+      "alpha2": "CR",
+      "alpha3": "CRI",
+      "name": "Costa Rica",
+      "continent": "North America",
+      "currency": "CRC",
+      "lang": "es"
+    },
+    {
+      "alpha2": "CY",
+      "alpha3": "CYP",
+      "name": "Cyprus",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "el"
+    },
+    {
+      "alpha2": "CZ",
+      "alpha3": "CZE",
+      "name": "Czechia",
+      "continent": "Europe",
+      "currency": "CZK",
+      "lang": "cs"
+    },
+    {
+      "alpha2": "DE",
+      "alpha3": "DEU",
+      "name": "Germany",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "de"
+    },
+    {
+      "alpha2": "DK",
+      "alpha3": "DNK",
+      "name": "Denmark",
+      "continent": "Europe",
+      "currency": "DKK",
+      "lang": "da"
+    },
+    {
+      "alpha2": "EC",
+      "alpha3": "ECU",
+      "name": "Ecuador",
+      "continent": "South America",
+      "currency": "USD",
+      "lang": "es"
+    },
+    {
+      "alpha2": "EE",
+      "alpha3": "EST",
+      "name": "Estonia",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "et"
+    },
+    {
+      "alpha2": "EG",
+      "alpha3": "EGY",
+      "name": "Egypt",
+      "continent": "Africa",
+      "currency": "EGP",
+      "lang": "ar"
+    },
+    {
+      "alpha2": "ES",
+      "alpha3": "ESP",
+      "name": "Spain",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "es"
+    },
+    {
+      "alpha2": "FI",
+      "alpha3": "FIN",
+      "name": "Finland",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "fi"
+    },
+    {
+      "alpha2": "FR",
+      "alpha3": "FRA",
+      "name": "France",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "fr"
+    },
+    {
+      "alpha2": "GB",
+      "alpha3": "GBR",
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "currency": "GBP",
+      "lang": "en"
+    },
+    {
+      "alpha2": "GE",
+      "alpha3": "GEO",
+      "name": "Georgia",
+      "continent": "Asia",
+      "currency": "GEL",
+      "lang": "ka"
+    },
+    {
+      "alpha2": "GR",
+      "alpha3": "GRC",
+      "name": "Greece",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "el"
+    },
+    {
+      "alpha2": "HR",
+      "alpha3": "HRV",
+      "name": "Croatia",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "hr"
+    },
+    {
+      "alpha2": "HU",
+      "alpha3": "HUN",
+      "name": "Hungary",
+      "continent": "Europe",
+      "currency": "HUF",
+      "lang": "hu"
+    },
+    {
+      "alpha2": "ID",
+      "alpha3": "IDN",
+      "name": "Indonesia",
+      "continent": "Asia",
+      "currency": "IDR",
+      "lang": "id"
+    },
+    {
+      "alpha2": "IE",
+      "alpha3": "IRL",
+      "name": "Ireland",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "en"
+    },
+    {
+      "alpha2": "IL",
+      "alpha3": "ISR",
+      "name": "Israel",
+      "continent": "Asia",
+      "currency": "ILS",
+      "lang": "he"
+    },
+    {
+      "alpha2": "IN",
+      "alpha3": "IND",
+      "name": "India",
+      "continent": "Asia",
+      "currency": "INR",
+      "lang": "hi"
+    },
+    {
+      "alpha2": "IS",
+      "alpha3": "ISL",
+      "name": "Iceland",
+      "continent": "Europe",
+      "currency": "ISK",
+      "lang": "is"
+    },
+    {
+      "alpha2": "IT",
+      "alpha3": "ITA",
+      "name": "Italy",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "it"
+    },
+    {
+      "alpha2": "JP",
+      "alpha3": "JPN",
+      "name": "Japan",
+      "continent": "Asia",
+      "currency": "JPY",
+      "lang": "ja"
+    },
+    {
+      "alpha2": "KE",
+      "alpha3": "KEN",
+      "name": "Kenya",
+      "continent": "Africa",
+      "currency": "KES",
+      "lang": "sw"
+    },
+    {
+      "alpha2": "KR",
+      "alpha3": "KOR",
+      "name": "South Korea",
+      "continent": "Asia",
+      "currency": "KRW",
+      "lang": "ko"
+    },
+    {
+      "alpha2": "LT",
+      "alpha3": "LTU",
+      "name": "Lithuania",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "lt"
+    },
+    {
+      "alpha2": "LU",
+      "alpha3": "LUX",
+      "name": "Luxembourg",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "fr"
+    },
+    {
+      "alpha2": "LV",
+      "alpha3": "LVA",
+      "name": "Latvia",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "lv"
+    },
+    {
+      "alpha2": "MA",
+      "alpha3": "MAR",
+      "name": "Morocco",
+      "continent": "Africa",
+      "currency": "MAD",
+      "lang": "ar"
+    },
+    {
+      "alpha2": "MX",
+      "alpha3": "MEX",
+      "name": "Mexico",
+      "continent": "North America",
+      "currency": "MXN",
+      "lang": "es"
+    },
+    {
+      "alpha2": "MY",
+      "alpha3": "MYS",
+      "name": "Malaysia",
+      "continent": "Asia",
+      "currency": "MYR",
+      "lang": "ms"
+    },
+    {
+      "alpha2": "NG",
+      "alpha3": "NGA",
+      "name": "Nigeria",
+      "continent": "Africa",
+      "currency": "NGN",
+      "lang": "en"
+    },
+    {
+      "alpha2": "NL",
+      "alpha3": "NLD",
+      "name": "Netherlands",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "nl"
+    },
+    {
+      "alpha2": "NO",
+      "alpha3": "NOR",
+      "name": "Norway",
+      "continent": "Europe",
+      "currency": "NOK",
+      "lang": "nb"
+    },
+    {
+      "alpha2": "NZ",
+      "alpha3": "NZL",
+      "name": "New Zealand",
+      "continent": "Oceania",
+      "currency": "NZD",
+      "lang": "en"
+    },
+    {
+      "alpha2": "PE",
+      "alpha3": "PER",
+      "name": "Peru",
+      "continent": "South America",
+      "currency": "PEN",
+      "lang": "es"
+    },
+    {
+      "alpha2": "PH",
+      "alpha3": "PHL",
+      "name": "Philippines",
+      "continent": "Asia",
+      "currency": "PHP",
+      "lang": "tl"
+    },
+    {
+      "alpha2": "PL",
+      "alpha3": "POL",
+      "name": "Poland",
+      "continent": "Europe",
+      "currency": "PLN",
+      "lang": "pl"
+    },
+    {
+      "alpha2": "PT",
+      "alpha3": "PRT",
+      "name": "Portugal",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "pt"
+    },
+    {
+      "alpha2": "RO",
+      "alpha3": "ROU",
+      "name": "Romania",
+      "continent": "Europe",
+      "currency": "RON",
+      "lang": "ro"
+    },
+    {
+      "alpha2": "RS",
+      "alpha3": "SRB",
+      "name": "Serbia",
+      "continent": "Europe",
+      "currency": "RSD",
+      "lang": "sr"
+    },
+    {
+      "alpha2": "SA",
+      "alpha3": "SAU",
+      "name": "Saudi Arabia",
+      "continent": "Asia",
+      "currency": "SAR",
+      "lang": "ar"
+    },
+    {
+      "alpha2": "SE",
+      "alpha3": "SWE",
+      "name": "Sweden",
+      "continent": "Europe",
+      "currency": "SEK",
+      "lang": "sv"
+    },
+    {
+      "alpha2": "SG",
+      "alpha3": "SGP",
+      "name": "Singapore",
+      "continent": "Asia",
+      "currency": "SGD",
+      "lang": "en"
+    },
+    {
+      "alpha2": "SI",
+      "alpha3": "SVN",
+      "name": "Slovenia",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "sl"
+    },
+    {
+      "alpha2": "SK",
+      "alpha3": "SVK",
+      "name": "Slovakia",
+      "continent": "Europe",
+      "currency": "EUR",
+      "lang": "sk"
+    },
+    {
+      "alpha2": "TH",
+      "alpha3": "THA",
+      "name": "Thailand",
+      "continent": "Asia",
+      "currency": "THB",
+      "lang": "th"
+    },
+    {
+      "alpha2": "TR",
+      "alpha3": "TUR",
+      "name": "Turkey",
+      "continent": "Asia",
+      "currency": "TRY",
+      "lang": "tr"
+    },
+    {
+      "alpha2": "TW",
+      "alpha3": "TWN",
+      "name": "Taiwan",
+      "continent": "Asia",
+      "currency": "TWD",
+      "lang": "zh"
+    },
+    {
+      "alpha2": "UA",
+      "alpha3": "UKR",
+      "name": "Ukraine",
+      "continent": "Europe",
+      "currency": "UAH",
+      "lang": "uk"
+    },
+    {
+      "alpha2": "US",
+      "alpha3": "USA",
+      "name": "United States",
+      "continent": "North America",
+      "currency": "USD",
+      "lang": "en"
+    },
+    {
+      "alpha2": "UY",
+      "alpha3": "URY",
+      "name": "Uruguay",
+      "continent": "South America",
+      "currency": "UYU",
+      "lang": "es"
+    },
+    {
+      "alpha2": "VN",
+      "alpha3": "VNM",
+      "name": "Vietnam",
+      "continent": "Asia",
+      "currency": "VND",
+      "lang": "vi"
+    },
+    {
+      "alpha2": "ZA",
+      "alpha3": "ZAF",
+      "name": "South Africa",
+      "continent": "Africa",
+      "currency": "ZAR",
+      "lang": "en"
+    }
+  ]
+}

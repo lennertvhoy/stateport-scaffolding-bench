@@ -1,0 +1,279 @@
+{
+  "entries": [
+    {
+      "pep": "PEP 1",
+      "year": 1999,
+      "summary": "Document describing the historical format of Python Enhancement Proposals."
+    },
+    {
+      "pep": "PEP 8",
+      "year": 2001,
+      "summary": "Published community formatting conventions for indentation, spacing, and naming."
+    },
+    {
+      "pep": "PEP 20",
+      "year": 2004,
+      "summary": "Collection of nineteen short aphorisms known as the Zen of Python."
+    },
+    {
+      "pep": "PEP 227",
+      "year": 2001,
+      "summary": "Introduced statically nested lexical scopes across Python functions."
+    },
+    {
+      "pep": "PEP 234",
+      "year": 2001,
+      "summary": "Established the iterator protocol based on __iter__ and next methods."
+    },
+    {
+      "pep": "PEP 255",
+      "year": 2001,
+      "summary": "Added generator functions using the yield statement for lazy sequences."
+    },
+    {
+      "pep": "PEP 279",
+      "year": 2002,
+      "summary": "Introduced the enumerate built-in helper for indexed iteration."
+    },
+    {
+      "pep": "PEP 282",
+      "year": 2002,
+      "summary": "Added a structured logging package to the Python standard library."
+    },
+    {
+      "pep": "PEP 289",
+      "year": 2002,
+      "summary": "Added generator expression syntax mirroring list comprehensions."
+    },
+    {
+      "pep": "PEP 302",
+      "year": 2002,
+      "summary": "Documented import hooks and loader interfaces for custom modules."
+    },
+    {
+      "pep": "PEP 318",
+      "year": 2003,
+      "summary": "Defined decorator syntax applied above function and method headers."
+    },
+    {
+      "pep": "PEP 324",
+      "year": 2004,
+      "summary": "Added the subprocess module replacing legacy process creation helpers."
+    },
+    {
+      "pep": "PEP 343",
+      "year": 2005,
+      "summary": "Introduced the with statement and context manager protocol."
+    },
+    {
+      "pep": "PEP 380",
+      "year": 2009,
+      "summary": "Added yield from syntax for delegating execution to sub-generators."
+    },
+    {
+      "pep": "PEP 384",
+      "year": 2009,
+      "summary": "Defined a stable application binary interface subset for C extensions."
+    },
+    {
+      "pep": "PEP 393",
+      "year": 2011,
+      "summary": "Introduced flexible internal string representation for Unicode efficiency."
+    },
+    {
+      "pep": "PEP 405",
+      "year": 2011,
+      "summary": "Added built-in virtual environment support via the venv module."
+    },
+    {
+      "pep": "PEP 420",
+      "year": 2012,
+      "summary": "Supported implicit namespace packages without __init__ files."
+    },
+    {
+      "pep": "PEP 428",
+      "year": 2012,
+      "summary": "Added object-oriented filesystem paths in the pathlib module."
+    },
+    {
+      "pep": "PEP 440",
+      "year": 2013,
+      "summary": "Standardized version identification and dependency specifier strings."
+    },
+    {
+      "pep": "PEP 450",
+      "year": 2013,
+      "summary": "Added the statistics module covering mean, median, and variance."
+    },
+    {
+      "pep": "PEP 465",
+      "year": 2014,
+      "summary": "Added the @ binary operator for matrix multiplication expressions."
+    },
+    {
+      "pep": "PEP 484",
+      "year": 2014,
+      "summary": "Introduced standard syntax and terminology for gradual type hints."
+    },
+    {
+      "pep": "PEP 492",
+      "year": 2015,
+      "summary": "Added native async and await syntax for coroutine definitions."
+    },
+    {
+      "pep": "PEP 498",
+      "year": 2015,
+      "summary": "Introduced literal string interpolation commonly called f-strings."
+    },
+    {
+      "pep": "PEP 506",
+      "year": 2015,
+      "summary": "Added the secrets module for cryptographic random token helpers."
+    },
+    {
+      "pep": "PEP 517",
+      "year": 2015,
+      "summary": "Defined build-backend interface decoupled from setup scripts."
+    },
+    {
+      "pep": "PEP 518",
+      "year": 2016,
+      "summary": "Introduced pyproject.toml for declarative build-system metadata."
+    },
+    {
+      "pep": "PEP 557",
+      "year": 2017,
+      "summary": "Added the dataclasses decorator to reduce boilerplate record classes."
+    },
+    {
+      "pep": "PEP 563",
+      "year": 2017,
+      "summary": "Added postponed evaluation of annotations as optional future import."
+    },
+    {
+      "pep": "PEP 570",
+      "year": 2019,
+      "summary": "Added positional-only parameter marker syntax using a slash."
+    },
+    {
+      "pep": "PEP 572",
+      "year": 2018,
+      "summary": "Introduced assignment expressions using the := syntax."
+    },
+    {
+      "pep": "PEP 584",
+      "year": 2019,
+      "summary": "Added union operators | and |= for dictionary instances."
+    },
+    {
+      "pep": "PEP 585",
+      "year": 2019,
+      "summary": "Enabled built-in collection types in generic type annotations."
+    },
+    {
+      "pep": "PEP 593",
+      "year": 2019,
+      "summary": "Added Annotated metadata wrapper in the typing module."
+    },
+    {
+      "pep": "PEP 604",
+      "year": 2019,
+      "summary": "Allowed writing union type annotations using the | operator."
+    },
+    {
+      "pep": "PEP 614",
+      "year": 2020,
+      "summary": "Relaxed grammar restrictions on decorator expressions."
+    },
+    {
+      "pep": "PEP 615",
+      "year": 2020,
+      "summary": "Added the zoneinfo module exposing IANA time zone definitions."
+    },
+    {
+      "pep": "PEP 616",
+      "year": 2020,
+      "summary": "Added removeprefix and removesuffix string helper methods."
+    },
+    {
+      "pep": "PEP 618",
+      "year": 2020,
+      "summary": "Added an optional strict argument to the zip built-in function."
+    },
+    {
+      "pep": "PEP 621",
+      "year": 2020,
+      "summary": "Standardized storing project metadata in pyproject.toml tables."
+    },
+    {
+      "pep": "PEP 634",
+      "year": 2020,
+      "summary": "Added structural pattern matching with match and case blocks."
+    },
+    {
+      "pep": "PEP 654",
+      "year": 2021,
+      "summary": "Added exception groups and except* syntax for grouped failures."
+    },
+    {
+      "pep": "PEP 657",
+      "year": 2021,
+      "summary": "Included fine-grained expression column ranges in tracebacks."
+    },
+    {
+      "pep": "PEP 673",
+      "year": 2021,
+      "summary": "Added the Self type annotation helper for fluent methods."
+    },
+    {
+      "pep": "PEP 678",
+      "year": 2021,
+      "summary": "Enabled attaching descriptive notes directly to exception objects."
+    },
+    {
+      "pep": "PEP 680",
+      "year": 2022,
+      "summary": "Added the read-only tomllib module for parsing TOML documents."
+    },
+    {
+      "pep": "PEP 684",
+      "year": 2022,
+      "summary": "Supported per-interpreter global interpreter locks in CPython."
+    },
+    {
+      "pep": "PEP 692",
+      "year": 2022,
+      "summary": "Enabled TypedDict typing for arbitrary keyword arguments."
+    },
+    {
+      "pep": "PEP 695",
+      "year": 2022,
+      "summary": "Introduced concise type parameter syntax for generic definitions."
+    },
+    {
+      "pep": "PEP 698",
+      "year": 2022,
+      "summary": "Added the override decorator in the typing module."
+    },
+    {
+      "pep": "PEP 701",
+      "year": 2023,
+      "summary": "Formalized f-string grammar allowing nested quotes and comments."
+    },
+    {
+      "pep": "PEP 703",
+      "year": 2023,
+      "summary": "Outlined optional free-threaded CPython build configuration."
+    },
+    {
+      "pep": "PEP 709",
+      "year": 2023,
+      "summary": "Inlined list, dictionary, and set comprehensions in bytecode."
+    },
+    {
+      "pep": "PEP 742",
+      "year": 2024,
+      "summary": "Added TypeIs narrowing helper complementing TypeGuard."
+    }
+  ]
+}

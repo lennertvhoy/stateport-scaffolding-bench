@@ -1,0 +1,2261 @@
+{
+  "palette": "css_named_colors",
+  "entries": [
+    {
+      "name": "aliceblue",
+      "hex": "#f0f8ff",
+      "rgb": {
+        "r": 240,
+        "g": 248,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.9412,
+        0.9725,
+        1.0
+      ],
+      "relative_luminance": 0.96786,
+      "brightness_255": 246.41
+    },
+    {
+      "name": "antiquewhite",
+      "hex": "#faebd7",
+      "rgb": {
+        "r": 250,
+        "g": 235,
+        "b": 215
+      },
+      "rgb_norm": [
+        0.9804,
+        0.9216,
+        0.8431
+      ],
+      "relative_luminance": 0.92841,
+      "brightness_255": 237.2
+    },
+    {
+      "name": "aqua",
+      "hex": "#00ffff",
+      "rgb": {
+        "r": 0,
+        "g": 255,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "relative_luminance": 0.7874,
+      "brightness_255": 178.75
+    },
+    {
+      "name": "aquamarine",
+      "hex": "#7fffd4",
+      "rgb": {
+        "r": 127,
+        "g": 255,
+        "b": 212
+      },
+      "rgb_norm": [
+        0.498,
+        1.0,
+        0.8314
+      ],
+      "relative_luminance": 0.88111,
+      "brightness_255": 211.83
+    },
+    {
+      "name": "azure",
+      "hex": "#f0ffff",
+      "rgb": {
+        "r": 240,
+        "g": 255,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.9412,
+        1.0,
+        1.0
+      ],
+      "relative_luminance": 0.98749,
+      "brightness_255": 250.51
+    },
+    {
+      "name": "beige",
+      "hex": "#f5f5dc",
+      "rgb": {
+        "r": 245,
+        "g": 245,
+        "b": 220
+      },
+      "rgb_norm": [
+        0.9608,
+        0.9608,
+        0.8627
+      ],
+      "relative_luminance": 0.95371,
+      "brightness_255": 242.15
+    },
+    {
+      "name": "bisque",
+      "hex": "#ffe4c4",
+      "rgb": {
+        "r": 255,
+        "g": 228,
+        "b": 196
+      },
+      "rgb_norm": [
+        1.0,
+        0.8941,
+        0.7686
+      ],
+      "relative_luminance": 0.90757,
+      "brightness_255": 232.42
+    },
+    {
+      "name": "black",
+      "hex": "#000000",
+      "rgb": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "relative_luminance": 0.0,
+      "brightness_255": 0.0
+    },
+    {
+      "name": "blanchedalmond",
+      "hex": "#ffebcd",
+      "rgb": {
+        "r": 255,
+        "g": 235,
+        "b": 205
+      },
+      "rgb_norm": [
+        1.0,
+        0.9216,
+        0.8039
+      ],
+      "relative_luminance": 0.92975,
+      "brightness_255": 237.56
+    },
+    {
+      "name": "blue",
+      "hex": "#0000ff",
+      "rgb": {
+        "r": 0,
+        "g": 0,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "relative_luminance": 0.0722,
+      "brightness_255": 29.07
+    },
+    {
+      "name": "blueviolet",
+      "hex": "#8a2be2",
+      "rgb": {
+        "r": 138,
+        "g": 43,
+        "b": 226
+      },
+      "rgb_norm": [
+        0.5412,
+        0.1686,
+        0.8863
+      ],
+      "relative_luminance": 0.29965,
+      "brightness_255": 92.27
+    },
+    {
+      "name": "brown",
+      "hex": "#a52a2a",
+      "rgb": {
+        "r": 165,
+        "g": 42,
+        "b": 42
+      },
+      "rgb_norm": [
+        0.6471,
+        0.1647,
+        0.1647
+      ],
+      "relative_luminance": 0.26725,
+      "brightness_255": 78.78
+    },
+    {
+      "name": "burlywood",
+      "hex": "#deb887",
+      "rgb": {
+        "r": 222,
+        "g": 184,
+        "b": 135
+      },
+      "rgb_norm": [
+        0.8706,
+        0.7216,
+        0.5294
+      ],
+      "relative_luminance": 0.73938,
+      "brightness_255": 189.78
+    },
+    {
+      "name": "cadetblue",
+      "hex": "#5f9ea0",
+      "rgb": {
+        "r": 95,
+        "g": 158,
+        "b": 160
+      },
+      "rgb_norm": [
+        0.3725,
+        0.6196,
+        0.6275
+      ],
+      "relative_luminance": 0.56765,
+      "brightness_255": 139.39
+    },
+    {
+      "name": "chartreuse",
+      "hex": "#7fff00",
+      "rgb": {
+        "r": 127,
+        "g": 255,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.498,
+        1.0,
+        0.0
+      ],
+      "relative_luminance": 0.82108,
+      "brightness_255": 187.66
+    },
+    {
+      "name": "chocolate",
+      "hex": "#d2691e",
+      "rgb": {
+        "r": 210,
+        "g": 105,
+        "b": 30
+      },
+      "rgb_norm": [
+        0.8235,
+        0.4118,
+        0.1176
+      ],
+      "relative_luminance": 0.47807,
+      "brightness_255": 127.84
+    },
+    {
+      "name": "coral",
+      "hex": "#ff7f50",
+      "rgb": {
+        "r": 255,
+        "g": 127,
+        "b": 80
+      },
+      "rgb_norm": [
+        1.0,
+        0.498,
+        0.3137
+      ],
+      "relative_luminance": 0.59145,
+      "brightness_255": 159.91
+    },
+    {
+      "name": "cornflowerblue",
+      "hex": "#6495ed",
+      "rgb": {
+        "r": 100,
+        "g": 149,
+        "b": 237
+      },
+      "rgb_norm": [
+        0.3922,
+        0.5843,
+        0.9294
+      ],
+      "relative_luminance": 0.56838,
+      "brightness_255": 144.38
+    },
+    {
+      "name": "cornsilk",
+      "hex": "#fff8dc",
+      "rgb": {
+        "r": 255,
+        "g": 248,
+        "b": 220
+      },
+      "rgb_norm": [
+        1.0,
+        0.9725,
+        0.8627
+      ],
+      "relative_luminance": 0.97046,
+      "brightness_255": 246.9
+    },
+    {
+      "name": "crimson",
+      "hex": "#dc143c",
+      "rgb": {
+        "r": 220,
+        "g": 20,
+        "b": 60
+      },
+      "rgb_norm": [
+        0.8627,
+        0.0784,
+        0.2353
+      ],
+      "relative_luminance": 0.2565,
+      "brightness_255": 84.36
+    },
+    {
+      "name": "cyan",
+      "hex": "#00ffff",
+      "rgb": {
+        "r": 0,
+        "g": 255,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "relative_luminance": 0.7874,
+      "brightness_255": 178.75
+    },
+    {
+      "name": "darkblue",
+      "hex": "#00008b",
+      "rgb": {
+        "r": 0,
+        "g": 0,
+        "b": 139
+      },
+      "rgb_norm": [
+        0.0,
+        0.0,
+        0.5451
+      ],
+      "relative_luminance": 0.03936,
+      "brightness_255": 15.85
+    },
+    {
+      "name": "darkcyan",
+      "hex": "#008b8b",
+      "rgb": {
+        "r": 0,
+        "g": 139,
+        "b": 139
+      },
+      "rgb_norm": [
+        0.0,
+        0.5451,
+        0.5451
+      ],
+      "relative_luminance": 0.42921,
+      "brightness_255": 97.44
+    },
+    {
+      "name": "darkgoldenrod",
+      "hex": "#b8860b",
+      "rgb": {
+        "r": 184,
+        "g": 134,
+        "b": 11
+      },
+      "rgb_norm": [
+        0.7216,
+        0.5255,
+        0.0431
+      ],
+      "relative_luminance": 0.53235,
+      "brightness_255": 134.93
+    },
+    {
+      "name": "darkgray",
+      "hex": "#a9a9a9",
+      "rgb": {
+        "r": 169,
+        "g": 169,
+        "b": 169
+      },
+      "rgb_norm": [
+        0.6627,
+        0.6627,
+        0.6627
+      ],
+      "relative_luminance": 0.66275,
+      "brightness_255": 169.0
+    },
+    {
+      "name": "darkgreen",
+      "hex": "#006400",
+      "rgb": {
+        "r": 0,
+        "g": 100,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.0,
+        0.3922,
+        0.0
+      ],
+      "relative_luminance": 0.28047,
+      "brightness_255": 58.7
+    },
+    {
+      "name": "darkkhaki",
+      "hex": "#bdb76b",
+      "rgb": {
+        "r": 189,
+        "g": 183,
+        "b": 107
+      },
+      "rgb_norm": [
+        0.7412,
+        0.7176,
+        0.4196
+      ],
+      "relative_luminance": 0.70113,
+      "brightness_255": 176.13
+    },
+    {
+      "name": "darkmagenta",
+      "hex": "#8b008b",
+      "rgb": {
+        "r": 139,
+        "g": 0,
+        "b": 139
+      },
+      "rgb_norm": [
+        0.5451,
+        0.0,
+        0.5451
+      ],
+      "relative_luminance": 0.15524,
+      "brightness_255": 57.41
+    },
+    {
+      "name": "darkolivegreen",
+      "hex": "#556b2f",
+      "rgb": {
+        "r": 85,
+        "g": 107,
+        "b": 47
+      },
+      "rgb_norm": [
+        0.3333,
+        0.4196,
+        0.1843
+      ],
+      "relative_luminance": 0.38428,
+      "brightness_255": 93.58
+    },
+    {
+      "name": "darkorange",
+      "hex": "#ff8c00",
+      "rgb": {
+        "r": 255,
+        "g": 140,
+        "b": 0
+      },
+      "rgb_norm": [
+        1.0,
+        0.549,
+        0.0
+      ],
+      "relative_luminance": 0.60526,
+      "brightness_255": 158.42
+    },
+    {
+      "name": "darkorchid",
+      "hex": "#9932cc",
+      "rgb": {
+        "r": 153,
+        "g": 50,
+        "b": 204
+      },
+      "rgb_norm": [
+        0.6,
+        0.1961,
+        0.8
+      ],
+      "relative_luminance": 0.32556,
+      "brightness_255": 98.35
+    },
+    {
+      "name": "darkred",
+      "hex": "#8b0000",
+      "rgb": {
+        "r": 139,
+        "g": 0,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.5451,
+        0.0,
+        0.0
+      ],
+      "relative_luminance": 0.11589,
+      "brightness_255": 41.56
+    },
+    {
+      "name": "darksalmon",
+      "hex": "#e9967a",
+      "rgb": {
+        "r": 233,
+        "g": 150,
+        "b": 122
+      },
+      "rgb_norm": [
+        0.9137,
+        0.5882,
+        0.4784
+      ],
+      "relative_luminance": 0.64951,
+      "brightness_255": 171.62
+    },
+    {
+      "name": "darkseagreen",
+      "hex": "#8fbc8f",
+      "rgb": {
+        "r": 143,
+        "g": 188,
+        "b": 143
+      },
+      "rgb_norm": [
+        0.5608,
+        0.7373,
+        0.5608
+      ],
+      "relative_luminance": 0.687,
+      "brightness_255": 169.41
+    },
+    {
+      "name": "darkslateblue",
+      "hex": "#483d8b",
+      "rgb": {
+        "r": 72,
+        "g": 61,
+        "b": 139
+      },
+      "rgb_norm": [
+        0.2824,
+        0.2392,
+        0.5451
+      ],
+      "relative_luminance": 0.27047,
+      "brightness_255": 73.18
+    },
+    {
+      "name": "darkslategray",
+      "hex": "#2f4f4f",
+      "rgb": {
+        "r": 47,
+        "g": 79,
+        "b": 79
+      },
+      "rgb_norm": [
+        0.1843,
+        0.3098,
+        0.3098
+      ],
+      "relative_luminance": 0.28312,
+      "brightness_255": 69.43
+    },
+    {
+      "name": "darkturquoise",
+      "hex": "#00ced1",
+      "rgb": {
+        "r": 0,
+        "g": 206,
+        "b": 209
+      },
+      "rgb_norm": [
+        0.0,
+        0.8078,
+        0.8196
+      ],
+      "relative_luminance": 0.63695,
+      "brightness_255": 144.75
+    },
+    {
+      "name": "darkviolet",
+      "hex": "#9400d3",
+      "rgb": {
+        "r": 148,
+        "g": 0,
+        "b": 211
+      },
+      "rgb_norm": [
+        0.5804,
+        0.0,
+        0.8275
+      ],
+      "relative_luminance": 0.18313,
+      "brightness_255": 68.31
+    },
+    {
+      "name": "deeppink",
+      "hex": "#ff1493",
+      "rgb": {
+        "r": 255,
+        "g": 20,
+        "b": 147
+      },
+      "rgb_norm": [
+        1.0,
+        0.0784,
+        0.5765
+      ],
+      "relative_luminance": 0.31032,
+      "brightness_255": 104.74
+    },
+    {
+      "name": "deepskyblue",
+      "hex": "#00bfff",
+      "rgb": {
+        "r": 0,
+        "g": 191,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.0,
+        0.749,
+        1.0
+      ],
+      "relative_luminance": 0.6079,
+      "brightness_255": 141.19
+    },
+    {
+      "name": "dimgray",
+      "hex": "#696969",
+      "rgb": {
+        "r": 105,
+        "g": 105,
+        "b": 105
+      },
+      "rgb_norm": [
+        0.4118,
+        0.4118,
+        0.4118
+      ],
+      "relative_luminance": 0.41176,
+      "brightness_255": 105.0
+    },
+    {
+      "name": "dodgerblue",
+      "hex": "#1e90ff",
+      "rgb": {
+        "r": 30,
+        "g": 144,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.1176,
+        0.5647,
+        1.0
+      ],
+      "relative_luminance": 0.50109,
+      "brightness_255": 122.57
+    },
+    {
+      "name": "firebrick",
+      "hex": "#b22222",
+      "rgb": {
+        "r": 178,
+        "g": 34,
+        "b": 34
+      },
+      "rgb_norm": [
+        0.698,
+        0.1333,
+        0.1333
+      ],
+      "relative_luminance": 0.25339,
+      "brightness_255": 77.06
+    },
+    {
+      "name": "floralwhite",
+      "hex": "#fffaf0",
+      "rgb": {
+        "r": 255,
+        "g": 250,
+        "b": 240
+      },
+      "rgb_norm": [
+        1.0,
+        0.9804,
+        0.9412
+      ],
+      "relative_luminance": 0.98173,
+      "brightness_255": 250.36
+    },
+    {
+      "name": "forestgreen",
+      "hex": "#228b22",
+      "rgb": {
+        "r": 34,
+        "g": 139,
+        "b": 34
+      },
+      "rgb_norm": [
+        0.1333,
+        0.5451,
+        0.1333
+      ],
+      "relative_luminance": 0.42783,
+      "brightness_255": 95.63
+    },
+    {
+      "name": "fuchsia",
+      "hex": "#ff00ff",
+      "rgb": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      },
+      "rgb_norm": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "relative_luminance": 0.2848,
+      "brightness_255": 105.31
+    },
+    {
+      "name": "gainsboro",
+      "hex": "#dcdcdc",
+      "rgb": {
+        "r": 220,
+        "g": 220,
+        "b": 220
+      },
+      "rgb_norm": [
+        0.8627,
+        0.8627,
+        0.8627
+      ],
+      "relative_luminance": 0.86275,
+      "brightness_255": 220.0
+    },
+    {
+      "name": "ghostwhite",
+      "hex": "#f8f8ff",
+      "rgb": {
+        "r": 248,
+        "g": 248,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.9725,
+        0.9725,
+        1.0
+      ],
+      "relative_luminance": 0.97453,
+      "brightness_255": 248.8
+    },
+    {
+      "name": "gold",
+      "hex": "#ffd700",
+      "rgb": {
+        "r": 255,
+        "g": 215,
+        "b": 0
+      },
+      "rgb_norm": [
+        1.0,
+        0.8431,
+        0.0
+      ],
+      "relative_luminance": 0.81561,
+      "brightness_255": 202.45
+    },
+    {
+      "name": "goldenrod",
+      "hex": "#daa520",
+      "rgb": {
+        "r": 218,
+        "g": 165,
+        "b": 32
+      },
+      "rgb_norm": [
+        0.8549,
+        0.6471,
+        0.1255
+      ],
+      "relative_luminance": 0.65359,
+      "brightness_255": 165.68
+    },
+    {
+      "name": "gray",
+      "hex": "#808080",
+      "rgb": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      },
+      "rgb_norm": [
+        0.502,
+        0.502,
+        0.502
+      ],
+      "relative_luminance": 0.50196,
+      "brightness_255": 128.0
+    },
+    {
+      "name": "green",
+      "hex": "#008000",
+      "rgb": {
+        "r": 0,
+        "g": 128,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.0,
+        0.502,
+        0.0
+      ],
+      "relative_luminance": 0.359,
+      "brightness_255": 75.14
+    },
+    {
+      "name": "greenyellow",
+      "hex": "#adff2f",
+      "rgb": {
+        "r": 173,
+        "g": 255,
+        "b": 47
+      },
+      "rgb_norm": [
+        0.6784,
+        1.0,
+        0.1843
+      ],
+      "relative_luminance": 0.87274,
+      "brightness_255": 206.77
+    },
+    {
+      "name": "honeydew",
+      "hex": "#f0fff0",
+      "rgb": {
+        "r": 240,
+        "g": 255,
+        "b": 240
+      },
+      "rgb_norm": [
+        0.9412,
+        1.0,
+        0.9412
+      ],
+      "relative_luminance": 0.98325,
+      "brightness_255": 248.81
+    },
+    {
+      "name": "hotpink",
+      "hex": "#ff69b4",
+      "rgb": {
+        "r": 255,
+        "g": 105,
+        "b": 180
+      },
+      "rgb_norm": [
+        1.0,
+        0.4118,
+        0.7059
+      ],
+      "relative_luminance": 0.55806,
+      "brightness_255": 158.4
+    },
+    {
+      "name": "indianred",
+      "hex": "#cd5c5c",
+      "rgb": {
+        "r": 205,
+        "g": 92,
+        "b": 92
+      },
+      "rgb_norm": [
+        0.8039,
+        0.3608,
+        0.3608
+      ],
+      "relative_luminance": 0.455,
+      "brightness_255": 125.79
+    },
+    {
+      "name": "indigo",
+      "hex": "#4b0082",
+      "rgb": {
+        "r": 75,
+        "g": 0,
+        "b": 130
+      },
+      "rgb_norm": [
+        0.2941,
+        0.0,
+        0.5098
+      ],
+      "relative_luminance": 0.09934,
+      "brightness_255": 37.25
+    },
+    {
+      "name": "ivory",
+      "hex": "#fffff0",
+      "rgb": {
+        "r": 255,
+        "g": 255,
+        "b": 240
+      },
+      "rgb_norm": [
+        1.0,
+        1.0,
+        0.9412
+      ],
+      "relative_luminance": 0.99575,
+      "brightness_255": 253.29
+    },
+    {
+      "name": "khaki",
+      "hex": "#f0e68c",
+      "rgb": {
+        "r": 240,
+        "g": 230,
+        "b": 140
+      },
+      "rgb_norm": [
+        0.9412,
+        0.902,
+        0.549
+      ],
+      "relative_luminance": 0.88482,
+      "brightness_255": 222.73
+    },
+    {
+      "name": "lavender",
+      "hex": "#e6e6fa",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 250
+      },
+      "rgb_norm": [
+        0.902,
+        0.902,
+        0.9804
+      ],
+      "relative_luminance": 0.90762,
+      "brightness_255": 232.28
+    },
+    {
+      "name": "lavenderblush",
+      "hex": "#fff0f5",
+      "rgb": {
+        "r": 255,
+        "g": 240,
+        "b": 245
+      },
+      "rgb_norm": [
+        1.0,
+        0.9412,
+        0.9608
+      ],
+      "relative_luminance": 0.9551,
+      "brightness_255": 245.06
+    },
+    {
+      "name": "lawngreen",
+      "hex": "#7cfc00",
+      "rgb": {
+        "r": 124,
+        "g": 252,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.4863,
+        0.9882,
+        0.0
+      ],
+      "relative_luminance": 0.81017,
+      "brightness_255": 185.0
+    },
+    {
+      "name": "lemonchiffon",
+      "hex": "#fffacd",
+      "rgb": {
+        "r": 255,
+        "g": 250,
+        "b": 205
+      },
+      "rgb_norm": [
+        1.0,
+        0.9804,
+        0.8039
+      ],
+      "relative_luminance": 0.97182,
+      "brightness_255": 246.37
+    },
+    {
+      "name": "lightblue",
+      "hex": "#add8e6",
+      "rgb": {
+        "r": 173,
+        "g": 216,
+        "b": 230
+      },
+      "rgb_norm": [
+        0.6784,
+        0.8471,
+        0.902
+      ],
+      "relative_luminance": 0.81517,
+      "brightness_255": 204.74
+    },
+    {
+      "name": "lightcoral",
+      "hex": "#f08080",
+      "rgb": {
+        "r": 240,
+        "g": 128,
+        "b": 128
+      },
+      "rgb_norm": [
+        0.9412,
+        0.502,
+        0.502
+      ],
+      "relative_luminance": 0.59534,
+      "brightness_255": 161.49
+    },
+    {
+      "name": "lightcyan",
+      "hex": "#e0ffff",
+      "rgb": {
+        "r": 224,
+        "g": 255,
+        "b": 255
+      },
+      "rgb_norm": [
+        0.8784,
+        1.0,
+        1.0
+      ],
+      "relative_luminance": 0.97415,
+      "brightness_255": 245.73
+    },
+    {
+      "name": "lightgoldenrodyellow",
+      "hex": "#fafad2",
+      "rgb": {
+        "r": 250,
+        "g": 250,
+        "b": 210
+      },
+      "rgb_norm": [
+        0.9804,
+        0.9804,
+        0.8235
+      ],
+      "relative_luminance": 0.96907,
+      "brightness_255": 245.44
+    },
+    {
+      "name": "lightgray",
+      "hex": "#d3d3d3",
+      "rgb": {
+        "r": 211,
+        "g": 211,
+        "b": 211
+      },
+      "rgb_norm": [
+        0.8275,
+        0.8275,
+        0.8275
+      ],
+      "relative_luminance": 0.82745,
+      "brightness_255": 211.0
+    },
+    {
+      "name": "lightgreen",
+      "hex": "#90ee90",
+      "rgb": {
+        "r": 144,
+        "g": 238,
+        "b": 144
+      },
+      "rgb_norm": [
+        0.5647,
+        0.9333,
+        0.5647
+      ],
+      "relative_luminance": 0.82835,
+      "brightness_255": 199.18
+    },
+    {
+      "name": "lightpink",
+      "hex": "#ffb6c1",
+      "rgb": {
+        "r": 255,
+        "g": 182,
+        "b": 193
+      },
+      "rgb_norm": [
+        1.0,
+        0.7137,
+        0.7569
+      ],
+      "relative_luminance": 0.7777,
+      "brightness_255": 205.08
+    },
+    {
+      "name": "lightsalmon",
+      "hex": "#ffa07a",
+      "rgb": {
+        "r": 255,
+        "g": 160,
+        "b": 122
+      },
+      "rgb_norm": [
+        1.0,
+        0.6275,
+        0.4784
+      ],
+      "relative_luminance": 0.6959,
+      "brightness_255": 184.07
+    },
+    {
+      "name": "lightseagreen",
+      "hex": "#20b2aa",
+      "rgb": {
+        "r": 32,
+        "g": 178,
+        "b": 170
+      },
+      "rgb_norm": [
+        0.1255,
+        0.698,
+        0.6667
+      ],
+      "relative_luminance": 0.57405,
+      "brightness_255": 133.43
+    },
+    {
+      "name": "lightskyblue",
+      "hex": "#87cefa",
+      "rgb": {
+        "r": 135,
+        "g": 206,
+        "b": 250
+      },
+      "rgb_norm": [
+        0.5294,
+        0.8078,
+        0.9804
+      ],
+      "relative_luminance": 0.76111,
+      "brightness_255": 189.79
+    },
+    {
+      "name": "lightslategray",
+      "hex": "#778899",
+      "rgb": {
+        "r": 119,
+        "g": 136,
+        "b": 153
+      },
+      "rgb_norm": [
+        0.4667,
+        0.5333,
+        0.6
+      ],
+      "relative_luminance": 0.52397,
+      "brightness_255": 132.85
+    },
+    {
+      "name": "lightsteelblue",
+      "hex": "#b0c4de",
+      "rgb": {
+        "r": 176,
+        "g": 196,
+        "b": 222
+      },
+      "rgb_norm": [
+        0.6902,
+        0.7686,
+        0.8706
+      ],
+      "relative_luminance": 0.75931,
+      "brightness_255": 192.98
+    },
+    {
+      "name": "lightyellow",
+      "hex": "#ffffe0",
+      "rgb": {
+        "r": 255,
+        "g": 255,
+        "b": 224
+      },
+      "rgb_norm": [
+        1.0,
+        1.0,
+        0.8784
+      ],
+      "relative_luminance": 0.99122,
+      "brightness_255": 251.47
+    },
+    {
+      "name": "lime",
+      "hex": "#00ff00",
+      "rgb": {
+        "r": 0,
+        "g": 255,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "relative_luminance": 0.7152,
+      "brightness_255": 149.69
+    },
+    {
+      "name": "limegreen",
+      "hex": "#32cd32",
+      "rgb": {
+        "r": 50,
+        "g": 205,
+        "b": 50
+      },
+      "rgb_norm": [
+        0.1961,
+        0.8039,
+        0.1961
+      ],
+      "relative_luminance": 0.63081,
+      "brightness_255": 140.98
+    },
+    {
+      "name": "linen",
+      "hex": "#faf0e6",
+      "rgb": {
+        "r": 250,
+        "g": 240,
+        "b": 230
+      },
+      "rgb_norm": [
+        0.9804,
+        0.9412,
+        0.902
+      ],
+      "relative_luminance": 0.94668,
+      "brightness_255": 241.85
+    },
+    {
+      "name": "magenta",
+      "hex": "#ff00ff",
+      "rgb": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      },
+      "rgb_norm": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "relative_luminance": 0.2848,
+      "brightness_255": 105.31
+    },
+    {
+      "name": "maroon",
+      "hex": "#800000",
+      "rgb": {
+        "r": 128,
+        "g": 0,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.502,
+        0.0,
+        0.0
+      ],
+      "relative_luminance": 0.10672,
+      "brightness_255": 38.27
+    },
+    {
+      "name": "mediumaquamarine",
+      "hex": "#66cdaa",
+      "rgb": {
+        "r": 102,
+        "g": 205,
+        "b": 170
+      },
+      "rgb_norm": [
+        0.4,
+        0.8039,
+        0.6667
+      ],
+      "relative_luminance": 0.70814,
+      "brightness_255": 170.21
+    },
+    {
+      "name": "mediumblue",
+      "hex": "#0000cd",
+      "rgb": {
+        "r": 0,
+        "g": 0,
+        "b": 205
+      },
+      "rgb_norm": [
+        0.0,
+        0.0,
+        0.8039
+      ],
+      "relative_luminance": 0.05804,
+      "brightness_255": 23.37
+    },
+    {
+      "name": "mediumorchid",
+      "hex": "#ba55d3",
+      "rgb": {
+        "r": 186,
+        "g": 85,
+        "b": 211
+      },
+      "rgb_norm": [
+        0.7294,
+        0.3333,
+        0.8275
+      ],
+      "relative_luminance": 0.45321,
+      "brightness_255": 129.56
+    },
+    {
+      "name": "mediumpurple",
+      "hex": "#9370db",
+      "rgb": {
+        "r": 147,
+        "g": 112,
+        "b": 219
+      },
+      "rgb_norm": [
+        0.5765,
+        0.4392,
+        0.8588
+      ],
+      "relative_luminance": 0.49869,
+      "brightness_255": 134.66
+    },
+    {
+      "name": "mediumseagreen",
+      "hex": "#3cb371",
+      "rgb": {
+        "r": 60,
+        "g": 179,
+        "b": 113
+      },
+      "rgb_norm": [
+        0.2353,
+        0.702,
+        0.4431
+      ],
+      "relative_luminance": 0.58406,
+      "brightness_255": 135.89
+    },
+    {
+      "name": "mediumslateblue",
+      "hex": "#7b68ee",
+      "rgb": {
+        "r": 123,
+        "g": 104,
+        "b": 238
+      },
+      "rgb_norm": [
+        0.4824,
+        0.4078,
+        0.9333
+      ],
+      "relative_luminance": 0.46162,
+      "brightness_255": 124.96
+    },
+    {
+      "name": "mediumspringgreen",
+      "hex": "#00fa9a",
+      "rgb": {
+        "r": 0,
+        "g": 250,
+        "b": 154
+      },
+      "rgb_norm": [
+        0.0,
+        0.9804,
+        0.6039
+      ],
+      "relative_luminance": 0.74478,
+      "brightness_255": 164.31
+    },
+    {
+      "name": "mediumturquoise",
+      "hex": "#48d1cc",
+      "rgb": {
+        "r": 72,
+        "g": 209,
+        "b": 204
+      },
+      "rgb_norm": [
+        0.2824,
+        0.8196,
+        0.8
+      ],
+      "relative_luminance": 0.70397,
+      "brightness_255": 167.47
+    },
+    {
+      "name": "mediumvioletred",
+      "hex": "#c71585",
+      "rgb": {
+        "r": 199,
+        "g": 21,
+        "b": 133
+      },
+      "rgb_norm": [
+        0.7804,
+        0.0824,
+        0.5216
+      ],
+      "relative_luminance": 0.26247,
+      "brightness_255": 86.99
+    },
+    {
+      "name": "midnightblue",
+      "hex": "#191970",
+      "rgb": {
+        "r": 25,
+        "g": 25,
+        "b": 112
+      },
+      "rgb_norm": [
+        0.098,
+        0.098,
+        0.4392
+      ],
+      "relative_luminance": 0.12267,
+      "brightness_255": 34.92
+    },
+    {
+      "name": "mintcream",
+      "hex": "#f5fffa",
+      "rgb": {
+        "r": 245,
+        "g": 255,
+        "b": 250
+      },
+      "rgb_norm": [
+        0.9608,
+        1.0,
+        0.9804
+      ],
+      "relative_luminance": 0.99025,
+      "brightness_255": 251.44
+    },
+    {
+      "name": "mistyrose",
+      "hex": "#ffe4e1",
+      "rgb": {
+        "r": 255,
+        "g": 228,
+        "b": 225
+      },
+      "rgb_norm": [
+        1.0,
+        0.8941,
+        0.8824
+      ],
+      "relative_luminance": 0.91578,
+      "brightness_255": 235.73
+    },
+    {
+      "name": "moccasin",
+      "hex": "#ffe4b5",
+      "rgb": {
+        "r": 255,
+        "g": 228,
+        "b": 181
+      },
+      "rgb_norm": [
+        1.0,
+        0.8941,
+        0.7098
+      ],
+      "relative_luminance": 0.90332,
+      "brightness_255": 230.71
+    },
+    {
+      "name": "navajowhite",
+      "hex": "#ffdead",
+      "rgb": {
+        "r": 255,
+        "g": 222,
+        "b": 173
+      },
+      "rgb_norm": [
+        1.0,
+        0.8706,
+        0.6784
+      ],
+      "relative_luminance": 0.88423,
+      "brightness_255": 226.28
+    },
+    {
+      "name": "navy",
+      "hex": "#000080",
+      "rgb": {
+        "r": 0,
+        "g": 0,
+        "b": 128
+      },
+      "rgb_norm": [
+        0.0,
+        0.0,
+        0.502
+      ],
+      "relative_luminance": 0.03624,
+      "brightness_255": 14.59
+    },
+    {
+      "name": "oldlace",
+      "hex": "#fdf5e6",
+      "rgb": {
+        "r": 253,
+        "g": 245,
+        "b": 230
+      },
+      "rgb_norm": [
+        0.9922,
+        0.9608,
+        0.902
+      ],
+      "relative_luminance": 0.96321,
+      "brightness_255": 245.68
+    },
+    {
+      "name": "olive",
+      "hex": "#808000",
+      "rgb": {
+        "r": 128,
+        "g": 128,
+        "b": 0
+      },
+      "rgb_norm": [
+        0.502,
+        0.502,
+        0.0
+      ],
+      "relative_luminance": 0.46572,
+      "brightness_255": 113.41
+    },
+    {
+      "name": "olivedrab",
+      "hex": "#6b8e23",
+      "rgb": {
+        "r": 107,
+        "g": 142,
+        "b": 35
+      },
+      "rgb_norm": [
+        0.4196,
+        0.5569,
+        0.1373
+      ],
+      "relative_luminance": 0.49739,
+      "brightness_255": 119.34
+    },
+    {
+      "name": "orange",
+      "hex": "#ffa500",
+      "rgb": {
+        "r": 255,
+        "g": 165,
+        "b": 0
+      },
+      "rgb_norm": [
+        1.0,
+        0.6471,
+        0.0
+      ],
+      "relative_luminance": 0.67538,
+      "brightness_255": 173.1
+    },
+    {
+      "name": "orangered",
+      "hex": "#ff4500",
+      "rgb": {
+        "r": 255,
+        "g": 69,
+        "b": 0
+      },
+      "rgb_norm": [
+        1.0,
+        0.2706,
+        0.0
+      ],
+      "relative_luminance": 0.40612,
+      "brightness_255": 116.75
+    },
+    {
+      "name": "orchid",
+      "hex": "#da70d6",
+      "rgb": {
+        "r": 218,
+        "g": 112,
+        "b": 214
+      },
+      "rgb_norm": [
+        0.8549,
+        0.4392,
+        0.8392
+      ],
+      "relative_luminance": 0.55647,
+      "brightness_255": 155.32
+    },
+    {
+      "name": "palegoldenrod",
+      "hex": "#eee8aa",
+      "rgb": {
+        "r": 238,
+        "g": 232,
+        "b": 170
+      },
+      "rgb_norm": [
+        0.9333,
+        0.9098,
+        0.6667
+      ],
+      "relative_luminance": 0.89725,
+      "brightness_255": 226.73
+    },
+    {
+      "name": "palegreen",
+      "hex": "#98fb98",
+      "rgb": {
+        "r": 152,
+        "g": 251,
+        "b": 152
+      },
+      "rgb_norm": [
+        0.5961,
+        0.9843,
+        0.5961
+      ],
+      "relative_luminance": 0.87374,
+      "brightness_255": 210.11
+    },
+    {
+      "name": "paleturquoise",
+      "hex": "#afeeee",
+      "rgb": {
+        "r": 175,
+        "g": 238,
+        "b": 238
+      },
+      "rgb_norm": [
+        0.6863,
+        0.9333,
+        0.9333
+      ],
+      "relative_luminance": 0.88081,
+      "brightness_255": 219.16
+    },
+    {
+      "name": "palevioletred",
+      "hex": "#db7093",
+      "rgb": {
+        "r": 219,
+        "g": 112,
+        "b": 147
+      },
+      "rgb_norm": [
+        0.8588,
+        0.4392,
+        0.5765
+      ],
+      "relative_luminance": 0.53833,
+      "brightness_255": 147.98
+    },
+    {
+      "name": "papayawhip",
+      "hex": "#ffefd5",
+      "rgb": {
+        "r": 255,
+        "g": 239,
+        "b": 213
+      },
+      "rgb_norm": [
+        1.0,
+        0.9373,
+        0.8353
+      ],
+      "relative_luminance": 0.94323,
+      "brightness_255": 240.82
+    },
+    {
+      "name": "peachpuff",
+      "hex": "#ffdab9",
+      "rgb": {
+        "r": 255,
+        "g": 218,
+        "b": 185
+      },
+      "rgb_norm": [
+        1.0,
+        0.8549,
+        0.7255
+      ],
+      "relative_luminance": 0.87641,
+      "brightness_255": 225.3
+    },
+    {
+      "name": "peru",
+      "hex": "#cd853f",
+      "rgb": {
+        "r": 205,
+        "g": 133,
+        "b": 63
+      },
+      "rgb_norm": [
+        0.8039,
+        0.5216,
+        0.2471
+      ],
+      "relative_luminance": 0.56178,
+      "brightness_255": 146.55
+    },
+    {
+      "name": "pink",
+      "hex": "#ffc0cb",
+      "rgb": {
+        "r": 255,
+        "g": 192,
+        "b": 203
+      },
+      "rgb_norm": [
+        1.0,
+        0.7529,
+        0.7961
+      ],
+      "relative_luminance": 0.80858,
+      "brightness_255": 212.09
+    },
+    {
+      "name": "plum",
+      "hex": "#dda0dd",
+      "rgb": {
+        "r": 221,
+        "g": 160,
+        "b": 221
+      },
+      "rgb_norm": [
+        0.8667,
+        0.6275,
+        0.8667
+      ],
+      "relative_luminance": 0.69558,
+      "brightness_255": 185.19
+    },
+    {
+      "name": "powderblue",
+      "hex": "#b0e0e6",
+      "rgb": {
+        "r": 176,
+        "g": 224,
+        "b": 230
+      },
+      "rgb_norm": [
+        0.6902,
+        0.8784,
+        0.902
+      ],
+      "relative_luminance": 0.84011,
+      "brightness_255": 210.33
+    },
+    {
+      "name": "purple",
+      "hex": "#800080",
+      "rgb": {
+        "r": 128,
+        "g": 0,
+        "b": 128
+      },
+      "rgb_norm": [
+        0.502,
+        0.0,
+        0.502
+      ],
+      "relative_luminance": 0.14296,
+      "brightness_255": 52.86
+    },
+    {
+      "name": "rebeccapurple",
+      "hex": "#663399",
+      "rgb": {
+        "r": 102,
+        "g": 51,
+        "b": 153
+      },
+      "rgb_norm": [
+        0.4,
+        0.2,
+        0.6
+      ],
+      "relative_luminance": 0.2714,
+      "brightness_255": 77.88
+    },
+    {
+      "name": "red",
+      "hex": "#ff0000",
+      "rgb": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      },
+      "rgb_norm": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "relative_luminance": 0.2126,
+      "brightness_255": 76.24
+    },
+    {
+      "name": "rosybrown",
+      "hex": "#bc8f8f",
+      "rgb": {
+        "r": 188,
+        "g": 143,
+        "b": 143
+      },
+      "rgb_norm": [
+        0.7373,
+        0.5608,
+        0.5608
+      ],
+      "relative_luminance": 0.5983,
+      "brightness_255": 156.45
+    },
+    {
+      "name": "royalblue",
+      "hex": "#4169e1",
+      "rgb": {
+        "r": 65,
+        "g": 105,
+        "b": 225
+      },
+      "rgb_norm": [
+        0.2549,
+        0.4118,
+        0.8824
+      ],
+      "relative_luminance": 0.41239,
+      "brightness_255": 106.72
+    },
+    {
+      "name": "saddlebrown",
+      "hex": "#8b4513",
+      "rgb": {
+        "r": 139,
+        "g": 69,
+        "b": 19
+      },
+      "rgb_norm": [
+        0.5451,
+        0.2706,
+        0.0745
+      ],
+      "relative_luminance": 0.31479,
+      "brightness_255": 84.23
+    },
+    {
+      "name": "salmon",
+      "hex": "#fa8072",
+      "rgb": {
+        "r": 250,
+        "g": 128,
+        "b": 114
+      },
+      "rgb_norm": [
+        0.9804,
+        0.502,
+        0.4471
+      ],
+      "relative_luminance": 0.59971,
+      "brightness_255": 162.88
+    },
+    {
+      "name": "sandybrown",
+      "hex": "#f4a460",
+      "rgb": {
+        "r": 244,
+        "g": 164,
+        "b": 96
+      },
+      "rgb_norm": [
+        0.9569,
+        0.6431,
+        0.3765
+      ],
+      "relative_luminance": 0.69058,
+      "brightness_255": 180.17
+    },
+    {
+      "name": "seagreen",
+      "hex": "#2e8b57",
+      "rgb": {
+        "r": 46,
+        "g": 139,
+        "b": 87
+      },
+      "rgb_norm": [
+        0.1804,
+        0.5451,
+        0.3412
+      ],
+      "relative_luminance": 0.45284,
+      "brightness_255": 105.27
+    },
+    {
+      "name": "seashell",
+      "hex": "#fff5ee",
+      "rgb": {
+        "r": 255,
+        "g": 245,
+        "b": 238
+      },
+      "rgb_norm": [
+        1.0,
+        0.9608,
+        0.9333
+      ],
+      "relative_luminance": 0.96714,
+      "brightness_255": 247.19
+    },
+    {
+      "name": "sienna",
+      "hex": "#a0522d",
+      "rgb": {
+        "r": 160,
+        "g": 82,
+        "b": 45
+      },
+      "rgb_norm": [
+        0.6275,
+        0.3216,
+        0.1765
+      ],
+      "relative_luminance": 0.37612,
+      "brightness_255": 101.1
+    },
+    {
+      "name": "silver",
+      "hex": "#c0c0c0",
+      "rgb": {
+        "r": 192,
+        "g": 192,
+        "b": 192
+      },
+      "rgb_norm": [
+        0.7529,
+        0.7529,
+        0.7529
+      ],
+      "relative_luminance": 0.75294,
+      "brightness_255": 192.0
+    },
+    {
+      "name": "skyblue",
+      "hex": "#87ceeb",
+      "rgb": {
+        "r": 135,
+        "g": 206,
+        "b": 235
+      },
+      "rgb_norm": [
+        0.5294,
+        0.8078,
+        0.9216
+      ],
+      "relative_luminance": 0.75686,
+      "brightness_255": 188.08
+    },
+    {
+      "name": "slateblue",
+      "hex": "#6a5acd",
+      "rgb": {
+        "r": 106,
+        "g": 90,
+        "b": 205
+      },
+      "rgb_norm": [
+        0.4157,
+        0.3529,
+        0.8039
+      ],
+      "relative_luminance": 0.39884,
+      "brightness_255": 107.89
+    },
+    {
+      "name": "slategray",
+      "hex": "#708090",
+      "rgb": {
+        "r": 112,
+        "g": 128,
+        "b": 144
+      },
+      "rgb_norm": [
+        0.4392,
+        0.502,
+        0.5647
+      ],
+      "relative_luminance": 0.49315,
+      "brightness_255": 125.04
+    },
+    {
+      "name": "snow",
+      "hex": "#fffafa",
+      "rgb": {
+        "r": 255,
+        "g": 250,
+        "b": 250
+      },
+      "rgb_norm": [
+        1.0,
+        0.9804,
+        0.9804
+      ],
+      "relative_luminance": 0.98456,
+      "brightness_255": 251.5
+    },
+    {
+      "name": "springgreen",
+      "hex": "#00ff7f",
+      "rgb": {
+        "r": 0,
+        "g": 255,
+        "b": 127
+      },
+      "rgb_norm": [
+        0.0,
+        1.0,
+        0.498
+      ],
+      "relative_luminance": 0.75116,
+      "brightness_255": 164.16
+    },
+    {
+      "name": "steelblue",
+      "hex": "#4682b4",
+      "rgb": {
+        "r": 70,
+        "g": 130,
+        "b": 180
+      },
+      "rgb_norm": [
+        0.2745,
+        0.5098,
+        0.7059
+      ],
+      "relative_luminance": 0.47394,
+      "brightness_255": 117.76
+    },
+    {
+      "name": "tan",
+      "hex": "#d2b48c",
+      "rgb": {
+        "r": 210,
+        "g": 180,
+        "b": 140
+      },
+      "rgb_norm": [
+        0.8235,
+        0.7059,
+        0.549
+      ],
+      "relative_luminance": 0.71957,
+      "brightness_255": 184.41
+    },
+    {
+      "name": "teal",
+      "hex": "#008080",
+      "rgb": {
+        "r": 0,
+        "g": 128,
+        "b": 128
+      },
+      "rgb_norm": [
+        0.0,
+        0.502,
+        0.502
+      ],
+      "relative_luminance": 0.39524,
+      "brightness_255": 89.73
+    },
+    {
+      "name": "thistle",
+      "hex": "#d8bfd8",
+      "rgb": {
+        "r": 216,
+        "g": 191,
+        "b": 216
+      },
+      "rgb_norm": [
+        0.8471,
+        0.749,
+        0.8471
+      ],
+      "relative_luminance": 0.77694,
+      "brightness_255": 201.32
+    },
+    {
+      "name": "tomato",
+      "hex": "#ff6347",
+      "rgb": {
+        "r": 255,
+        "g": 99,
+        "b": 71
+      },
+      "rgb_norm": [
+        1.0,
+        0.3882,
+        0.2784
+      ],
+      "relative_luminance": 0.51037,
+      "brightness_255": 142.45
+    },
+    {
+      "name": "turquoise",
+      "hex": "#40e0d0",
+      "rgb": {
+        "r": 64,
+        "g": 224,
+        "b": 208
+      },
+      "rgb_norm": [
+        0.251,
+        0.8784,
+        0.8157
+      ],
+      "relative_luminance": 0.74051,
+      "brightness_255": 174.34
+    },
+    {
+      "name": "violet",
+      "hex": "#ee82ee",
+      "rgb": {
+        "r": 238,
+        "g": 130,
+        "b": 238
+      },
+      "rgb_norm": [
+        0.9333,
+        0.5098,
+        0.9333
+      ],
+      "relative_luminance": 0.63043,
+      "brightness_255": 174.6
+    },
+    {
+      "name": "wheat",
+      "hex": "#f5deb3",
+      "rgb": {
+        "r": 245,
+        "g": 222,
+        "b": 179
+      },
+      "rgb_norm": [
+        0.9608,
+        0.8706,
+        0.702
+      ],
+      "relative_luminance": 0.87759,
+      "brightness_255": 223.97
+    },
+    {
+      "name": "white",
+      "hex": "#ffffff",
+      "rgb": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "rgb_norm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "relative_luminance": 1.0,
+      "brightness_255": 255.0
+    },
+    {
+      "name": "whitesmoke",
+      "hex": "#f5f5f5",
+      "rgb": {
+        "r": 245,
+        "g": 245,
+        "b": 245
+      },
+      "rgb_norm": [
+        0.9608,
+        0.9608,
+        0.9608
+      ],
+      "relative_luminance": 0.96078,
+      "brightness_255": 245.0
+    },
+    {
+      "name": "yellow",
+      "hex": "#ffff00",
+      "rgb": {
+        "r": 255,
+        "g": 255,
+        "b": 0
+      },
+      "rgb_norm": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "relative_luminance": 0.9278,
+      "brightness_255": 225.93
+    },
+    {
+      "name": "yellowgreen",
+      "hex": "#9acd32",
+      "rgb": {
+        "r": 154,
+        "g": 205,
+        "b": 50
+      },
+      "rgb_norm": [
+        0.6039,
+        0.8039,
+        0.1961
+      ],
+      "relative_luminance": 0.71752,
+      "brightness_255": 172.08
+    }
+  ]
+}

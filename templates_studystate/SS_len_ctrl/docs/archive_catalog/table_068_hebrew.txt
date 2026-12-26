@@ -1,0 +1,120 @@
+Unicode Block Reference: hebrew (sheet 068)
+======================================================
+U+0591  Mn   HEBREW ACCENT ETNAHTA
+U+0592  Mn   HEBREW ACCENT SEGOL
+U+0593  Mn   HEBREW ACCENT SHALSHELET
+U+0594  Mn   HEBREW ACCENT ZAQEF QATAN
+U+0595  Mn   HEBREW ACCENT ZAQEF GADOL
+U+0596  Mn   HEBREW ACCENT TIPEHA
+U+0597  Mn   HEBREW ACCENT REVIA
+U+0598  Mn   HEBREW ACCENT ZARQA
+U+0599  Mn   HEBREW ACCENT PASHTA
+U+059A  Mn   HEBREW ACCENT YETIV
+U+059B  Mn   HEBREW ACCENT TEVIR
+U+059C  Mn   HEBREW ACCENT GERESH
+U+059D  Mn   HEBREW ACCENT GERESH MUQDAM
+U+059E  Mn   HEBREW ACCENT GERSHAYIM
+U+059F  Mn   HEBREW ACCENT QARNEY PARA
+U+05A0  Mn   HEBREW ACCENT TELISHA GEDOLA
+U+05A1  Mn   HEBREW ACCENT PAZER
+U+05A2  Mn   HEBREW ACCENT ATNAH HAFUKH
+U+05A3  Mn   HEBREW ACCENT MUNAH
+U+05A4  Mn   HEBREW ACCENT MAHAPAKH
+U+05A5  Mn   HEBREW ACCENT MERKHA
+U+05A6  Mn   HEBREW ACCENT MERKHA KEFULA
+U+05A7  Mn   HEBREW ACCENT DARGA
+U+05A8  Mn   HEBREW ACCENT QADMA
+U+05A9  Mn   HEBREW ACCENT TELISHA QETANA
+U+05AA  Mn   HEBREW ACCENT YERAH BEN YOMO
+U+05AB  Mn   HEBREW ACCENT OLE
+U+05AC  Mn   HEBREW ACCENT ILUY
+U+05AD  Mn   HEBREW ACCENT DEHI
+U+05AE  Mn   HEBREW ACCENT ZINOR
+U+05AF  Mn   HEBREW MARK MASORA CIRCLE
+U+05B0  Mn   HEBREW POINT SHEVA
+U+05B1  Mn   HEBREW POINT HATAF SEGOL
+U+05B2  Mn   HEBREW POINT HATAF PATAH
+U+05B3  Mn   HEBREW POINT HATAF QAMATS
+U+05B4  Mn   HEBREW POINT HIRIQ
+U+05B5  Mn   HEBREW POINT TSERE
+U+05B6  Mn   HEBREW POINT SEGOL
+U+05B7  Mn   HEBREW POINT PATAH
+U+05B8  Mn   HEBREW POINT QAMATS
+U+05B9  Mn   HEBREW POINT HOLAM
+U+05BA  Mn   HEBREW POINT HOLAM HASER FOR VAV
+U+05BB  Mn   HEBREW POINT QUBUTS
+U+05BC  Mn   HEBREW POINT DAGESH OR MAPIQ
+U+05BD  Mn   HEBREW POINT METEG
+U+05BE  Pd   HEBREW PUNCTUATION MAQAF
+U+05BF  Mn   HEBREW POINT RAFE
+U+05C0  Po   HEBREW PUNCTUATION PASEQ
+U+05C1  Mn   HEBREW POINT SHIN DOT
+U+05C2  Mn   HEBREW POINT SIN DOT
+U+05C3  Po   HEBREW PUNCTUATION SOF PASUQ
+U+05C4  Mn   HEBREW MARK UPPER DOT
+U+05C5  Mn   HEBREW MARK LOWER DOT
+U+05C6  Po   HEBREW PUNCTUATION NUN HAFUKHA
+U+05C7  Mn   HEBREW POINT QAMATS QATAN
+U+05D0  Lo   HEBREW LETTER ALEF
+U+05D1  Lo   HEBREW LETTER BET
+U+05D2  Lo   HEBREW LETTER GIMEL
+U+05D3  Lo   HEBREW LETTER DALET
+U+05D4  Lo   HEBREW LETTER HE
+U+05D5  Lo   HEBREW LETTER VAV
+U+05D6  Lo   HEBREW LETTER ZAYIN
+U+05D7  Lo   HEBREW LETTER HET
+U+05D8  Lo   HEBREW LETTER TET
+U+05D9  Lo   HEBREW LETTER YOD
+U+05DA  Lo   HEBREW LETTER FINAL KAF
+U+05DB  Lo   HEBREW LETTER KAF
+U+05DC  Lo   HEBREW LETTER LAMED
+U+05DD  Lo   HEBREW LETTER FINAL MEM
+U+05DE  Lo   HEBREW LETTER MEM
+U+05DF  Lo   HEBREW LETTER FINAL NUN
+U+05E0  Lo   HEBREW LETTER NUN
+U+05E1  Lo   HEBREW LETTER SAMEKH
+U+05E2  Lo   HEBREW LETTER AYIN
+U+05E3  Lo   HEBREW LETTER FINAL PE
+U+05E4  Lo   HEBREW LETTER PE
+U+05E5  Lo   HEBREW LETTER FINAL TSADI
+U+05E6  Lo   HEBREW LETTER TSADI
+U+05E7  Lo   HEBREW LETTER QOF
+U+05E8  Lo   HEBREW LETTER RESH
+U+05E9  Lo   HEBREW LETTER SHIN
+U+05EA  Lo   HEBREW LETTER TAV
+U+05EF  Lo   HEBREW YOD TRIANGLE
+U+05F0  Lo   HEBREW LIGATURE YIDDISH DOUBLE VAV
+U+05F1  Lo   HEBREW LIGATURE YIDDISH VAV YOD
+U+05F2  Lo   HEBREW LIGATURE YIDDISH DOUBLE YOD
+U+05F3  Po   HEBREW PUNCTUATION GERESH
+U+05F4  Po   HEBREW PUNCTUATION GERSHAYIM
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid  

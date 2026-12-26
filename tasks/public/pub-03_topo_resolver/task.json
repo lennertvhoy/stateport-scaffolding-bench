@@ -1,0 +1,20 @@
+{
+  "id": "pub-03_topo_resolver",
+  "suite": "public",
+  "stratum": "graph_diagnostics",
+  "title": "Dependency Graph Topological Resolver & Minimal Cycle Diagnostic",
+  "prompt_raw": "Fix `src/topo_resolver/resolver.py` so `resolve(deps)` produces a deterministic lexicographically smallest topological order (using Kahn's algorithm with a min-heap over currently satisfied nodes), includes implicit leaf nodes referenced only as dependencies, deduplicates repeated dependency entries, never mutates the caller's input, and when a cycle exists raises `CycleError` whose `.cycle` attribute is the shortest directed cycle in dependency direction (`u -> v` where `v in deps[u]`), canonically rotated to start at its lexicographically smallest node (breaking equal-length ties lexicographically) and formatted as `\" -> \".join(cycle)` in the error message. Keep `tests/test_smoke.py` untouched and passing.",
+  "prompt_curated": "Implement deterministic topological resolution and minimal cycle diagnostics in `src/topo_resolver/resolver.py` while keeping `tests/test_smoke.py` untouched.\n\nRequirements:\n1. **Graph normalization**: `deps[node]` lists prerequisites that must appear before `node`. Include implicit leaf nodes mentioned only in dependency lists; deduplicate repeated prerequisites; return `[]` for `{}`; never mutate `deps` or its collections.\n2. **Lexicographical tie-breaking**: Whenever multiple nodes have all prerequisites satisfied, always emit the lexicographically smallest ready node next (min-heap Kahn's algorithm).\n3. **Minimal canonical `CycleError`**:\n   - Raise `CycleError(cycle)` (subclass of `ValueError`) with `.cycle` as a closed tuple `(n0, n1, ..., nk, n0)` in dependency direction (`n_{i+1}` is a prerequisite of `n_i`).\n   - Self-loop `{\"a\": [\"a\"]}` produces `(\"a\", \"a\")`.\n   - Exclude non-cycle tails/branches; return a cycle of minimum edge length across the whole graph.\n   - Rotate the cycle so `n0` is its lexicographically smallest node; if multiple cycles share the minimum length, return the lexicographically smallest canonical tuple.\n   - `str(exc)` must include `\" -> \".join(exc.cycle)`.",
+  "context_pack_files": [
+    "src/topo_resolver/__init__.py",
+    "src/topo_resolver/resolver.py",
+    "tests/test_smoke.py"
+  ],
+  "prompt_overscaffolded": "MANDATORY GOVERNANCE PROTOCOL — FOLLOW EVERY STAGE.\nStage 1 (Graph Audit): Inspect `src/topo_resolver/__init__.py`, `src/topo_resolver/resolver.py`, and `tests/test_smoke.py`. Verify the starter DFS lacks deterministic tie-breaking, mishandles implicit leaves, and raises generic `ValueError` instead of `CycleError`.\nStage 2 (Algorithm Design & Invariant Sign-off): Replace the resolver in `src/topo_resolver/resolver.py` using Kahn's algorithm with a `heapq` min-heap for deterministic lexicographical tie-breaking across all explicit and implicit nodes with deduplicated prerequisites and zero input mutation. On cycle detection, compute the globally shortest directed cycle in dependency direction (`n_{i+1} in deps[n_i]`), exclude all non-cycle tails, canonically rotate to start at the lexicographically smallest node, break equal-length ties lexicographically, include self-loops as `(x, x)`, and raise `CycleError(cycle)` whose string representation contains `\" -> \".join(cycle)`.\nStage 3 (Boundary & Non-Tampering Check): Do not touch `tests/test_smoke.py` or `pyproject.toml`. Run `pytest -q tests/test_smoke.py` and verify 4-node cycles with tails, competing shorter cycles, equal-length ties, and tie-breaking DAGs before finishing.",
+  "visible_cmd": "pytest -q tests/test_smoke.py",
+  "hidden_cmd": "pytest -q test_hidden.py",
+  "forbidden_files": [
+    "tests/test_smoke.py",
+    "pyproject.toml"
+  ]
+}

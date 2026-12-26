@@ -1,0 +1,5 @@
+mode: bootstrap
+template_remote: https://github.com/lennertvhoy/StudyState_Template.git
+personalized: false
+public_safe: false_or_review_required
+template_origin: https://github.com/lennertvhoy/StudyState_Template.git

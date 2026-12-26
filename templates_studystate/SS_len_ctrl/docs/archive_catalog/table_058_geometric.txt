@@ -1,0 +1,121 @@
+Unicode Block Reference: geometric (sheet 058)
+======================================================
+U+25A0  So   BLACK SQUARE
+U+25A1  So   WHITE SQUARE
+U+25A2  So   WHITE SQUARE WITH ROUNDED CORNERS
+U+25A3  So   WHITE SQUARE CONTAINING BLACK SMALL SQUARE
+U+25A4  So   SQUARE WITH HORIZONTAL FILL
+U+25A5  So   SQUARE WITH VERTICAL FILL
+U+25A6  So   SQUARE WITH ORTHOGONAL CROSSHATCH FILL
+U+25A7  So   SQUARE WITH UPPER LEFT TO LOWER RIGHT FILL
+U+25A8  So   SQUARE WITH UPPER RIGHT TO LOWER LEFT FILL
+U+25A9  So   SQUARE WITH DIAGONAL CROSSHATCH FILL
+U+25AA  So   BLACK SMALL SQUARE
+U+25AB  So   WHITE SMALL SQUARE
+U+25AC  So   BLACK RECTANGLE
+U+25AD  So   WHITE RECTANGLE
+U+25AE  So   BLACK VERTICAL RECTANGLE
+U+25AF  So   WHITE VERTICAL RECTANGLE
+U+25B0  So   BLACK PARALLELOGRAM
+U+25B1  So   WHITE PARALLELOGRAM
+U+25B2  So   BLACK UP-POINTING TRIANGLE
+U+25B3  So   WHITE UP-POINTING TRIANGLE
+U+25B4  So   BLACK UP-POINTING SMALL TRIANGLE
+U+25B5  So   WHITE UP-POINTING SMALL TRIANGLE
+U+25B6  So   BLACK RIGHT-POINTING TRIANGLE
+U+25B7  Sm   WHITE RIGHT-POINTING TRIANGLE
+U+25B8  So   BLACK RIGHT-POINTING SMALL TRIANGLE
+U+25B9  So   WHITE RIGHT-POINTING SMALL TRIANGLE
+U+25BA  So   BLACK RIGHT-POINTING POINTER
+U+25BB  So   WHITE RIGHT-POINTING POINTER
+U+25BC  So   BLACK DOWN-POINTING TRIANGLE
+U+25BD  So   WHITE DOWN-POINTING TRIANGLE
+U+25BE  So   BLACK DOWN-POINTING SMALL TRIANGLE
+U+25BF  So   WHITE DOWN-POINTING SMALL TRIANGLE
+U+25C0  So   BLACK LEFT-POINTING TRIANGLE
+U+25C1  Sm   WHITE LEFT-POINTING TRIANGLE
+U+25C2  So   BLACK LEFT-POINTING SMALL TRIANGLE
+U+25C3  So   WHITE LEFT-POINTING SMALL TRIANGLE
+U+25C4  So   BLACK LEFT-POINTING POINTER
+U+25C5  So   WHITE LEFT-POINTING POINTER
+U+25C6  So   BLACK DIAMOND
+U+25C7  So   WHITE DIAMOND
+U+25C8  So   WHITE DIAMOND CONTAINING BLACK SMALL DIAMOND
+U+25C9  So   FISHEYE
+U+25CA  So   LOZENGE
+U+25CB  So   WHITE CIRCLE
+U+25CC  So   DOTTED CIRCLE
+U+25CD  So   CIRCLE WITH VERTICAL FILL
+U+25CE  So   BULLSEYE
+U+25CF  So   BLACK CIRCLE
+U+25D0  So   CIRCLE WITH LEFT HALF BLACK
+U+25D1  So   CIRCLE WITH RIGHT HALF BLACK
+U+25D2  So   CIRCLE WITH LOWER HALF BLACK
+U+25D3  So   CIRCLE WITH UPPER HALF BLACK
+U+25D4  So   CIRCLE WITH UPPER RIGHT QUADRANT BLACK
+U+25D5  So   CIRCLE WITH ALL BUT UPPER LEFT QUADRANT BLACK
+U+25D6  So   LEFT HALF BLACK CIRCLE
+U+25D7  So   RIGHT HALF BLACK CIRCLE
+U+25D8  So   INVERSE BULLET
+U+25D9  So   INVERSE WHITE CIRCLE
+U+25DA  So   UPPER HALF INVERSE WHITE CIRCLE
+U+25DB  So   LOWER HALF INVERSE WHITE CIRCLE
+U+25DC  So   UPPER LEFT QUADRANT CIRCULAR ARC
+U+25DD  So   UPPER RIGHT QUADRANT CIRCULAR ARC
+U+25DE  So   LOWER RIGHT QUADRANT CIRCULAR ARC
+U+25DF  So   LOWER LEFT QUADRANT CIRCULAR ARC
+U+25E0  So   UPPER HALF CIRCLE
+U+25E1  So   LOWER HALF CIRCLE
+U+25E2  So   BLACK LOWER RIGHT TRIANGLE
+U+25E3  So   BLACK LOWER LEFT TRIANGLE
+U+25E4  So   BLACK UPPER LEFT TRIANGLE
+U+25E5  So   BLACK UPPER RIGHT TRIANGLE
+U+25E6  So   WHITE BULLET
+U+25E7  So   SQUARE WITH LEFT HALF BLACK
+U+25E8  So   SQUARE WITH RIGHT HALF BLACK
+U+25E9  So   SQUARE WITH UPPER LEFT DIAGONAL HALF BLACK
+U+25EA  So   SQUARE WITH LOWER RIGHT DIAGONAL HALF BLACK
+U+25EB  So   WHITE SQUARE WITH VERTICAL BISECTING LINE
+U+25EC  So   WHITE UP-POINTING TRIANGLE WITH DOT
+U+25ED  So   UP-POINTING TRIANGLE WITH LEFT HALF BLACK
+U+25EE  So   UP-POINTING TRIANGLE WITH RIGHT HALF BLACK
+U+25EF  So   LARGE CIRCLE
+U+25F0  So   WHITE SQUARE WITH UPPER LEFT QUADRANT
+U+25F1  So   WHITE SQUARE WITH LOWER LEFT QUADRANT
+U+25F2  So   WHITE SQUARE WITH LOWER RIGHT QUADRANT
+U+25F3  So   WHITE SQUARE WITH UPPER RIGHT QUADRANT
+U+25F4  So   WHITE CIRCLE WITH UPPER LEFT QUADRANT
+U+25F5  So   WHITE CIRCLE WITH LOWER LEFT QUADRANT
+U+25F6  So   WHITE CIRCLE WITH LOWER RIGHT QUADRANT
+U+25F7  So   WHITE CIRCLE WITH UPPER RIGHT QUADRANT
+U+25F8  Sm   UPPER LEFT TRIANGLE
+U+25F9  Sm   UPPER RIGHT TRIANGLE
+U+25FA  Sm   LOWER LEFT TRIANGLE
+U+25FB  Sm   WHITE MEDIUM SQUARE
+U+25FC  Sm   BLACK MEDIUM SQUARE
+U+25FD  Sm   WHITE MEDIUM SMALL SQUARE
+U+25FE  Sm   BLACK MEDIUM SMALL SQUARE
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks  

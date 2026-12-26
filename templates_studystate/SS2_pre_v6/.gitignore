@@ -1,0 +1,9 @@
+.studydd/
+.studydd/state_cache.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Worktree isolation directories
+.worktrees/

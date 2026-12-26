@@ -1,0 +1,1357 @@
+{
+  "block": "Greek and Coptic",
+  "range": "U+0370..U+03FF",
+  "count": 135,
+  "characters": [
+    {
+      "code_point": "U+0370",
+      "decimal": 880,
+      "hex": "0x0370",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER HETA"
+    },
+    {
+      "code_point": "U+0371",
+      "decimal": 881,
+      "hex": "0x0371",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER HETA"
+    },
+    {
+      "code_point": "U+0372",
+      "decimal": 882,
+      "hex": "0x0372",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER ARCHAIC SAMPI"
+    },
+    {
+      "code_point": "U+0373",
+      "decimal": 883,
+      "hex": "0x0373",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER ARCHAIC SAMPI"
+    },
+    {
+      "code_point": "U+0374",
+      "decimal": 884,
+      "hex": "0x0374",
+      "category": "Lm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK NUMERAL SIGN"
+    },
+    {
+      "code_point": "U+0375",
+      "decimal": 885,
+      "hex": "0x0375",
+      "category": "Sk",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LOWER NUMERAL SIGN"
+    },
+    {
+      "code_point": "U+0376",
+      "decimal": 886,
+      "hex": "0x0376",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER PAMPHYLIAN DIGAMMA"
+    },
+    {
+      "code_point": "U+0377",
+      "decimal": 887,
+      "hex": "0x0377",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER PAMPHYLIAN DIGAMMA"
+    },
+    {
+      "code_point": "U+037A",
+      "decimal": 890,
+      "hex": "0x037a",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK YPOGEGRAMMENI"
+    },
+    {
+      "code_point": "U+037B",
+      "decimal": 891,
+      "hex": "0x037b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL REVERSED LUNATE SIGMA SYMBOL"
+    },
+    {
+      "code_point": "U+037C",
+      "decimal": 892,
+      "hex": "0x037c",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL DOTTED LUNATE SIGMA SYMBOL"
+    },
+    {
+      "code_point": "U+037D",
+      "decimal": 893,
+      "hex": "0x037d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL REVERSED DOTTED LUNATE SIGMA SYMBOL"
+    },
+    {
+      "code_point": "U+037E",
+      "decimal": 894,
+      "hex": "0x037e",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK QUESTION MARK"
+    },
+    {
+      "code_point": "U+037F",
+      "decimal": 895,
+      "hex": "0x037f",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER YOT"
+    },
+    {
+      "code_point": "U+0384",
+      "decimal": 900,
+      "hex": "0x0384",
+      "category": "Sk",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK TONOS"
+    },
+    {
+      "code_point": "U+0385",
+      "decimal": 901,
+      "hex": "0x0385",
+      "category": "Sk",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK DIALYTIKA TONOS"
+    },
+    {
+      "code_point": "U+0386",
+      "decimal": 902,
+      "hex": "0x0386",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER ALPHA WITH TONOS"
+    },
+    {
+      "code_point": "U+0387",
+      "decimal": 903,
+      "hex": "0x0387",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK ANO TELEIA"
+    },
+    {
+      "code_point": "U+0388",
+      "decimal": 904,
+      "hex": "0x0388",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER EPSILON WITH TONOS"
+    },
+    {
+      "code_point": "U+0389",
+      "decimal": 905,
+      "hex": "0x0389",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER ETA WITH TONOS"
+    },
+    {
+      "code_point": "U+038A",
+      "decimal": 906,
+      "hex": "0x038a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER IOTA WITH TONOS"
+    },
+    {
+      "code_point": "U+038C",
+      "decimal": 908,
+      "hex": "0x038c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER OMICRON WITH TONOS"
+    },
+    {
+      "code_point": "U+038E",
+      "decimal": 910,
+      "hex": "0x038e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER UPSILON WITH TONOS"
+    },
+    {
+      "code_point": "U+038F",
+      "decimal": 911,
+      "hex": "0x038f",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER OMEGA WITH TONOS"
+    },
+    {
+      "code_point": "U+0390",
+      "decimal": 912,
+      "hex": "0x0390",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA AND TONOS"
+    },
+    {
+      "code_point": "U+0391",
+      "decimal": 913,
+      "hex": "0x0391",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER ALPHA"
+    },
+    {
+      "code_point": "U+0392",
+      "decimal": 914,
+      "hex": "0x0392",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER BETA"
+    },
+    {
+      "code_point": "U+0393",
+      "decimal": 915,
+      "hex": "0x0393",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER GAMMA"
+    },
+    {
+      "code_point": "U+0394",
+      "decimal": 916,
+      "hex": "0x0394",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER DELTA"
+    },
+    {
+      "code_point": "U+0395",
+      "decimal": 917,
+      "hex": "0x0395",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER EPSILON"
+    },
+    {
+      "code_point": "U+0396",
+      "decimal": 918,
+      "hex": "0x0396",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER ZETA"
+    },
+    {
+      "code_point": "U+0397",
+      "decimal": 919,
+      "hex": "0x0397",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER ETA"
+    },
+    {
+      "code_point": "U+0398",
+      "decimal": 920,
+      "hex": "0x0398",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER THETA"
+    },
+    {
+      "code_point": "U+0399",
+      "decimal": 921,
+      "hex": "0x0399",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER IOTA"
+    },
+    {
+      "code_point": "U+039A",
+      "decimal": 922,
+      "hex": "0x039a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER KAPPA"
+    },
+    {
+      "code_point": "U+039B",
+      "decimal": 923,
+      "hex": "0x039b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER LAMDA"
+    },
+    {
+      "code_point": "U+039C",
+      "decimal": 924,
+      "hex": "0x039c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER MU"
+    },
+    {
+      "code_point": "U+039D",
+      "decimal": 925,
+      "hex": "0x039d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER NU"
+    },
+    {
+      "code_point": "U+039E",
+      "decimal": 926,
+      "hex": "0x039e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER XI"
+    },
+    {
+      "code_point": "U+039F",
+      "decimal": 927,
+      "hex": "0x039f",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER OMICRON"
+    },
+    {
+      "code_point": "U+03A0",
+      "decimal": 928,
+      "hex": "0x03a0",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER PI"
+    },
+    {
+      "code_point": "U+03A1",
+      "decimal": 929,
+      "hex": "0x03a1",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER RHO"
+    },
+    {
+      "code_point": "U+03A3",
+      "decimal": 931,
+      "hex": "0x03a3",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER SIGMA"
+    },
+    {
+      "code_point": "U+03A4",
+      "decimal": 932,
+      "hex": "0x03a4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER TAU"
+    },
+    {
+      "code_point": "U+03A5",
+      "decimal": 933,
+      "hex": "0x03a5",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER UPSILON"
+    },
+    {
+      "code_point": "U+03A6",
+      "decimal": 934,
+      "hex": "0x03a6",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER PHI"
+    },
+    {
+      "code_point": "U+03A7",
+      "decimal": 935,
+      "hex": "0x03a7",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER CHI"
+    },
+    {
+      "code_point": "U+03A8",
+      "decimal": 936,
+      "hex": "0x03a8",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER PSI"
+    },
+    {
+      "code_point": "U+03A9",
+      "decimal": 937,
+      "hex": "0x03a9",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER OMEGA"
+    },
+    {
+      "code_point": "U+03AA",
+      "decimal": 938,
+      "hex": "0x03aa",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER IOTA WITH DIALYTIKA"
+    },
+    {
+      "code_point": "U+03AB",
+      "decimal": 939,
+      "hex": "0x03ab",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER UPSILON WITH DIALYTIKA"
+    },
+    {
+      "code_point": "U+03AC",
+      "decimal": 940,
+      "hex": "0x03ac",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER ALPHA WITH TONOS"
+    },
+    {
+      "code_point": "U+03AD",
+      "decimal": 941,
+      "hex": "0x03ad",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER EPSILON WITH TONOS"
+    },
+    {
+      "code_point": "U+03AE",
+      "decimal": 942,
+      "hex": "0x03ae",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER ETA WITH TONOS"
+    },
+    {
+      "code_point": "U+03AF",
+      "decimal": 943,
+      "hex": "0x03af",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER IOTA WITH TONOS"
+    },
+    {
+      "code_point": "U+03B0",
+      "decimal": 944,
+      "hex": "0x03b0",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND TONOS"
+    },
+    {
+      "code_point": "U+03B1",
+      "decimal": 945,
+      "hex": "0x03b1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER ALPHA"
+    },
+    {
+      "code_point": "U+03B2",
+      "decimal": 946,
+      "hex": "0x03b2",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER BETA"
+    },
+    {
+      "code_point": "U+03B3",
+      "decimal": 947,
+      "hex": "0x03b3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER GAMMA"
+    },
+    {
+      "code_point": "U+03B4",
+      "decimal": 948,
+      "hex": "0x03b4",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER DELTA"
+    },
+    {
+      "code_point": "U+03B5",
+      "decimal": 949,
+      "hex": "0x03b5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER EPSILON"
+    },
+    {
+      "code_point": "U+03B6",
+      "decimal": 950,
+      "hex": "0x03b6",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER ZETA"
+    },
+    {
+      "code_point": "U+03B7",
+      "decimal": 951,
+      "hex": "0x03b7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER ETA"
+    },
+    {
+      "code_point": "U+03B8",
+      "decimal": 952,
+      "hex": "0x03b8",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER THETA"
+    },
+    {
+      "code_point": "U+03B9",
+      "decimal": 953,
+      "hex": "0x03b9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER IOTA"
+    },
+    {
+      "code_point": "U+03BA",
+      "decimal": 954,
+      "hex": "0x03ba",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER KAPPA"
+    },
+    {
+      "code_point": "U+03BB",
+      "decimal": 955,
+      "hex": "0x03bb",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER LAMDA"
+    },
+    {
+      "code_point": "U+03BC",
+      "decimal": 956,
+      "hex": "0x03bc",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER MU"
+    },
+    {
+      "code_point": "U+03BD",
+      "decimal": 957,
+      "hex": "0x03bd",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER NU"
+    },
+    {
+      "code_point": "U+03BE",
+      "decimal": 958,
+      "hex": "0x03be",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER XI"
+    },
+    {
+      "code_point": "U+03BF",
+      "decimal": 959,
+      "hex": "0x03bf",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER OMICRON"
+    },
+    {
+      "code_point": "U+03C0",
+      "decimal": 960,
+      "hex": "0x03c0",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER PI"
+    },
+    {
+      "code_point": "U+03C1",
+      "decimal": 961,
+      "hex": "0x03c1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER RHO"
+    },
+    {
+      "code_point": "U+03C2",
+      "decimal": 962,
+      "hex": "0x03c2",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER FINAL SIGMA"
+    },
+    {
+      "code_point": "U+03C3",
+      "decimal": 963,
+      "hex": "0x03c3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER SIGMA"
+    },
+    {
+      "code_point": "U+03C4",
+      "decimal": 964,
+      "hex": "0x03c4",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER TAU"
+    },
+    {
+      "code_point": "U+03C5",
+      "decimal": 965,
+      "hex": "0x03c5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER UPSILON"
+    },
+    {
+      "code_point": "U+03C6",
+      "decimal": 966,
+      "hex": "0x03c6",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER PHI"
+    },
+    {
+      "code_point": "U+03C7",
+      "decimal": 967,
+      "hex": "0x03c7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER CHI"
+    },
+    {
+      "code_point": "U+03C8",
+      "decimal": 968,
+      "hex": "0x03c8",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER PSI"
+    },
+    {
+      "code_point": "U+03C9",
+      "decimal": 969,
+      "hex": "0x03c9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER OMEGA"
+    },
+    {
+      "code_point": "U+03CA",
+      "decimal": 970,
+      "hex": "0x03ca",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA"
+    },
+    {
+      "code_point": "U+03CB",
+      "decimal": 971,
+      "hex": "0x03cb",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER UPSILON WITH DIALYTIKA"
+    },
+    {
+      "code_point": "U+03CC",
+      "decimal": 972,
+      "hex": "0x03cc",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER OMICRON WITH TONOS"
+    },
+    {
+      "code_point": "U+03CD",
+      "decimal": 973,
+      "hex": "0x03cd",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER UPSILON WITH TONOS"
+    },
+    {
+      "code_point": "U+03CE",
+      "decimal": 974,
+      "hex": "0x03ce",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER OMEGA WITH TONOS"
+    },
+    {
+      "code_point": "U+03CF",
+      "decimal": 975,
+      "hex": "0x03cf",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL KAI SYMBOL"
+    },
+    {
+      "code_point": "U+03D0",
+      "decimal": 976,
+      "hex": "0x03d0",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK BETA SYMBOL"
+    },
+    {
+      "code_point": "U+03D1",
+      "decimal": 977,
+      "hex": "0x03d1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK THETA SYMBOL"
+    },
+    {
+      "code_point": "U+03D2",
+      "decimal": 978,
+      "hex": "0x03d2",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK UPSILON WITH HOOK SYMBOL"
+    },
+    {
+      "code_point": "U+03D3",
+      "decimal": 979,
+      "hex": "0x03d3",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK UPSILON WITH ACUTE AND HOOK SYMBOL"
+    },
+    {
+      "code_point": "U+03D4",
+      "decimal": 980,
+      "hex": "0x03d4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK UPSILON WITH DIAERESIS AND HOOK SYMBOL"
+    },
+    {
+      "code_point": "U+03D5",
+      "decimal": 981,
+      "hex": "0x03d5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK PHI SYMBOL"
+    },
+    {
+      "code_point": "U+03D6",
+      "decimal": 982,
+      "hex": "0x03d6",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK PI SYMBOL"
+    },
+    {
+      "code_point": "U+03D7",
+      "decimal": 983,
+      "hex": "0x03d7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK KAI SYMBOL"
+    },
+    {
+      "code_point": "U+03D8",
+      "decimal": 984,
+      "hex": "0x03d8",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LETTER ARCHAIC KOPPA"
+    },
+    {
+      "code_point": "U+03D9",
+      "decimal": 985,
+      "hex": "0x03d9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER ARCHAIC KOPPA"
+    },
+    {
+      "code_point": "U+03DA",
+      "decimal": 986,
+      "hex": "0x03da",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LETTER STIGMA"
+    },
+    {
+      "code_point": "U+03DB",
+      "decimal": 987,
+      "hex": "0x03db",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER STIGMA"
+    },
+    {
+      "code_point": "U+03DC",
+      "decimal": 988,
+      "hex": "0x03dc",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LETTER DIGAMMA"
+    },
+    {
+      "code_point": "U+03DD",
+      "decimal": 989,
+      "hex": "0x03dd",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER DIGAMMA"
+    },
+    {
+      "code_point": "U+03DE",
+      "decimal": 990,
+      "hex": "0x03de",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LETTER KOPPA"
+    },
+    {
+      "code_point": "U+03DF",
+      "decimal": 991,
+      "hex": "0x03df",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER KOPPA"
+    },
+    {
+      "code_point": "U+03E0",
+      "decimal": 992,
+      "hex": "0x03e0",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LETTER SAMPI"
+    },
+    {
+      "code_point": "U+03E1",
+      "decimal": 993,
+      "hex": "0x03e1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER SAMPI"
+    },
+    {
+      "code_point": "U+03E2",
+      "decimal": 994,
+      "hex": "0x03e2",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC CAPITAL LETTER SHEI"
+    },
+    {
+      "code_point": "U+03E3",
+      "decimal": 995,
+      "hex": "0x03e3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC SMALL LETTER SHEI"
+    },
+    {
+      "code_point": "U+03E4",
+      "decimal": 996,
+      "hex": "0x03e4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC CAPITAL LETTER FEI"
+    },
+    {
+      "code_point": "U+03E5",
+      "decimal": 997,
+      "hex": "0x03e5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC SMALL LETTER FEI"
+    },
+    {
+      "code_point": "U+03E6",
+      "decimal": 998,
+      "hex": "0x03e6",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC CAPITAL LETTER KHEI"
+    },
+    {
+      "code_point": "U+03E7",
+      "decimal": 999,
+      "hex": "0x03e7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC SMALL LETTER KHEI"
+    },
+    {
+      "code_point": "U+03E8",
+      "decimal": 1000,
+      "hex": "0x03e8",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC CAPITAL LETTER HORI"
+    },
+    {
+      "code_point": "U+03E9",
+      "decimal": 1001,
+      "hex": "0x03e9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC SMALL LETTER HORI"
+    },
+    {
+      "code_point": "U+03EA",
+      "decimal": 1002,
+      "hex": "0x03ea",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC CAPITAL LETTER GANGIA"
+    },
+    {
+      "code_point": "U+03EB",
+      "decimal": 1003,
+      "hex": "0x03eb",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC SMALL LETTER GANGIA"
+    },
+    {
+      "code_point": "U+03EC",
+      "decimal": 1004,
+      "hex": "0x03ec",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC CAPITAL LETTER SHIMA"
+    },
+    {
+      "code_point": "U+03ED",
+      "decimal": 1005,
+      "hex": "0x03ed",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC SMALL LETTER SHIMA"
+    },
+    {
+      "code_point": "U+03EE",
+      "decimal": 1006,
+      "hex": "0x03ee",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC CAPITAL LETTER DEI"
+    },
+    {
+      "code_point": "U+03EF",
+      "decimal": 1007,
+      "hex": "0x03ef",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COPTIC SMALL LETTER DEI"
+    },
+    {
+      "code_point": "U+03F0",
+      "decimal": 1008,
+      "hex": "0x03f0",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK KAPPA SYMBOL"
+    },
+    {
+      "code_point": "U+03F1",
+      "decimal": 1009,
+      "hex": "0x03f1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK RHO SYMBOL"
+    },
+    {
+      "code_point": "U+03F2",
+      "decimal": 1010,
+      "hex": "0x03f2",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LUNATE SIGMA SYMBOL"
+    },
+    {
+      "code_point": "U+03F3",
+      "decimal": 1011,
+      "hex": "0x03f3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LETTER YOT"
+    },
+    {
+      "code_point": "U+03F4",
+      "decimal": 1012,
+      "hex": "0x03f4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL THETA SYMBOL"
+    },
+    {
+      "code_point": "U+03F5",
+      "decimal": 1013,
+      "hex": "0x03f5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK LUNATE EPSILON SYMBOL"
+    },
+    {
+      "code_point": "U+03F6",
+      "decimal": 1014,
+      "hex": "0x03f6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK REVERSED LUNATE EPSILON SYMBOL"
+    },
+    {
+      "code_point": "U+03F7",
+      "decimal": 1015,
+      "hex": "0x03f7",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER SHO"
+    },
+    {
+      "code_point": "U+03F8",
+      "decimal": 1016,
+      "hex": "0x03f8",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER SHO"
+    },
+    {
+      "code_point": "U+03F9",
+      "decimal": 1017,
+      "hex": "0x03f9",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LUNATE SIGMA SYMBOL"
+    },
+    {
+      "code_point": "U+03FA",
+      "decimal": 1018,
+      "hex": "0x03fa",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL LETTER SAN"
+    },
+    {
+      "code_point": "U+03FB",
+      "decimal": 1019,
+      "hex": "0x03fb",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK SMALL LETTER SAN"
+    },
+    {
+      "code_point": "U+03FC",
+      "decimal": 1020,
+      "hex": "0x03fc",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK RHO WITH STROKE SYMBOL"
+    },
+    {
+      "code_point": "U+03FD",
+      "decimal": 1021,
+      "hex": "0x03fd",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL REVERSED LUNATE SIGMA SYMBOL"
+    },
+    {
+      "code_point": "U+03FE",
+      "decimal": 1022,
+      "hex": "0x03fe",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL DOTTED LUNATE SIGMA SYMBOL"
+    },
+    {
+      "code_point": "U+03FF",
+      "decimal": 1023,
+      "hex": "0x03ff",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GREEK CAPITAL REVERSED DOTTED LUNATE SIGMA SYMBOL"
+    }
+  ]
+}

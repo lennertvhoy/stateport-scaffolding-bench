@@ -1,0 +1,10 @@
+Cyrillic Reference Table
+========================
+Code point range: U+0400 .. U+04FF
+Columns: CODE_POINT | DEC | CAT | BIDI | NAME
+------------------------------------------------------------------------
+    U+0400 |  1024 |  Lu |    L | CYRILLIC CAPITAL LETTER IE WITH GRAVE
+    U+0401 |  1025 |  Lu |    L | CYRILLIC CAPITAL LETTER IO
+    U+0402 |  1026 |  Lu |    L | CYRILLIC CAPITAL LETTER DJE
+    U+0403 |  1027 |  Lu |    L | CYRILLIC CAPITAL LETTER GJE
+    U+0404 |  1028 |  Lu |    L | CYRILLIC CAPITAL LETTER UKRAINIAN IE

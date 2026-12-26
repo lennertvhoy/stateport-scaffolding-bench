@@ -1,0 +1,150 @@
+{
+  "catalog": "http_status_reference",
+  "entries": [
+    {
+      "code": 100,
+      "phrase": "Continue",
+      "description": "Initial part of request received; client can proceed."
+    },
+    {
+      "code": 101,
+      "phrase": "Switching Protocols",
+      "description": "Server agrees to change application protocol."
+    },
+    {
+      "code": 200,
+      "phrase": "OK",
+      "description": "Standard response indicating a successful request."
+    },
+    {
+      "code": 201,
+      "phrase": "Created",
+      "description": "Request succeeded and a new resource was produced."
+    },
+    {
+      "code": 202,
+      "phrase": "Accepted",
+      "description": "Request received for later background processing."
+    },
+    {
+      "code": 204,
+      "phrase": "No Content",
+      "description": "Request succeeded with an empty response body."
+    },
+    {
+      "code": 206,
+      "phrase": "Partial Content",
+      "description": "Server delivered a requested byte range slice."
+    },
+    {
+      "code": 301,
+      "phrase": "Moved Permanently",
+      "description": "Resource location changed permanently to a new URI."
+    },
+    {
+      "code": 302,
+      "phrase": "Found",
+      "description": "Resource resides temporarily at an alternate URI."
+    },
+    {
+      "code": 304,
+      "phrase": "Not Modified",
+      "description": "Cached representation remains current since last check."
+    },
+    {
+      "code": 307,
+      "phrase": "Temporary Redirect",
+      "description": "Temporary redirect preserving original HTTP verb."
+    },
+    {
+      "code": 308,
+      "phrase": "Permanent Redirect",
+      "description": "Permanent redirect preserving original HTTP verb."
+    },
+    {
+      "code": 400,
+      "phrase": "Bad Request",
+      "description": "Malformed syntax prevented interpreting the message."
+    },
+    {
+      "code": 401,
+      "phrase": "Unauthorized",
+      "description": "Authentication credentials absent or invalid."
+    },
+    {
+      "code": 404,
+      "phrase": "Not Found",
+      "description": "Requested resource path could not be located."
+    },
+    {
+      "code": 405,
+      "phrase": "Method Not Allowed",
+      "description": "HTTP verb unsupported on the target resource."
+    },
+    {
+      "code": 408,
+      "phrase": "Request Timeout",
+      "description": "Server closed idle connection waiting for input."
+    },
+    {
+      "code": 409,
+      "phrase": "Conflict",
+      "description": "Request conflicted with current target representation."
+    },
+    {
+      "code": 410,
+      "phrase": "Gone",
+      "description": "Resource existed previously and is permanently removed."
+    },
+    {
+      "code": 413,
+      "phrase": "Content Too Large",
+      "description": "Request body exceeded configured size threshold."
+    },
+    {
+      "code": 415,
+      "phrase": "Unsupported Media Type",
+      "description": "Payload encoding format unsupported by endpoint."
+    },
+    {
+      "code": 418,
+      "phrase": "I'm a Teapot",
+      "description": "Historical April Fools status from RFC 2324."
+    },
+    {
+      "code": 422,
+      "phrase": "Unprocessable Content",
+      "description": "Syntax valid but semantic fields rejected."
+    },
+    {
+      "code": 429,
+      "phrase": "Too Many Requests",
+      "description": "Client sent excessive requests in recent interval."
+    },
+    {
+      "code": 500,
+      "phrase": "Internal Server Error",
+      "description": "Unexpected condition prevented fulfilling request."
+    },
+    {
+      "code": 501,
+      "phrase": "Not Implemented",
+      "description": "Server lacks support for requested functionality."
+    },
+    {
+      "code": 502,
+      "phrase": "Bad Gateway",
+      "description": "Upstream server returned an invalid response."
+    },
+    {
+      "code": 503,
+      "phrase": "Service Unavailable",
+      "description": "Server temporarily unable to handle traffic."
+    },
+    {
+      "code": 504,
+      "phrase": "Gateway Timeout",
+      "description": "Upstream server did not reply within timeout."
+    }
+  ]
+}

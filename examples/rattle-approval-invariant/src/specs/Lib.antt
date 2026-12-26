@@ -1,0 +1,2 @@
+-- Cycle-0 anchored module index for StatePort approval-gate specifications.
+pub mod Contract

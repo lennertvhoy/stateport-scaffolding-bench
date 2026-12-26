@@ -1,0 +1,1467 @@
+{
+  "block": "Currency and Letterlike Symbols",
+  "range": "U+20A0..U+214F",
+  "count": 146,
+  "characters": [
+    {
+      "code_point": "U+20A0",
+      "decimal": 8352,
+      "hex": "0x20a0",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EURO-CURRENCY SIGN"
+    },
+    {
+      "code_point": "U+20A1",
+      "decimal": 8353,
+      "hex": "0x20a1",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COLON SIGN"
+    },
+    {
+      "code_point": "U+20A2",
+      "decimal": 8354,
+      "hex": "0x20a2",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CRUZEIRO SIGN"
+    },
+    {
+      "code_point": "U+20A3",
+      "decimal": 8355,
+      "hex": "0x20a3",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FRENCH FRANC SIGN"
+    },
+    {
+      "code_point": "U+20A4",
+      "decimal": 8356,
+      "hex": "0x20a4",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LIRA SIGN"
+    },
+    {
+      "code_point": "U+20A5",
+      "decimal": 8357,
+      "hex": "0x20a5",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MILL SIGN"
+    },
+    {
+      "code_point": "U+20A6",
+      "decimal": 8358,
+      "hex": "0x20a6",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NAIRA SIGN"
+    },
+    {
+      "code_point": "U+20A7",
+      "decimal": 8359,
+      "hex": "0x20a7",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PESETA SIGN"
+    },
+    {
+      "code_point": "U+20A8",
+      "decimal": 8360,
+      "hex": "0x20a8",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RUPEE SIGN"
+    },
+    {
+      "code_point": "U+20A9",
+      "decimal": 8361,
+      "hex": "0x20a9",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WON SIGN"
+    },
+    {
+      "code_point": "U+20AA",
+      "decimal": 8362,
+      "hex": "0x20aa",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NEW SHEQEL SIGN"
+    },
+    {
+      "code_point": "U+20AB",
+      "decimal": 8363,
+      "hex": "0x20ab",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DONG SIGN"
+    },
+    {
+      "code_point": "U+20AC",
+      "decimal": 8364,
+      "hex": "0x20ac",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EURO SIGN"
+    },
+    {
+      "code_point": "U+20AD",
+      "decimal": 8365,
+      "hex": "0x20ad",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KIP SIGN"
+    },
+    {
+      "code_point": "U+20AE",
+      "decimal": 8366,
+      "hex": "0x20ae",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TUGRIK SIGN"
+    },
+    {
+      "code_point": "U+20AF",
+      "decimal": 8367,
+      "hex": "0x20af",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DRACHMA SIGN"
+    },
+    {
+      "code_point": "U+20B0",
+      "decimal": 8368,
+      "hex": "0x20b0",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GERMAN PENNY SIGN"
+    },
+    {
+      "code_point": "U+20B1",
+      "decimal": 8369,
+      "hex": "0x20b1",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PESO SIGN"
+    },
+    {
+      "code_point": "U+20B2",
+      "decimal": 8370,
+      "hex": "0x20b2",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GUARANI SIGN"
+    },
+    {
+      "code_point": "U+20B3",
+      "decimal": 8371,
+      "hex": "0x20b3",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "AUSTRAL SIGN"
+    },
+    {
+      "code_point": "U+20B4",
+      "decimal": 8372,
+      "hex": "0x20b4",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HRYVNIA SIGN"
+    },
+    {
+      "code_point": "U+20B5",
+      "decimal": 8373,
+      "hex": "0x20b5",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CEDI SIGN"
+    },
+    {
+      "code_point": "U+20B6",
+      "decimal": 8374,
+      "hex": "0x20b6",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LIVRE TOURNOIS SIGN"
+    },
+    {
+      "code_point": "U+20B7",
+      "decimal": 8375,
+      "hex": "0x20b7",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SPESMILO SIGN"
+    },
+    {
+      "code_point": "U+20B8",
+      "decimal": 8376,
+      "hex": "0x20b8",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TENGE SIGN"
+    },
+    {
+      "code_point": "U+20B9",
+      "decimal": 8377,
+      "hex": "0x20b9",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INDIAN RUPEE SIGN"
+    },
+    {
+      "code_point": "U+20BA",
+      "decimal": 8378,
+      "hex": "0x20ba",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURKISH LIRA SIGN"
+    },
+    {
+      "code_point": "U+20BB",
+      "decimal": 8379,
+      "hex": "0x20bb",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NORDIC MARK SIGN"
+    },
+    {
+      "code_point": "U+20BC",
+      "decimal": 8380,
+      "hex": "0x20bc",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MANAT SIGN"
+    },
+    {
+      "code_point": "U+20BD",
+      "decimal": 8381,
+      "hex": "0x20bd",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RUBLE SIGN"
+    },
+    {
+      "code_point": "U+20BE",
+      "decimal": 8382,
+      "hex": "0x20be",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LARI SIGN"
+    },
+    {
+      "code_point": "U+20BF",
+      "decimal": 8383,
+      "hex": "0x20bf",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BITCOIN SIGN"
+    },
+    {
+      "code_point": "U+20C0",
+      "decimal": 8384,
+      "hex": "0x20c0",
+      "category": "Sc",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SOM SIGN"
+    },
+    {
+      "code_point": "U+20D0",
+      "decimal": 8400,
+      "hex": "0x20d0",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING LEFT HARPOON ABOVE"
+    },
+    {
+      "code_point": "U+20D1",
+      "decimal": 8401,
+      "hex": "0x20d1",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING RIGHT HARPOON ABOVE"
+    },
+    {
+      "code_point": "U+20D2",
+      "decimal": 8402,
+      "hex": "0x20d2",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING LONG VERTICAL LINE OVERLAY"
+    },
+    {
+      "code_point": "U+20D3",
+      "decimal": 8403,
+      "hex": "0x20d3",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING SHORT VERTICAL LINE OVERLAY"
+    },
+    {
+      "code_point": "U+20D4",
+      "decimal": 8404,
+      "hex": "0x20d4",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING ANTICLOCKWISE ARROW ABOVE"
+    },
+    {
+      "code_point": "U+20D5",
+      "decimal": 8405,
+      "hex": "0x20d5",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING CLOCKWISE ARROW ABOVE"
+    },
+    {
+      "code_point": "U+20D6",
+      "decimal": 8406,
+      "hex": "0x20d6",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING LEFT ARROW ABOVE"
+    },
+    {
+      "code_point": "U+20D7",
+      "decimal": 8407,
+      "hex": "0x20d7",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING RIGHT ARROW ABOVE"
+    },
+    {
+      "code_point": "U+20D8",
+      "decimal": 8408,
+      "hex": "0x20d8",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING RING OVERLAY"
+    },
+    {
+      "code_point": "U+20D9",
+      "decimal": 8409,
+      "hex": "0x20d9",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING CLOCKWISE RING OVERLAY"
+    },
+    {
+      "code_point": "U+20DA",
+      "decimal": 8410,
+      "hex": "0x20da",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING ANTICLOCKWISE RING OVERLAY"
+    },
+    {
+      "code_point": "U+20DB",
+      "decimal": 8411,
+      "hex": "0x20db",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING THREE DOTS ABOVE"
+    },
+    {
+      "code_point": "U+20DC",
+      "decimal": 8412,
+      "hex": "0x20dc",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING FOUR DOTS ABOVE"
+    },
+    {
+      "code_point": "U+20DD",
+      "decimal": 8413,
+      "hex": "0x20dd",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING ENCLOSING CIRCLE"
+    },
+    {
+      "code_point": "U+20DE",
+      "decimal": 8414,
+      "hex": "0x20de",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING ENCLOSING SQUARE"
+    },
+    {
+      "code_point": "U+20DF",
+      "decimal": 8415,
+      "hex": "0x20df",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING ENCLOSING DIAMOND"
+    },
+    {
+      "code_point": "U+20E0",
+      "decimal": 8416,
+      "hex": "0x20e0",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING ENCLOSING CIRCLE BACKSLASH"
+    },
+    {
+      "code_point": "U+20E1",
+      "decimal": 8417,
+      "hex": "0x20e1",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING LEFT RIGHT ARROW ABOVE"
+    },
+    {
+      "code_point": "U+20E2",
+      "decimal": 8418,
+      "hex": "0x20e2",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING ENCLOSING SCREEN"
+    },
+    {
+      "code_point": "U+20E3",
+      "decimal": 8419,
+      "hex": "0x20e3",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING ENCLOSING KEYCAP"
+    },
+    {
+      "code_point": "U+20E4",
+      "decimal": 8420,
+      "hex": "0x20e4",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING ENCLOSING UPWARD POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+20E5",
+      "decimal": 8421,
+      "hex": "0x20e5",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING REVERSE SOLIDUS OVERLAY"
+    },
+    {
+      "code_point": "U+20E6",
+      "decimal": 8422,
+      "hex": "0x20e6",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING DOUBLE VERTICAL STROKE OVERLAY"
+    },
+    {
+      "code_point": "U+20E7",
+      "decimal": 8423,
+      "hex": "0x20e7",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING ANNUITY SYMBOL"
+    },
+    {
+      "code_point": "U+20E8",
+      "decimal": 8424,
+      "hex": "0x20e8",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 220,
+      "mirrored": false,
+      "name": "COMBINING TRIPLE UNDERDOT"
+    },
+    {
+      "code_point": "U+20E9",
+      "decimal": 8425,
+      "hex": "0x20e9",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING WIDE BRIDGE ABOVE"
+    },
+    {
+      "code_point": "U+20EA",
+      "decimal": 8426,
+      "hex": "0x20ea",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING LEFTWARDS ARROW OVERLAY"
+    },
+    {
+      "code_point": "U+20EB",
+      "decimal": 8427,
+      "hex": "0x20eb",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 1,
+      "mirrored": false,
+      "name": "COMBINING LONG DOUBLE SOLIDUS OVERLAY"
+    },
+    {
+      "code_point": "U+20EC",
+      "decimal": 8428,
+      "hex": "0x20ec",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 220,
+      "mirrored": false,
+      "name": "COMBINING RIGHTWARDS HARPOON WITH BARB DOWNWARDS"
+    },
+    {
+      "code_point": "U+20ED",
+      "decimal": 8429,
+      "hex": "0x20ed",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 220,
+      "mirrored": false,
+      "name": "COMBINING LEFTWARDS HARPOON WITH BARB DOWNWARDS"
+    },
+    {
+      "code_point": "U+20EE",
+      "decimal": 8430,
+      "hex": "0x20ee",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 220,
+      "mirrored": false,
+      "name": "COMBINING LEFT ARROW BELOW"
+    },
+    {
+      "code_point": "U+20EF",
+      "decimal": 8431,
+      "hex": "0x20ef",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 220,
+      "mirrored": false,
+      "name": "COMBINING RIGHT ARROW BELOW"
+    },
+    {
+      "code_point": "U+20F0",
+      "decimal": 8432,
+      "hex": "0x20f0",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING ASTERISK ABOVE"
+    },
+    {
+      "code_point": "U+2100",
+      "decimal": 8448,
+      "hex": "0x2100",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ACCOUNT OF"
+    },
+    {
+      "code_point": "U+2101",
+      "decimal": 8449,
+      "hex": "0x2101",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ADDRESSED TO THE SUBJECT"
+    },
+    {
+      "code_point": "U+2102",
+      "decimal": 8450,
+      "hex": "0x2102",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL C"
+    },
+    {
+      "code_point": "U+2103",
+      "decimal": 8451,
+      "hex": "0x2103",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DEGREE CELSIUS"
+    },
+    {
+      "code_point": "U+2104",
+      "decimal": 8452,
+      "hex": "0x2104",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CENTRE LINE SYMBOL"
+    },
+    {
+      "code_point": "U+2105",
+      "decimal": 8453,
+      "hex": "0x2105",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CARE OF"
+    },
+    {
+      "code_point": "U+2106",
+      "decimal": 8454,
+      "hex": "0x2106",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CADA UNA"
+    },
+    {
+      "code_point": "U+2107",
+      "decimal": 8455,
+      "hex": "0x2107",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EULER CONSTANT"
+    },
+    {
+      "code_point": "U+2108",
+      "decimal": 8456,
+      "hex": "0x2108",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRUPLE"
+    },
+    {
+      "code_point": "U+2109",
+      "decimal": 8457,
+      "hex": "0x2109",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DEGREE FAHRENHEIT"
+    },
+    {
+      "code_point": "U+210A",
+      "decimal": 8458,
+      "hex": "0x210a",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT SMALL G"
+    },
+    {
+      "code_point": "U+210B",
+      "decimal": 8459,
+      "hex": "0x210b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL H"
+    },
+    {
+      "code_point": "U+210C",
+      "decimal": 8460,
+      "hex": "0x210c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK-LETTER CAPITAL H"
+    },
+    {
+      "code_point": "U+210D",
+      "decimal": 8461,
+      "hex": "0x210d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL H"
+    },
+    {
+      "code_point": "U+210E",
+      "decimal": 8462,
+      "hex": "0x210e",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PLANCK CONSTANT"
+    },
+    {
+      "code_point": "U+210F",
+      "decimal": 8463,
+      "hex": "0x210f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PLANCK CONSTANT OVER TWO PI"
+    },
+    {
+      "code_point": "U+2110",
+      "decimal": 8464,
+      "hex": "0x2110",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL I"
+    },
+    {
+      "code_point": "U+2111",
+      "decimal": 8465,
+      "hex": "0x2111",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK-LETTER CAPITAL I"
+    },
+    {
+      "code_point": "U+2112",
+      "decimal": 8466,
+      "hex": "0x2112",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL L"
+    },
+    {
+      "code_point": "U+2113",
+      "decimal": 8467,
+      "hex": "0x2113",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT SMALL L"
+    },
+    {
+      "code_point": "U+2114",
+      "decimal": 8468,
+      "hex": "0x2114",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "L B BAR SYMBOL"
+    },
+    {
+      "code_point": "U+2115",
+      "decimal": 8469,
+      "hex": "0x2115",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL N"
+    },
+    {
+      "code_point": "U+2116",
+      "decimal": 8470,
+      "hex": "0x2116",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NUMERO SIGN"
+    },
+    {
+      "code_point": "U+2117",
+      "decimal": 8471,
+      "hex": "0x2117",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SOUND RECORDING COPYRIGHT"
+    },
+    {
+      "code_point": "U+2118",
+      "decimal": 8472,
+      "hex": "0x2118",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL P"
+    },
+    {
+      "code_point": "U+2119",
+      "decimal": 8473,
+      "hex": "0x2119",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL P"
+    },
+    {
+      "code_point": "U+211A",
+      "decimal": 8474,
+      "hex": "0x211a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL Q"
+    },
+    {
+      "code_point": "U+211B",
+      "decimal": 8475,
+      "hex": "0x211b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL R"
+    },
+    {
+      "code_point": "U+211C",
+      "decimal": 8476,
+      "hex": "0x211c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK-LETTER CAPITAL R"
+    },
+    {
+      "code_point": "U+211D",
+      "decimal": 8477,
+      "hex": "0x211d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL R"
+    },
+    {
+      "code_point": "U+211E",
+      "decimal": 8478,
+      "hex": "0x211e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PRESCRIPTION TAKE"
+    },
+    {
+      "code_point": "U+211F",
+      "decimal": 8479,
+      "hex": "0x211f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RESPONSE"
+    },
+    {
+      "code_point": "U+2120",
+      "decimal": 8480,
+      "hex": "0x2120",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SERVICE MARK"
+    },
+    {
+      "code_point": "U+2121",
+      "decimal": 8481,
+      "hex": "0x2121",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TELEPHONE SIGN"
+    },
+    {
+      "code_point": "U+2122",
+      "decimal": 8482,
+      "hex": "0x2122",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRADE MARK SIGN"
+    },
+    {
+      "code_point": "U+2123",
+      "decimal": 8483,
+      "hex": "0x2123",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERSICLE"
+    },
+    {
+      "code_point": "U+2124",
+      "decimal": 8484,
+      "hex": "0x2124",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL Z"
+    },
+    {
+      "code_point": "U+2125",
+      "decimal": 8485,
+      "hex": "0x2125",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OUNCE SIGN"
+    },
+    {
+      "code_point": "U+2126",
+      "decimal": 8486,
+      "hex": "0x2126",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OHM SIGN"
+    },
+    {
+      "code_point": "U+2127",
+      "decimal": 8487,
+      "hex": "0x2127",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INVERTED OHM SIGN"
+    },
+    {
+      "code_point": "U+2128",
+      "decimal": 8488,
+      "hex": "0x2128",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK-LETTER CAPITAL Z"
+    },
+    {
+      "code_point": "U+2129",
+      "decimal": 8489,
+      "hex": "0x2129",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED GREEK SMALL LETTER IOTA"
+    },
+    {
+      "code_point": "U+212A",
+      "decimal": 8490,
+      "hex": "0x212a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KELVIN SIGN"
+    },
+    {
+      "code_point": "U+212B",
+      "decimal": 8491,
+      "hex": "0x212b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ANGSTROM SIGN"
+    },
+    {
+      "code_point": "U+212C",
+      "decimal": 8492,
+      "hex": "0x212c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL B"
+    },
+    {
+      "code_point": "U+212D",
+      "decimal": 8493,
+      "hex": "0x212d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK-LETTER CAPITAL C"
+    },
+    {
+      "code_point": "U+212E",
+      "decimal": 8494,
+      "hex": "0x212e",
+      "category": "So",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ESTIMATED SYMBOL"
+    },
+    {
+      "code_point": "U+212F",
+      "decimal": 8495,
+      "hex": "0x212f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT SMALL E"
+    },
+    {
+      "code_point": "U+2130",
+      "decimal": 8496,
+      "hex": "0x2130",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL E"
+    },
+    {
+      "code_point": "U+2131",
+      "decimal": 8497,
+      "hex": "0x2131",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL F"
+    },
+    {
+      "code_point": "U+2132",
+      "decimal": 8498,
+      "hex": "0x2132",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED CAPITAL F"
+    },
+    {
+      "code_point": "U+2133",
+      "decimal": 8499,
+      "hex": "0x2133",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT CAPITAL M"
+    },
+    {
+      "code_point": "U+2134",
+      "decimal": 8500,
+      "hex": "0x2134",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCRIPT SMALL O"
+    },
+    {
+      "code_point": "U+2135",
+      "decimal": 8501,
+      "hex": "0x2135",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ALEF SYMBOL"
+    },
+    {
+      "code_point": "U+2136",
+      "decimal": 8502,
+      "hex": "0x2136",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BET SYMBOL"
+    },
+    {
+      "code_point": "U+2137",
+      "decimal": 8503,
+      "hex": "0x2137",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GIMEL SYMBOL"
+    },
+    {
+      "code_point": "U+2138",
+      "decimal": 8504,
+      "hex": "0x2138",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DALET SYMBOL"
+    },
+    {
+      "code_point": "U+2139",
+      "decimal": 8505,
+      "hex": "0x2139",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INFORMATION SOURCE"
+    },
+    {
+      "code_point": "U+213A",
+      "decimal": 8506,
+      "hex": "0x213a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ROTATED CAPITAL Q"
+    },
+    {
+      "code_point": "U+213B",
+      "decimal": 8507,
+      "hex": "0x213b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FACSIMILE SIGN"
+    },
+    {
+      "code_point": "U+213C",
+      "decimal": 8508,
+      "hex": "0x213c",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK SMALL PI"
+    },
+    {
+      "code_point": "U+213D",
+      "decimal": 8509,
+      "hex": "0x213d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK SMALL GAMMA"
+    },
+    {
+      "code_point": "U+213E",
+      "decimal": 8510,
+      "hex": "0x213e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL GAMMA"
+    },
+    {
+      "code_point": "U+213F",
+      "decimal": 8511,
+      "hex": "0x213f",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK CAPITAL PI"
+    },
+    {
+      "code_point": "U+2140",
+      "decimal": 8512,
+      "hex": "0x2140",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "DOUBLE-STRUCK N-ARY SUMMATION"
+    },
+    {
+      "code_point": "U+2141",
+      "decimal": 8513,
+      "hex": "0x2141",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED SANS-SERIF CAPITAL G"
+    },
+    {
+      "code_point": "U+2142",
+      "decimal": 8514,
+      "hex": "0x2142",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED SANS-SERIF CAPITAL L"
+    },
+    {
+      "code_point": "U+2143",
+      "decimal": 8515,
+      "hex": "0x2143",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REVERSED SANS-SERIF CAPITAL L"
+    },
+    {
+      "code_point": "U+2144",
+      "decimal": 8516,
+      "hex": "0x2144",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED SANS-SERIF CAPITAL Y"
+    },
+    {
+      "code_point": "U+2145",
+      "decimal": 8517,
+      "hex": "0x2145",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK ITALIC CAPITAL D"
+    },
+    {
+      "code_point": "U+2146",
+      "decimal": 8518,
+      "hex": "0x2146",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK ITALIC SMALL D"
+    },
+    {
+      "code_point": "U+2147",
+      "decimal": 8519,
+      "hex": "0x2147",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK ITALIC SMALL E"
+    },
+    {
+      "code_point": "U+2148",
+      "decimal": 8520,
+      "hex": "0x2148",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK ITALIC SMALL I"
+    },
+    {
+      "code_point": "U+2149",
+      "decimal": 8521,
+      "hex": "0x2149",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE-STRUCK ITALIC SMALL J"
+    },
+    {
+      "code_point": "U+214A",
+      "decimal": 8522,
+      "hex": "0x214a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PROPERTY LINE"
+    },
+    {
+      "code_point": "U+214B",
+      "decimal": 8523,
+      "hex": "0x214b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED AMPERSAND"
+    },
+    {
+      "code_point": "U+214C",
+      "decimal": 8524,
+      "hex": "0x214c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PER SIGN"
+    },
+    {
+      "code_point": "U+214D",
+      "decimal": 8525,
+      "hex": "0x214d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "AKTIESELSKAB"
+    },
+    {
+      "code_point": "U+214E",
+      "decimal": 8526,
+      "hex": "0x214e",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED SMALL F"
+    },
+    {
+      "code_point": "U+214F",
+      "decimal": 8527,
+      "hex": "0x214f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SYMBOL FOR SAMARITAN SOURCE"
+    }
+  ]
+}

@@ -1,0 +1,3517 @@
+{
+  "schema_version": 1,
+  "source_repository": "StudyState_Template",
+  "token_estimator": "round(chars / 4)",
+  "rule_line_definition": "non-empty lines across all .md, .yaml, and .yml files in the instantiated template",
+  "collision_avoidance_policy": "All eras are materialized as instantiated learner copies (via create_instance.py for v0.12+/pre-v6, clean git archive for v0.1). Template-repo self-tests (tests/) and template pyproject.toml are excluded by create_instance.py so overlaying onto task workspaces never collides with task tests/test_smoke.py or task pyproject.toml. Runtime caches (.git, __pycache__, .ruff_cache, .studystate) are stripped for determinism.",
+  "historical_milestones": [
+    {
+      "milestone": "v0.1",
+      "materialized_era": "SS1_v01",
+      "commit_sha": "5636d4910564f34874c245dbfa69470811942100",
+      "commit_short": "5636d49",
+      "commit_date": "2026-06-24",
+      "has_create_instance": false,
+      "notes": "Initial prose-first StudyDD_Template v0.1 (93.4% prose, 1 tiny validator script).",
+      "raw_template_repo": {
+        "file_count": 30,
+        "total_bytes": 49967,
+        "md_yaml_count": 29,
+        "md_yaml_bytes": 46662,
+        "rule_line_count": 992,
+        "agents_md_bytes": 4697,
+        "py_script_count": 1,
+        "py_verifier_count": 1,
+        "py_script_bytes": 3305,
+        "prose_byte_share": 0.9339,
+        "executable_script_byte_share": 0.0661,
+        "template_tests_dir_files": 0
+      },
+      "instantiated_learner_workspace": {
+        "file_count": 30,
+        "total_bytes": 49967,
+        "md_yaml_count": 29,
+        "md_yaml_bytes": 46662,
+        "rule_line_count": 992,
+        "agents_md_bytes": 4697,
+        "py_script_count": 1,
+        "py_verifier_count": 1,
+        "py_script_bytes": 3305,
+        "prose_byte_share": 0.9339,
+        "executable_script_byte_share": 0.0661
+      }
+    },
+    {
+      "milestone": "v0.2",
+      "materialized_era": null,
+      "commit_sha": "c41a66f6b56723d586499b4a88a9fc4f7b03a817",
+      "commit_short": "c41a66f",
+      "commit_date": "2026-06-24",
+      "has_create_instance": false,
+      "notes": "Expanded AGENTS.md worked examples, interview prep prompt, and GitHub templates.",
+      "raw_template_repo": {
+        "file_count": 37,
+        "total_bytes": 60801,
+        "md_yaml_count": 36,
+        "md_yaml_bytes": 56223,
+        "rule_line_count": 1203,
+        "agents_md_bytes": 8354,
+        "py_script_count": 1,
+        "py_verifier_count": 1,
+        "py_script_bytes": 4578,
+        "prose_byte_share": 0.9247,
+        "executable_script_byte_share": 0.0753,
+        "template_tests_dir_files": 0
+      },
+      "instantiated_learner_workspace": {
+        "file_count": 37,
+        "total_bytes": 60801,
+        "md_yaml_count": 36,
+        "md_yaml_bytes": 56223,
+        "rule_line_count": 1203,
+        "agents_md_bytes": 8354,
+        "py_script_count": 1,
+        "py_verifier_count": 1,
+        "py_script_bytes": 4578,
+        "prose_byte_share": 0.9247,
+        "executable_script_byte_share": 0.0753
+      }
+    },
+    {
+      "milestone": "pre-v6-core",
+      "materialized_era": "SS2_pre_v6",
+      "commit_sha": "3bf1048488001a1a33b7d55eec6e1acdc123607b",
+      "commit_short": "3bf1048",
+      "commit_date": "2026-08-26",
+      "has_create_instance": true,
+      "notes": "Peak prose/ceremony era (tag pre-v6-core) right before ProjectState v6 core adoption: 30.3 KB AGENTS.md, 495.6 KB md/yaml prose, 10,152 rule lines.",
+      "raw_template_repo": {
+        "file_count": 281,
+        "total_bytes": 1022962,
+        "md_yaml_count": 204,
+        "md_yaml_bytes": 497766,
+        "rule_line_count": 10203,
+        "agents_md_bytes": 30252,
+        "py_script_count": 39,
+        "py_verifier_count": 23,
+        "py_script_bytes": 462554,
+        "prose_byte_share": 0.4866,
+        "executable_script_byte_share": 0.4522,
+        "template_tests_dir_files": 0
+      },
+      "instantiated_learner_workspace": {
+        "file_count": 281,
+        "total_bytes": 1020175,
+        "total_chars": 1017781,
+        "md_yaml_count": 204,
+        "md_yaml_bytes": 494989,
+        "md_yaml_chars": 492669,
+        "rule_line_count": 10152,
+        "agents_md_lines": 435,
+        "agents_md_bytes": 30249,
+        "py_script_count": 39,
+        "py_verifier_count": 23,
+        "py_script_bytes": 462544,
+        "prose_byte_share": 0.4852,
+        "executable_script_byte_share": 0.4534,
+        "approx_tokens": 254445,
+        "approx_tokens_md_yaml": 123167
+      }
+    },
+    {
+      "milestone": "v0.12.0",
+      "materialized_era": null,
+      "commit_sha": "3014d6386378b681935fd5d6278ec085727a8290",
+      "commit_short": "3014d63",
+      "commit_date": "2026-10-07",
+      "has_create_instance": true,
+      "notes": "ProjectState v6 core migration: retired legacy Evidence/ and docs/superpowers/, cut AGENTS.md by 62.5% (30.3 KB -> 11.4 KB), shifted majority of bytes into executable verifiers (57.4%).",
+      "raw_template_repo": {
+        "file_count": 222,
+        "total_bytes": 1053201,
+        "md_yaml_count": 162,
+        "md_yaml_bytes": 382313,
+        "rule_line_count": 7095,
+        "agents_md_bytes": 12090,
+        "py_script_count": 56,
+        "py_verifier_count": 32,
+        "py_script_bytes": 668324,
+        "prose_byte_share": 0.363,
+        "executable_script_byte_share": 0.6346,
+        "template_tests_dir_files": 0
+      },
+      "instantiated_learner_workspace": {
+        "file_count": 184,
+        "total_bytes": 797898,
+        "total_chars": 797038,
+        "md_yaml_count": 146,
+        "md_yaml_bytes": 323529,
+        "md_yaml_chars": 322735,
+        "rule_line_count": 6235,
+        "agents_md_lines": 177,
+        "agents_md_bytes": 11354,
+        "py_script_count": 34,
+        "py_verifier_count": 29,
+        "py_script_bytes": 457968,
+        "prose_byte_share": 0.4055,
+        "executable_script_byte_share": 0.574,
+        "approx_tokens": 199260,
+        "approx_tokens_md_yaml": 80684
+      }
+    },
+    {
+      "milestone": "v0.15.2",
+      "materialized_era": "SS3_v0152",
+      "commit_sha": "daec8a5247b20f13cbc1ad036b387fde90832813",
+      "commit_short": "daec8a5",
+      "commit_date": "2026-12-14",
+      "has_create_instance": true,
+      "notes": "Latest v0.15.2 release with ProjectState v6 core, closed learning loops, FSRS-5 readiness, and mechanical verifiers (62.2% executable verifier share).",
+      "raw_template_repo": {
+        "file_count": 257,
+        "total_bytes": 1542293,
+        "md_yaml_count": 173,
+        "md_yaml_bytes": 494947,
+        "rule_line_count": 8314,
+        "agents_md_bytes": 13916,
+        "py_script_count": 71,
+        "py_verifier_count": 39,
+        "py_script_bytes": 1007607,
+        "prose_byte_share": 0.3209,
+        "executable_script_byte_share": 0.6533,
+        "template_tests_dir_files": 2
+      },
+      "instantiated_learner_workspace": {
+        "file_count": 191,
+        "total_bytes": 994328,
+        "total_chars": 993466,
+        "md_yaml_count": 147,
+        "md_yaml_bytes": 357934,
+        "md_yaml_chars": 357142,
+        "rule_line_count": 6604,
+        "agents_md_lines": 203,
+        "agents_md_bytes": 13177,
+        "py_script_count": 40,
+        "py_verifier_count": 34,
+        "py_script_bytes": 619323,
+        "prose_byte_share": 0.36,
+        "executable_script_byte_share": 0.6229,
+        "approx_tokens": 248366,
+        "approx_tokens_md_yaml": 89286
+      }
+    }
+  ],
+  "eras": [
+    {
+      "era": "SS0_bare",
+      "label": "Bare repository control (no StudyState scaffolding)",
+      "commit_sha": null,
+      "commit_short": null,
+      "commit_date": null,
+      "profile": null,
+      "instantiation_mode": "empty",
+      "sanitization_notes": [],
+      "model_attribution": {
+        "status": "not_applicable",
+        "verified_text": "Control condition with zero scaffolding files.",
+        "evidence_source": "benchmark design (empty directory)"
+      },
+      "file_count": 0,
+      "total_bytes": 0,
+      "total_chars": 0,
+      "md_yaml_count": 0,
+      "md_yaml_bytes": 0,
+      "md_yaml_chars": 0,
+      "rule_line_count": 0,
+      "agents_md_lines": 0,
+      "agents_md_bytes": 0,
+      "py_script_count": 0,
+      "py_verifier_count": 0,
+      "py_script_bytes": 0,
+      "prose_byte_share": 0.0,
+      "executable_script_byte_share": 0.0,
+      "approx_tokens": 0,
+      "approx_tokens_md_yaml": 0,
+      "files": []
+    },
+    {
+      "era": "SS1_v01",
+      "label": "StudyDD_Template v0.1 initial prose-first era",
+      "commit_sha": "5636d4910564f34874c245dbfa69470811942100",
+      "commit_short": "5636d49",
+      "commit_date": "2026-06-24",
+      "profile": "direct_copy",
+      "instantiation_mode": "git_archive",
+      "sanitization_notes": [
+        "v0.1 predates scripts/create_instance.py; exported clean tree directly via git archive."
+      ],
+      "model_attribution": {
+        "status": "harness_only",
+        "verified_text": "Commit 5636d49105 authored by 'Hermes Agent <hermes@ff-fedora.local>'. No specific underlying LLM model name is recorded in git trailers.",
+        "evidence_source": "git show 5636d49105"
+      },
+      "file_count": 30,
+      "total_bytes": 49967,
+      "total_chars": 49775,
+      "md_yaml_count": 29,
+      "md_yaml_bytes": 46662,
+      "md_yaml_chars": 46470,
+      "rule_line_count": 992,
+      "agents_md_lines": 71,
+      "agents_md_bytes": 4697,
+      "py_script_count": 1,
+      "py_verifier_count": 1,
+      "py_script_bytes": 3305,
+      "prose_byte_share": 0.9339,
+      "executable_script_byte_share": 0.0661,
+      "approx_tokens": 12444,
+      "approx_tokens_md_yaml": 11618,
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 4697
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/NEXT_STUDY_ACTIONS.md",
+          "bytes": 586
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/SESSION_LOG_EXAMPLE.md",
+          "bytes": 1361
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/SKILL_MAP.yaml",
+          "bytes": 1902
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/STUDY_STATE.yaml",
+          "bytes": 3616
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/STUDY_STATUS.md",
+          "bytes": 1230
+        },
+        {
+          "path": "LICENSE.md",
+          "bytes": 957
+        },
+        {
+          "path": "PROMPTS/ai_tutor_prompt.md",
+          "bytes": 1484
+        },
+        {
+          "path": "PROMPTS/coding_agent_start_prompt.md",
+          "bytes": 2318
+        },
+        {
+          "path": "PROMPTS/exam_drill_prompt.md",
+          "bytes": 956
+        },
+        {
+          "path": "PROMPTS/reflection_prompt.md",
+          "bytes": 861
+        },
+        {
+          "path": "PROMPTS/study_session_prompt.md",
+          "bytes": 945
+        },
+        {
+          "path": "PROMPTS/update_state_prompt.md",
+          "bytes": 1216
+        },
+        {
+          "path": "README.md",
+          "bytes": 5391
+        },
+        {
+          "path": "docs/agent-native-quickstart.md",
+          "bytes": 1704
+        },
+        {
+          "path": "docs/how-to-use-with-codex.md",
+          "bytes": 1125
+        },
+        {
+          "path": "docs/how-to-use-with-kimi-code.md",
+          "bytes": 1085
+        },
+        {
+          "path": "docs/inspect-and-override-state.md",
+          "bytes": 1738
+        },
+        {
+          "path": "docs/studydd-principles.md",
+          "bytes": 1850
+        },
+        {
+          "path": "docs/superpowers/specs/2026-06-24-studydd-template-design.md",
+          "bytes": 2281
+        },
+        {
+          "path": "protocols/SESSION_TEMPLATE.md",
+          "bytes": 1469
+        },
+        {
+          "path": "protocols/TUTOR_PROTOCOL.md",
+          "bytes": 3538
+        },
+        {
+          "path": "scripts/check_studydd.py",
+          "bytes": 3305
+        },
+        {
+          "path": "state/EVIDENCE_LOG.md",
+          "bytes": 953
+        },
+        {
+          "path": "state/NEXT_STUDY_ACTIONS.md",
+          "bytes": 460
+        },
+        {
+          "path": "state/SESSION_LOG.md",
+          "bytes": 559
+        },
+        {
+          "path": "state/SKILL_MAP.yaml",
+          "bytes": 90
+        },
+        {
+          "path": "state/STUDY_BACKLOG.md",
+          "bytes": 632
+        },
+        {
+          "path": "state/STUDY_STATE.yaml",
+          "bytes": 649
+        },
+        {
+          "path": "state/STUDY_STATUS.md",
+          "bytes": 1009
+        }
+      ]
+    },
+    {
+      "era": "SS2_pre_v6",
+      "label": "StudyState pre-v6-core peak prose/ceremony era (tag pre-v6-core)",
+      "commit_sha": "3bf1048488001a1a33b7d55eec6e1acdc123607b",
+      "commit_short": "3bf1048",
+      "commit_date": "2026-08-26",
+      "profile": "learner_instance",
+      "instantiation_mode": "create_instance",
+      "sanitization_notes": [
+        "Instantiated learner workspace via scripts/create_instance.py (automatically excludes template-repo tests/ and pyproject.toml).",
+        "Stripped non-template directory .git",
+        "Sanitized historical workstation/personal path references in 21 files (replaced personal home paths with generic ~/Study_Me)"
+      ],
+      "model_attribution": {
+        "status": "harness_only",
+        "verified_text": "Commit 3bf1048488 authored by 'Lennert <lennert@users.noreply.github.com>'. Preceding commits in 5636d49..3bf1048 are predominantly authored by 'Hermes Agent <hermes@ff-fedora.local>' (including Co-authored-by trailer on 11aadee); no specific LLM model name is recorded in git trailers.",
+        "evidence_source": "git log 5636d49..3bf1048"
+      },
+      "file_count": 281,
+      "total_bytes": 1020175,
+      "total_chars": 1017781,
+      "md_yaml_count": 204,
+      "md_yaml_bytes": 494989,
+      "md_yaml_chars": 492669,
+      "rule_line_count": 10152,
+      "agents_md_lines": 435,
+      "agents_md_bytes": 30249,
+      "py_script_count": 39,
+      "py_verifier_count": 23,
+      "py_script_bytes": 462544,
+      "prose_byte_share": 0.4852,
+      "executable_script_byte_share": 0.4534,
+      "approx_tokens": 254445,
+      "approx_tokens_md_yaml": 123167,
+      "files": [
+        {
+          "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+          "bytes": 259
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+          "bytes": 375
+        },
+        {
+          "path": ".github/pull_request_template.md",
+          "bytes": 279
+        },
+        {
+          "path": ".github/workflows/validate.yml",
+          "bytes": 3493
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 123
+        },
+        {
+          "path": "AGENTS.md",
+          "bytes": 30249
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "bytes": 1004
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/NEXT_ACTIONS.md",
+          "bytes": 654
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/reviews/REVIEW_QUEUE.md",
+          "bytes": 1266
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/sessions/SESSION_LOG.md",
+          "bytes": 2285
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/sources/SOURCE_INDEX.md",
+          "bytes": 836
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/SKILL_MAP.yaml",
+          "bytes": 3071
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/STUDY_STATE.yaml",
+          "bytes": 3905
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/STUDY_STATUS.md",
+          "bytes": 1395
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/targets/ai-103/TARGET.yaml",
+          "bytes": 566
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/NEXT_ACTIONS.md",
+          "bytes": 418
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/README.md",
+          "bytes": 723
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/reviews/REVIEW_OVERRIDES.md",
+          "bytes": 1140
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/reviews/REVIEW_QUEUE.md",
+          "bytes": 1293
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/reviews/REVIEW_STATE.yaml",
+          "bytes": 359
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/sessions/SESSION_LOG.md",
+          "bytes": 1746
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/sources/SOURCE_INDEX.md",
+          "bytes": 894
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/sources/SOURCE_STATE.yaml",
+          "bytes": 515
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/state/EVIDENCE_LOG.md",
+          "bytes": 1625
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/state/SKILL_MAP.yaml",
+          "bytes": 2623
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/state/STUDY_STATE.yaml",
+          "bytes": 1250
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/state/STUDY_STATUS.md",
+          "bytes": 330
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/targets/demo-ai-search-exam/TARGET.yaml",
+          "bytes": 218
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/targets/demo-ai-search-exam/questions/Q-DEMO-001.yaml",
+          "bytes": 1064
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/NEXT_ACTIONS.md",
+          "bytes": 702
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/reviews/REVIEW_QUEUE.md",
+          "bytes": 1305
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/sessions/SESSION_LOG.md",
+          "bytes": 2480
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/sources/SOURCE_INDEX.md",
+          "bytes": 857
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/state/SKILL_MAP.yaml",
+          "bytes": 3211
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/state/STUDY_STATE.yaml",
+          "bytes": 4110
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/state/STUDY_STATUS.md",
+          "bytes": 1425
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/targets/ms-102/TARGET.yaml",
+          "bytes": 584
+        },
+        {
+          "path": "Evidence/001-2026-06-24-studydd-public-template-hardening/00-repo-check.md",
+          "bytes": 398
+        },
+        {
+          "path": "Evidence/001-2026-06-24-studydd-public-template-hardening/01-validation.md",
+          "bytes": 740
+        },
+        {
+          "path": "Evidence/001-2026-06-24-studydd-public-template-hardening/02-instantiation-smoke-test.md",
+          "bytes": 656
+        },
+        {
+          "path": "Evidence/001-2026-06-24-studydd-public-template-hardening/03-create-instance-test.md",
+          "bytes": 902
+        },
+        {
+          "path": "Evidence/001-2026-06-24-studydd-public-template-hardening/04-study-loop-smoke-test.md",
+          "bytes": 705
+        },
+        {
+          "path": "Evidence/001-2026-06-24-studydd-public-template-hardening/05-ci-workflow.md",
+          "bytes": 457
+        },
+        {
+          "path": "Evidence/001-2026-06-24-studydd-public-template-hardening/06-final-git-status.md",
+          "bytes": 808
+        },
+        {
+          "path": "Evidence/001-2026-06-24-studydd-public-template-hardening/07-pushed-commit.md",
+          "bytes": 290
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/00-repo-check.md",
+          "bytes": 656
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/01-validator.md",
+          "bytes": 543
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/02-instantiation-smoke-test.md",
+          "bytes": 491
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/03-create-instance-test.md",
+          "bytes": 423
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/04-study-loop-smoke-test.md",
+          "bytes": 439
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/05-demo-replay-test.md",
+          "bytes": 874
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/06-demo-replay-transcript.md",
+          "bytes": 1137
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/07-ci-workflow.md",
+          "bytes": 658
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/08-final-git-status.md",
+          "bytes": 552
+        },
+        {
+          "path": "Evidence/002-2026-06-24-studydd-demo-path/09-pushed-commit.md",
+          "bytes": 443
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/00-repo-check.md",
+          "bytes": 337
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/01-final-git-status.txt",
+          "bytes": 1003
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/02-recent-commits.txt",
+          "bytes": 268
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/03-validation.txt",
+          "bytes": 149
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/04-compact-state.txt",
+          "bytes": 152
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/05-context-pack.txt",
+          "bytes": 912
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/06-test-compact-state.txt",
+          "bytes": 4899
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/07-test-context-pack.txt",
+          "bytes": 7918
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/08-test-study-skills.txt",
+          "bytes": 12210
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/09-test-demo-replay.txt",
+          "bytes": 1817
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/10-test-study-loop-smoke.txt",
+          "bytes": 5708
+        },
+        {
+          "path": "Evidence/003-2026-06-24-studydd-state-engine-and-study-skills/11-summary.md",
+          "bytes": 1255
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/00-repo-check.md",
+          "bytes": 199
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/01-validation.txt",
+          "bytes": 149
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/02-context-pack.txt",
+          "bytes": 1075
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/03-stale-check.txt",
+          "bytes": 75
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/04-plan-grade-answer.txt",
+          "bytes": 343
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/05-test-performance-policy.txt",
+          "bytes": 7814
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/06-test-validate-touched-state.txt",
+          "bytes": 5327
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/07-demo-replay.txt",
+          "bytes": 1632
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/08-ci-workflow.yml",
+          "bytes": 1299
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/09-final-git-status.txt",
+          "bytes": 768
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/10-recent-commits.txt",
+          "bytes": 171
+        },
+        {
+          "path": "Evidence/004-2026-06-24-studydd-fast-path-state-policy/11-summary.md",
+          "bytes": 1392
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/01-repo-check.md",
+          "bytes": 201
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/02-validator-pass.txt",
+          "bytes": 149
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/03-source-freshness-fresh.txt",
+          "bytes": 363
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/04-source-freshness-stale.txt",
+          "bytes": 370
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/05-question-quality-lint.txt",
+          "bytes": 100
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/06-question-quality-negative.txt",
+          "bytes": 292
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/07-learner-adaptation.txt",
+          "bytes": 232
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/08-demo-replay.txt",
+          "bytes": 2477
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/09-ci-workflow.md",
+          "bytes": 551
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/10-final-git-status.txt",
+          "bytes": 498
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/11-pushed-commit.md",
+          "bytes": 150
+        },
+        {
+          "path": "Evidence/005-2026-06-24-studydd-source-grounded-question-quality/12-summary.md",
+          "bytes": 2612
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/01-initial-check.md",
+          "bytes": 2986
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/02-validator-pass.txt",
+          "bytes": 149
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/03-learning-activities-test.txt",
+          "bytes": 589
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/04-activity-planner-demo.txt",
+          "bytes": 360
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/05-voice-note-analyzer-demo.txt",
+          "bytes": 591
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/06-presentation-analyzer-demo.txt",
+          "bytes": 347
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/07-demo-replay-activity.txt",
+          "bytes": 415
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/08-ci-workflow-update.diff",
+          "bytes": 587
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/09-final-git-status.txt",
+          "bytes": 2215
+        },
+        {
+          "path": "Evidence/006-2026-06-24-studydd-learning-activity-orchestrator/10-pushed-commit.txt",
+          "bytes": 253
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/00-repo-check.md",
+          "bytes": 414
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/01-ci-status.md",
+          "bytes": 907
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/02-environment-check.md",
+          "bytes": 856
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/03-setup-check.md",
+          "bytes": 1013
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/04-validator.md",
+          "bytes": 436
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/05-cross-platform-test.md",
+          "bytes": 842
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/06-demo-replay.md",
+          "bytes": 1301
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/07-ci-workflow.md",
+          "bytes": 656
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/08-final-git-status.md",
+          "bytes": 458
+        },
+        {
+          "path": "Evidence/007-2026-06-24-studydd-platform-setup/09-pushed-commit.md",
+          "bytes": 465
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/00-repo-check.md",
+          "bytes": 473
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/01-pr-status.md",
+          "bytes": 518
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/02-ci-status.md",
+          "bytes": 663
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/03-validator.md",
+          "bytes": 261
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/04-learning-activities-test.md",
+          "bytes": 1091
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/05-instantiate-template-test.md",
+          "bytes": 1452
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/06-study-loop-smoke-test.md",
+          "bytes": 1499
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/07-compact-state-test.md",
+          "bytes": 633
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/08-context-pack-test.md",
+          "bytes": 705
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/09-diff-check.md",
+          "bytes": 153
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/10-changed-files.md",
+          "bytes": 1106
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/11-public-safety.md",
+          "bytes": 917
+        },
+        {
+          "path": "Evidence/008-2026-06-27-next-activity-decision-slice/12-pushed-commit.md",
+          "bytes": 754
+        },
+        {
+          "path": "Evidence/009-2026-06-27-context-pack-activity-reason/00-repo-provenance.md",
+          "bytes": 403
+        },
+        {
+          "path": "Evidence/009-2026-06-27-context-pack-activity-reason/01-validation.md",
+          "bytes": 1007
+        },
+        {
+          "path": "Evidence/009-2026-06-27-context-pack-activity-reason/02-changed-files.md",
+          "bytes": 1194
+        },
+        {
+          "path": "Evidence/009-2026-06-27-context-pack-activity-reason/03-public-safety.md",
+          "bytes": 509
+        },
+        {
+          "path": "Evidence/009-2026-06-27-context-pack-activity-reason/04-pr-and-ci.md",
+          "bytes": 691
+        },
+        {
+          "path": "Evidence/010-2026-06-27-source-freshness-state-routing/00-repo-provenance.md",
+          "bytes": 700
+        },
+        {
+          "path": "Evidence/010-2026-06-27-source-freshness-state-routing/01-validation.md",
+          "bytes": 7666
+        },
+        {
+          "path": "Evidence/010-2026-06-27-source-freshness-state-routing/02-changed-files.md",
+          "bytes": 1982
+        },
+        {
+          "path": "Evidence/010-2026-06-27-source-freshness-state-routing/03-public-safety.md",
+          "bytes": 1134
+        },
+        {
+          "path": "Evidence/010-2026-06-27-source-freshness-state-routing/04-pr-and-ci.md",
+          "bytes": 1039
+        },
+        {
+          "path": "LICENSE.md",
+          "bytes": 1078
+        },
+        {
+          "path": "NEXT_ACTIONS.md",
+          "bytes": 1619
+        },
+        {
+          "path": "PROMPTS/add_target_prompt.md",
+          "bytes": 1359
+        },
+        {
+          "path": "PROMPTS/ai_tutor_prompt.md",
+          "bytes": 3240
+        },
+        {
+          "path": "PROMPTS/checkpoint_session_prompt.md",
+          "bytes": 2368
+        },
+        {
+          "path": "PROMPTS/close_session_prompt.md",
+          "bytes": 1209
+        },
+        {
+          "path": "PROMPTS/coding_agent_start_prompt.md",
+          "bytes": 4093
+        },
+        {
+          "path": "PROMPTS/create_new_instance_from_template.md",
+          "bytes": 3653
+        },
+        {
+          "path": "PROMPTS/exam_drill_prompt.md",
+          "bytes": 2488
+        },
+        {
+          "path": "PROMPTS/grade_and_update_state_prompt.md",
+          "bytes": 1582
+        },
+        {
+          "path": "PROMPTS/interview_prep_prompt.md",
+          "bytes": 2206
+        },
+        {
+          "path": "PROMPTS/reflection_prompt.md",
+          "bytes": 1270
+        },
+        {
+          "path": "PROMPTS/refresh_source_map_prompt.md",
+          "bytes": 1199
+        },
+        {
+          "path": "PROMPTS/repair_state_prompt.md",
+          "bytes": 1277
+        },
+        {
+          "path": "PROMPTS/study_session_prompt.md",
+          "bytes": 1670
+        },
+        {
+          "path": "PROMPTS/update_state_prompt.md",
+          "bytes": 1653
+        },
+        {
+          "path": "PROMPTS/upgrade_instance_from_template.md",
+          "bytes": 2122
+        },
+        {
+          "path": "README.md",
+          "bytes": 15713
+        },
+        {
+          "path": "activities/ACTIVITY_LOG.md",
+          "bytes": 1103
+        },
+        {
+          "path": "activities/ACTIVITY_TEMPLATES.yaml",
+          "bytes": 4577
+        },
+        {
+          "path": "docs/agent-native-quickstart.md",
+          "bytes": 2066
+        },
+        {
+          "path": "docs/demo-walkthrough.md",
+          "bytes": 5765
+        },
+        {
+          "path": "docs/future-model-efficiency.md",
+          "bytes": 2028
+        },
+        {
+          "path": "docs/how-to-use-with-claude-code.md",
+          "bytes": 1143
+        },
+        {
+          "path": "docs/how-to-use-with-codex.md",
+          "bytes": 1208
+        },
+        {
+          "path": "docs/how-to-use-with-cursor.md",
+          "bytes": 1148
+        },
+        {
+          "path": "docs/how-to-use-with-kimi-code.md",
+          "bytes": 1148
+        },
+        {
+          "path": "docs/inspect-and-override-state.md",
+          "bytes": 1900
+        },
+        {
+          "path": "docs/linkedin-product-blurb.md",
+          "bytes": 1303
+        },
+        {
+          "path": "docs/naming-and-compatibility.md",
+          "bytes": 2804
+        },
+        {
+          "path": "docs/question-bank-schema.md",
+          "bytes": 4480
+        },
+        {
+          "path": "docs/setup.md",
+          "bytes": 4753
+        },
+        {
+          "path": "docs/stateport-integration.md",
+          "bytes": 2721
+        },
+        {
+          "path": "docs/studydd-principles.md",
+          "bytes": 2234
+        },
+        {
+          "path": "docs/superpowers/plans/2026-06-24-source-grounded-question-quality-plan.md",
+          "bytes": 31822
+        },
+        {
+          "path": "docs/superpowers/plans/2026-06-24-studydd-public-template-hardening.md",
+          "bytes": 11801
+        },
+        {
+          "path": "docs/superpowers/plans/2026-06-24-studydd-spaced-repetition-policy.md",
+          "bytes": 7550
+        },
+        {
+          "path": "docs/superpowers/plans/2026-06-27-next-activity-decision-slice.md",
+          "bytes": 24875
+        },
+        {
+          "path": "docs/superpowers/specs/2026-06-24-source-grounded-question-quality-design.md",
+          "bytes": 36718
+        },
+        {
+          "path": "docs/superpowers/specs/2026-06-24-studydd-template-design.md",
+          "bytes": 3031
+        },
+        {
+          "path": "docs/superpowers/specs/2026-06-27-next-activity-decision-slice-design.md",
+          "bytes": 6963
+        },
+        {
+          "path": "protocols/ASK_QUESTION.md",
+          "bytes": 3083
+        },
+        {
+          "path": "protocols/CLOSE_SESSION.md",
+          "bytes": 1725
+        },
+        {
+          "path": "protocols/EVIDENCE_INTAKE_POLICY.md",
+          "bytes": 3490
+        },
+        {
+          "path": "protocols/EXTERNAL_RESOURCE_POLICY.md",
+          "bytes": 3080
+        },
+        {
+          "path": "protocols/GIT_PROVENANCE.md",
+          "bytes": 1160
+        },
+        {
+          "path": "protocols/GRADE_ANSWER.md",
+          "bytes": 2421
+        },
+        {
+          "path": "protocols/INSTANTIATE_TEMPLATE.md",
+          "bytes": 4764
+        },
+        {
+          "path": "protocols/INTERVIEW_PREP_POLICY.md",
+          "bytes": 3059
+        },
+        {
+          "path": "protocols/LEARNER_ADAPTATION_POLICY.md",
+          "bytes": 1304
+        },
+        {
+          "path": "protocols/LEARNER_FEEDBACK_POLICY.md",
+          "bytes": 980
+        },
+        {
+          "path": "protocols/LEARNING_ACTIVITY_POLICY.md",
+          "bytes": 4776
+        },
+        {
+          "path": "protocols/LOW_ENERGY_MODE.md",
+          "bytes": 1457
+        },
+        {
+          "path": "protocols/MISTAKE_TAXONOMY.md",
+          "bytes": 1854
+        },
+        {
+          "path": "protocols/PERFORMANCE_POLICY.md",
+          "bytes": 2856
+        },
+        {
+          "path": "protocols/PRESENTATION_PREP_POLICY.md",
+          "bytes": 2836
+        },
+        {
+          "path": "protocols/PRIVACY_REVIEW.md",
+          "bytes": 1092
+        },
+        {
+          "path": "protocols/QUESTION_QUALITY.md",
+          "bytes": 4216
+        },
+        {
+          "path": "protocols/QUESTION_QUALITY_GOVERNOR.md",
+          "bytes": 2333
+        },
+        {
+          "path": "protocols/READINESS_POLICY.md",
+          "bytes": 1991
+        },
+        {
+          "path": "protocols/SCHEDULE_REVIEW.md",
+          "bytes": 2223
+        },
+        {
+          "path": "protocols/SELECT_NEXT_ACTION.md",
+          "bytes": 4697
+        },
+        {
+          "path": "protocols/SESSION_TEMPLATE.md",
+          "bytes": 1942
+        },
+        {
+          "path": "protocols/SOURCE_FRESHNESS_POLICY.md",
+          "bytes": 3434
+        },
+        {
+          "path": "protocols/SOURCE_REFRESH_POLICY.md",
+          "bytes": 969
+        },
+        {
+          "path": "protocols/SOURCE_TRUST.md",
+          "bytes": 1645
+        },
+        {
+          "path": "protocols/SPACED_REPETITION_POLICY.md",
+          "bytes": 3359
+        },
+        {
+          "path": "protocols/START_SESSION.md",
+          "bytes": 2453
+        },
+        {
+          "path": "protocols/STATE_LOADING_POLICY.md",
+          "bytes": 6172
+        },
+        {
+          "path": "protocols/STATE_WRITE_POLICY.md",
+          "bytes": 1747
+        },
+        {
+          "path": "protocols/TUTOR_PROTOCOL.md",
+          "bytes": 4590
+        },
+        {
+          "path": "protocols/UPDATE_STATE.md",
+          "bytes": 2519
+        },
+        {
+          "path": "protocols/UPGRADE_INSTANCE_FROM_TEMPLATE.md",
+          "bytes": 2782
+        },
+        {
+          "path": "protocols/VOICE_NOTE_REVIEW_POLICY.md",
+          "bytes": 2518
+        },
+        {
+          "path": "protocols/WRONG_REPO_RECOVERY.md",
+          "bytes": 881
+        },
+        {
+          "path": "requirements.txt",
+          "bytes": 142
+        },
+        {
+          "path": "reviews/README.md",
+          "bytes": 343
+        },
+        {
+          "path": "reviews/REVIEW_OVERRIDES.md",
+          "bytes": 751
+        },
+        {
+          "path": "reviews/REVIEW_QUEUE.md",
+          "bytes": 1088
+        },
+        {
+          "path": "reviews/REVIEW_STATE.yaml",
+          "bytes": 831
+        },
+        {
+          "path": "scripts/agent_consistency_check.py",
+          "bytes": 2684
+        },
+        {
+          "path": "scripts/agent_evidence_check.py",
+          "bytes": 2578
+        },
+        {
+          "path": "scripts/agent_preflight.py",
+          "bytes": 4396
+        },
+        {
+          "path": "scripts/agent_privacy_check.py",
+          "bytes": 3343
+        },
+        {
+          "path": "scripts/analyze_presentation_rehearsal.py",
+          "bytes": 6642
+        },
+        {
+          "path": "scripts/analyze_voice_note.py",
+          "bytes": 6727
+        },
+        {
+          "path": "scripts/build_context_pack.py",
+          "bytes": 35244
+        },
+        {
+          "path": "scripts/check_environment.py",
+          "bytes": 5287
+        },
+        {
+          "path": "scripts/check_source_freshness.py",
+          "bytes": 16554
+        },
+        {
+          "path": "scripts/check_studydd.py",
+          "bytes": 74817
+        },
+        {
+          "path": "scripts/compact_state.py",
+          "bytes": 17903
+        },
+        {
+          "path": "scripts/create_instance.py",
+          "bytes": 6496
+        },
+        {
+          "path": "scripts/lint_questions.py",
+          "bytes": 21826
+        },
+        {
+          "path": "scripts/next_activity_decision.py",
+          "bytes": 14277
+        },
+        {
+          "path": "scripts/plan_learning_activity.py",
+          "bytes": 9076
+        },
+        {
+          "path": "scripts/plan_state_update.py",
+          "bytes": 4536
+        },
+        {
+          "path": "scripts/record_activity_result.py",
+          "bytes": 8729
+        },
+        {
+          "path": "scripts/run_demo_replay.py",
+          "bytes": 21995
+        },
+        {
+          "path": "scripts/schedule_review.py",
+          "bytes": 5389
+        },
+        {
+          "path": "scripts/select_next_study_action.py",
+          "bytes": 4877
+        },
+        {
+          "path": "scripts/setup_studydd.py",
+          "bytes": 6008
+        },
+        {
+          "path": "scripts/suggest_study_adjustment.py",
+          "bytes": 8836
+        },
+        {
+          "path": "scripts/test_check_studydd_examples.py",
+          "bytes": 5939
+        },
+        {
+          "path": "scripts/test_compact_state.py",
+          "bytes": 6498
+        },
+        {
+          "path": "scripts/test_context_pack.py",
+          "bytes": 12333
+        },
+        {
+          "path": "scripts/test_create_instance.py",
+          "bytes": 2569
+        },
+        {
+          "path": "scripts/test_cross_platform_paths.py",
+          "bytes": 6477
+        },
+        {
+          "path": "scripts/test_demo_replay.py",
+          "bytes": 2894
+        },
+        {
+          "path": "scripts/test_instantiate_template.py",
+          "bytes": 7103
+        },
+        {
+          "path": "scripts/test_learner_adaptation.py",
+          "bytes": 17710
+        },
+        {
+          "path": "scripts/test_learning_activities.py",
+          "bytes": 20241
+        },
+        {
+          "path": "scripts/test_next_activity_decision.py",
+          "bytes": 16446
+        },
+        {
+          "path": "scripts/test_performance_policy.py",
+          "bytes": 6734
+        },
+        {
+          "path": "scripts/test_question_quality.py",
+          "bytes": 19253
+        },
+        {
+          "path": "scripts/test_source_freshness.py",
+          "bytes": 16850
+        },
+        {
+          "path": "scripts/test_study_loop_smoke.py",
+          "bytes": 11139
+        },
+        {
+          "path": "scripts/test_study_skills.py",
+          "bytes": 5246
+        },
+        {
+          "path": "scripts/test_validate_touched_state.py",
+          "bytes": 7875
+        },
+        {
+          "path": "scripts/validate_touched_state.py",
+          "bytes": 9017
+        },
+        {
+          "path": "sessions/README.md",
+          "bytes": 379
+        },
+        {
+          "path": "sessions/SESSION_LOG.md",
+          "bytes": 1291
+        },
+        {
+          "path": "sessions/SESSION_SUMMARIES.md",
+          "bytes": 277
+        },
+        {
+          "path": "sources/README.md",
+          "bytes": 328
+        },
+        {
+          "path": "sources/SOURCE_INDEX.md",
+          "bytes": 894
+        },
+        {
+          "path": "sources/SOURCE_STATE.yaml",
+          "bytes": 218
+        },
+        {
+          "path": "state/ACTIVITY_STATE.yaml",
+          "bytes": 882
+        },
+        {
+          "path": "state/CURRENT_CONTEXT.md",
+          "bytes": 724
+        },
+        {
+          "path": "state/EVIDENCE_INDEX.yaml",
+          "bytes": 119
+        },
+        {
+          "path": "state/EVIDENCE_LOG.md",
+          "bytes": 1088
+        },
+        {
+          "path": "state/LEARNER_PROFILE.yaml",
+          "bytes": 686
+        },
+        {
+          "path": "state/PERFORMANCE_BUDGET.yaml",
+          "bytes": 1041
+        },
+        {
+          "path": "state/SKILL_MAP.yaml",
+          "bytes": 2291
+        },
+        {
+          "path": "state/STATE_MANIFEST.yaml",
+          "bytes": 2477
+        },
+        {
+          "path": "state/STUDYDD_MODE.yaml",
+          "bytes": 218
+        },
+        {
+          "path": "state/STUDYDD_TEMPLATE_VERSION.yaml",
+          "bytes": 815
+        },
+        {
+          "path": "state/STUDY_BACKLOG.md",
+          "bytes": 2041
+        },
+        {
+          "path": "state/STUDY_STATE.yaml",
+          "bytes": 1157
+        },
+        {
+          "path": "state/STUDY_STATUS.md",
+          "bytes": 1070
+        },
+        {
+          "path": "study_skills/README.md",
+          "bytes": 2460
+        },
+        {
+          "path": "study_skills/generic/SKILL.md",
+          "bytes": 4123
+        },
+        {
+          "path": "study_skills/interview_prep/SKILL.md",
+          "bytes": 4921
+        },
+        {
+          "path": "study_skills/it_certification/SKILL.md",
+          "bytes": 5405
+        },
+        {
+          "path": "study_skills/language_learning/SKILL.md",
+          "bytes": 4514
+        },
+        {
+          "path": "study_skills/philosophy/SKILL.md",
+          "bytes": 4633
+        },
+        {
+          "path": "study_skills/practical_lab/SKILL.md",
+          "bytes": 4602
+        },
+        {
+          "path": "study_skills/primary_math/SKILL.md",
+          "bytes": 4528
+        },
+        {
+          "path": "targets/README.md",
+          "bytes": 885
+        }
+      ]
+    },
+    {
+      "era": "SS3_v0152",
+      "label": "StudyState v0.15.2 (ProjectState v6 core, closed loops & mechanical verifiers)",
+      "commit_sha": "daec8a5247b20f13cbc1ad036b387fde90832813",
+      "commit_short": "daec8a5",
+      "commit_date": "2026-12-14",
+      "profile": "learner_instance",
+      "instantiation_mode": "create_instance",
+      "sanitization_notes": [
+        "Instantiated learner workspace via scripts/create_instance.py (automatically excludes template-repo tests/ and pyproject.toml).",
+        "Stripped non-template directory .git",
+        "Stripped non-template directory .studystate"
+      ],
+      "model_attribution": {
+        "status": "recorded_in_era_trailers",
+        "verified_text": "Commit daec8a5247 authored by 'Lennert Van Hoyweghen' with no Co-Authored-By trailer. The ProjectState v6 core transition commits in 3bf1048..daec8a5 (3014d63, bb357fa, 97988e9, 1a12688) explicitly carry 'Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>'.",
+        "evidence_source": "git log 3bf1048..daec8a5"
+      },
+      "file_count": 191,
+      "total_bytes": 994328,
+      "total_chars": 993466,
+      "md_yaml_count": 147,
+      "md_yaml_bytes": 357934,
+      "md_yaml_chars": 357142,
+      "rule_line_count": 6604,
+      "agents_md_lines": 203,
+      "agents_md_bytes": 13177,
+      "py_script_count": 40,
+      "py_verifier_count": 34,
+      "py_script_bytes": 619323,
+      "prose_byte_share": 0.36,
+      "executable_script_byte_share": 0.6229,
+      "approx_tokens": 248366,
+      "approx_tokens_md_yaml": 89286,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 19
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+          "bytes": 259
+        },
+        {
+          "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+          "bytes": 375
+        },
+        {
+          "path": ".github/pull_request_template.md",
+          "bytes": 737
+        },
+        {
+          "path": ".github/workflows/validate.yml",
+          "bytes": 956
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 164
+        },
+        {
+          "path": "AGENTS.md",
+          "bytes": 13177
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "bytes": 1148
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/NEXT_ACTIONS.md",
+          "bytes": 654
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/reviews/REVIEW_QUEUE.md",
+          "bytes": 1266
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/sessions/SESSION_LOG.md",
+          "bytes": 2285
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/sources/SOURCE_INDEX.md",
+          "bytes": 836
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/SKILL_MAP.yaml",
+          "bytes": 3071
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/STUDY_STATE.yaml",
+          "bytes": 3905
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/state/STUDY_STATUS.md",
+          "bytes": 1395
+        },
+        {
+          "path": "EXAMPLES/ai-103-example/targets/ai-103/TARGET.yaml",
+          "bytes": 566
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/NEXT_ACTIONS.md",
+          "bytes": 418
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/README.md",
+          "bytes": 723
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/reviews/REVIEW_OVERRIDES.md",
+          "bytes": 1140
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/reviews/REVIEW_QUEUE.md",
+          "bytes": 1743
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/reviews/REVIEW_STATE.yaml",
+          "bytes": 363
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/sessions/SESSION_LOG.md",
+          "bytes": 1746
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/sources/SOURCE_INDEX.md",
+          "bytes": 894
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/sources/SOURCE_STATE.yaml",
+          "bytes": 515
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/state/EVIDENCE_LOG.md",
+          "bytes": 1625
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/state/SKILL_MAP.yaml",
+          "bytes": 2623
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/state/STUDY_STATE.yaml",
+          "bytes": 1250
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/state/STUDY_STATUS.md",
+          "bytes": 330
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/targets/demo-ai-search-exam/TARGET.yaml",
+          "bytes": 218
+        },
+        {
+          "path": "EXAMPLES/demo_ai_search_exam/targets/demo-ai-search-exam/questions/Q-DEMO-001.yaml",
+          "bytes": 1064
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/NEXT_ACTIONS.md",
+          "bytes": 702
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/reviews/REVIEW_QUEUE.md",
+          "bytes": 1305
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/sessions/SESSION_LOG.md",
+          "bytes": 2480
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/sources/SOURCE_INDEX.md",
+          "bytes": 857
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/state/SKILL_MAP.yaml",
+          "bytes": 3211
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/state/STUDY_STATE.yaml",
+          "bytes": 4110
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/state/STUDY_STATUS.md",
+          "bytes": 1425
+        },
+        {
+          "path": "EXAMPLES/ms-102-example/targets/ms-102/TARGET.yaml",
+          "bytes": 584
+        },
+        {
+          "path": "LICENSE.md",
+          "bytes": 1078
+        },
+        {
+          "path": "NEXT_ACTIONS.md",
+          "bytes": 469
+        },
+        {
+          "path": "PROJECT.md",
+          "bytes": 1268
+        },
+        {
+          "path": "PROMPTS/add_target_prompt.md",
+          "bytes": 1365
+        },
+        {
+          "path": "PROMPTS/ai_tutor_prompt.md",
+          "bytes": 3243
+        },
+        {
+          "path": "PROMPTS/checkpoint_session_prompt.md",
+          "bytes": 2474
+        },
+        {
+          "path": "PROMPTS/close_session_prompt.md",
+          "bytes": 1212
+        },
+        {
+          "path": "PROMPTS/coding_agent_start_prompt.md",
+          "bytes": 5625
+        },
+        {
+          "path": "PROMPTS/create_new_instance_from_template.md",
+          "bytes": 3604
+        },
+        {
+          "path": "PROMPTS/exam_drill_prompt.md",
+          "bytes": 2594
+        },
+        {
+          "path": "PROMPTS/grade_and_update_state_prompt.md",
+          "bytes": 1588
+        },
+        {
+          "path": "PROMPTS/interview_prep_prompt.md",
+          "bytes": 2427
+        },
+        {
+          "path": "PROMPTS/reflection_prompt.md",
+          "bytes": 1276
+        },
+        {
+          "path": "PROMPTS/refresh_source_map_prompt.md",
+          "bytes": 1205
+        },
+        {
+          "path": "PROMPTS/repair_state_prompt.md",
+          "bytes": 1280
+        },
+        {
+          "path": "PROMPTS/study_session_prompt.md",
+          "bytes": 1776
+        },
+        {
+          "path": "PROMPTS/update_state_prompt.md",
+          "bytes": 1659
+        },
+        {
+          "path": "PROMPTS/upgrade_instance_from_template.md",
+          "bytes": 2108
+        },
+        {
+          "path": "README.md",
+          "bytes": 2047
+        },
+        {
+          "path": "STATE.yaml",
+          "bytes": 1652
+        },
+        {
+          "path": "activities/ACTIVITY_LOG.md",
+          "bytes": 1103
+        },
+        {
+          "path": "activities/ACTIVITY_TEMPLATES.yaml",
+          "bytes": 4577
+        },
+        {
+          "path": "docs/README.md",
+          "bytes": 1710
+        },
+        {
+          "path": "docs/UPGRADING.md",
+          "bytes": 13773
+        },
+        {
+          "path": "docs/agent-native-quickstart.md",
+          "bytes": 2646
+        },
+        {
+          "path": "docs/architecture.md",
+          "bytes": 7518
+        },
+        {
+          "path": "docs/demo-walkthrough.md",
+          "bytes": 6143
+        },
+        {
+          "path": "docs/first-run-walkthrough.md",
+          "bytes": 3283
+        },
+        {
+          "path": "docs/future-model-efficiency.md",
+          "bytes": 2028
+        },
+        {
+          "path": "docs/how-to-use-with-claude-code.md",
+          "bytes": 1468
+        },
+        {
+          "path": "docs/how-to-use-with-codex.md",
+          "bytes": 1454
+        },
+        {
+          "path": "docs/how-to-use-with-cursor.md",
+          "bytes": 1372
+        },
+        {
+          "path": "docs/how-to-use-with-kimi-code.md",
+          "bytes": 1381
+        },
+        {
+          "path": "docs/inspect-and-override-state.md",
+          "bytes": 1900
+        },
+        {
+          "path": "docs/naming-and-compatibility.md",
+          "bytes": 5565
+        },
+        {
+          "path": "docs/question-bank-schema.md",
+          "bytes": 4480
+        },
+        {
+          "path": "docs/setup.md",
+          "bytes": 4849
+        },
+        {
+          "path": "docs/stateport-integration.md",
+          "bytes": 9828
+        },
+        {
+          "path": "docs/studystate-principles.md",
+          "bytes": 2252
+        },
+        {
+          "path": "docs/worked-state-update.md",
+          "bytes": 3769
+        },
+        {
+          "path": "evidence/bootstrap-001/summary.md",
+          "bytes": 394
+        },
+        {
+          "path": "protocols/ASK_QUESTION.md",
+          "bytes": 3083
+        },
+        {
+          "path": "protocols/CLOSE_SESSION.md",
+          "bytes": 1935
+        },
+        {
+          "path": "protocols/EVIDENCE_INTAKE_POLICY.md",
+          "bytes": 3490
+        },
+        {
+          "path": "protocols/EXTERNAL_RESOURCE_POLICY.md",
+          "bytes": 3080
+        },
+        {
+          "path": "protocols/GIT_PROVENANCE.md",
+          "bytes": 1163
+        },
+        {
+          "path": "protocols/GRADE_ANSWER.md",
+          "bytes": 2421
+        },
+        {
+          "path": "protocols/INSTANTIATE_TEMPLATE.md",
+          "bytes": 5938
+        },
+        {
+          "path": "protocols/INTERVIEW_PREP_POLICY.md",
+          "bytes": 3059
+        },
+        {
+          "path": "protocols/LEARNER_ADAPTATION_POLICY.md",
+          "bytes": 1304
+        },
+        {
+          "path": "protocols/LEARNER_FEEDBACK_POLICY.md",
+          "bytes": 980
+        },
+        {
+          "path": "protocols/LEARNING_ACTIVITY_POLICY.md",
+          "bytes": 5102
+        },
+        {
+          "path": "protocols/LOW_ENERGY_MODE.md",
+          "bytes": 1457
+        },
+        {
+          "path": "protocols/MISTAKE_TAXONOMY.md",
+          "bytes": 1854
+        },
+        {
+          "path": "protocols/PERFORMANCE_POLICY.md",
+          "bytes": 2871
+        },
+        {
+          "path": "protocols/PRESENTATION_PREP_POLICY.md",
+          "bytes": 2836
+        },
+        {
+          "path": "protocols/PRIVACY_REVIEW.md",
+          "bytes": 1092
+        },
+        {
+          "path": "protocols/QUESTION_QUALITY.md",
+          "bytes": 4216
+        },
+        {
+          "path": "protocols/QUESTION_QUALITY_GOVERNOR.md",
+          "bytes": 2333
+        },
+        {
+          "path": "protocols/READINESS_POLICY.md",
+          "bytes": 1991
+        },
+        {
+          "path": "protocols/README.md",
+          "bytes": 2533
+        },
+        {
+          "path": "protocols/RECORD_SOURCE_CHECK.md",
+          "bytes": 6168
+        },
+        {
+          "path": "protocols/SCHEDULE_REVIEW.md",
+          "bytes": 4710
+        },
+        {
+          "path": "protocols/SELECT_NEXT_ACTION.md",
+          "bytes": 4826
+        },
+        {
+          "path": "protocols/SESSION_TEMPLATE.md",
+          "bytes": 1948
+        },
+        {
+          "path": "protocols/SINGLE_WRITER_POLICY.md",
+          "bytes": 5239
+        },
+        {
+          "path": "protocols/SOURCE_FRESHNESS_POLICY.md",
+          "bytes": 3893
+        },
+        {
+          "path": "protocols/SOURCE_REFRESH_POLICY.md",
+          "bytes": 969
+        },
+        {
+          "path": "protocols/SOURCE_TRUST.md",
+          "bytes": 1645
+        },
+        {
+          "path": "protocols/SPACED_REPETITION_POLICY.md",
+          "bytes": 4440
+        },
+        {
+          "path": "protocols/START_SESSION.md",
+          "bytes": 2860
+        },
+        {
+          "path": "protocols/STATE_LOADING_POLICY.md",
+          "bytes": 6205
+        },
+        {
+          "path": "protocols/STATE_WRITE_POLICY.md",
+          "bytes": 2010
+        },
+        {
+          "path": "protocols/TEMPLATE_INSTANCE_BOUNDARY.md",
+          "bytes": 2937
+        },
+        {
+          "path": "protocols/TUTOR_PROTOCOL.md",
+          "bytes": 4590
+        },
+        {
+          "path": "protocols/UPDATE_STATE.md",
+          "bytes": 2805
+        },
+        {
+          "path": "protocols/UPGRADE_INSTANCE_FROM_TEMPLATE.md",
+          "bytes": 3266
+        },
+        {
+          "path": "protocols/VOICE_NOTE_REVIEW_POLICY.md",
+          "bytes": 2518
+        },
+        {
+          "path": "protocols/WRONG_REPO_RECOVERY.md",
+          "bytes": 939
+        },
+        {
+          "path": "requirements.txt",
+          "bytes": 142
+        },
+        {
+          "path": "reviews/README.md",
+          "bytes": 343
+        },
+        {
+          "path": "reviews/REVIEW_OVERRIDES.md",
+          "bytes": 751
+        },
+        {
+          "path": "reviews/REVIEW_QUEUE.md",
+          "bytes": 1538
+        },
+        {
+          "path": "reviews/REVIEW_STATE.yaml",
+          "bytes": 1081
+        },
+        {
+          "path": "scripts/agent_consistency_check.py",
+          "bytes": 2684
+        },
+        {
+          "path": "scripts/agent_evidence_check.py",
+          "bytes": 2578
+        },
+        {
+          "path": "scripts/agent_preflight.py",
+          "bytes": 5437
+        },
+        {
+          "path": "scripts/agent_privacy_check.py",
+          "bytes": 3349
+        },
+        {
+          "path": "scripts/analyze_presentation_rehearsal.py",
+          "bytes": 6642
+        },
+        {
+          "path": "scripts/analyze_voice_note.py",
+          "bytes": 6727
+        },
+        {
+          "path": "scripts/build_context_pack.py",
+          "bytes": 37080
+        },
+        {
+          "path": "scripts/check_environment.py",
+          "bytes": 5427
+        },
+        {
+          "path": "scripts/check_source_freshness.py",
+          "bytes": 16554
+        },
+        {
+          "path": "scripts/check_studystate.py",
+          "bytes": 85732
+        },
+        {
+          "path": "scripts/compact_state.py",
+          "bytes": 19002
+        },
+        {
+          "path": "scripts/create_instance.py",
+          "bytes": 10760
+        },
+        {
+          "path": "scripts/init_learner.py",
+          "bytes": 8681
+        },
+        {
+          "path": "scripts/lint_questions.py",
+          "bytes": 31913
+        },
+        {
+          "path": "scripts/migrate_identifiers.py",
+          "bytes": 15000
+        },
+        {
+          "path": "scripts/next_activity_decision.py",
+          "bytes": 14249
+        },
+        {
+          "path": "scripts/plan_learning_activity.py",
+          "bytes": 9605
+        },
+        {
+          "path": "scripts/plan_state_update.py",
+          "bytes": 4566
+        },
+        {
+          "path": "scripts/projectstate_gate.py",
+          "bytes": 35512
+        },
+        {
+          "path": "scripts/projectstate_verify.py",
+          "bytes": 28743
+        },
+        {
+          "path": "scripts/record_activity_result.py",
+          "bytes": 11887
+        },
+        {
+          "path": "scripts/record_source_check.py",
+          "bytes": 16740
+        },
+        {
+          "path": "scripts/review_state.py",
+          "bytes": 18432
+        },
+        {
+          "path": "scripts/run_demo_replay.py",
+          "bytes": 22007
+        },
+        {
+          "path": "scripts/run_tests.py",
+          "bytes": 7232
+        },
+        {
+          "path": "scripts/schedule_review.py",
+          "bytes": 9044
+        },
+        {
+          "path": "scripts/select_next_study_action.py",
+          "bytes": 5319
+        },
+        {
+          "path": "scripts/setup_studystate.py",
+          "bytes": 6023
+        },
+        {
+          "path": "scripts/state_io.py",
+          "bytes": 2965
+        },
+        {
+          "path": "scripts/studystate_paths.py",
+          "bytes": 9331
+        },
+        {
+          "path": "scripts/suggest_study_adjustment.py",
+          "bytes": 8836
+        },
+        {
+          "path": "scripts/template_ownership.py",
+          "bytes": 12018
+        },
+        {
+          "path": "scripts/test_check_studystate_examples.py",
+          "bytes": 5954
+        },
+        {
+          "path": "scripts/test_learner_adaptation.py",
+          "bytes": 17713
+        },
+        {
+          "path": "scripts/test_next_activity_decision.py",
+          "bytes": 16420
+        },
+        {
+          "path": "scripts/test_question_quality.py",
+          "bytes": 19383
+        },
+        {
+          "path": "scripts/test_source_freshness.py",
+          "bytes": 16849
+        },
+        {
+          "path": "scripts/test_writer_lock.py",
+          "bytes": 16710
+        },
+        {
+          "path": "scripts/validate_touched_state.py",
+          "bytes": 10131
+        },
+        {
+          "path": "scripts/writer_lock.py",
+          "bytes": 36088
+        },
+        {
+          "path": "sessions/README.md",
+          "bytes": 379
+        },
+        {
+          "path": "sessions/SESSION_LOG.md",
+          "bytes": 1291
+        },
+        {
+          "path": "sessions/SESSION_SUMMARIES.md",
+          "bytes": 277
+        },
+        {
+          "path": "sources/README.md",
+          "bytes": 328
+        },
+        {
+          "path": "sources/SOURCE_INDEX.md",
+          "bytes": 894
+        },
+        {
+          "path": "sources/SOURCE_STATE.yaml",
+          "bytes": 692
+        },
+        {
+          "path": "state/ACTIVITY_STATE.yaml",
+          "bytes": 882
+        },
+        {
+          "path": "state/CURRENT_CONTEXT.md",
+          "bytes": 673
+        },
+        {
+          "path": "state/EVIDENCE_INDEX.yaml",
+          "bytes": 119
+        },
+        {
+          "path": "state/EVIDENCE_LOG.md",
+          "bytes": 1088
+        },
+        {
+          "path": "state/LEARNER_PROFILE.yaml",
+          "bytes": 686
+        },
+        {
+          "path": "state/PERFORMANCE_BUDGET.yaml",
+          "bytes": 1041
+        },
+        {
+          "path": "state/SKILL_MAP.yaml",
+          "bytes": 2291
+        },
+        {
+          "path": "state/STATE_MANIFEST.yaml",
+          "bytes": 4070
+        },
+        {
+          "path": "state/STUDYSTATE_MODE.yaml",
+          "bytes": 1705
+        },
+        {
+          "path": "state/STUDYSTATE_TEMPLATE_VERSION.yaml",
+          "bytes": 2091
+        },
+        {
+          "path": "state/STUDY_BACKLOG.md",
+          "bytes": 984
+        },
+        {
+          "path": "state/STUDY_STATE.yaml",
+          "bytes": 1157
+        },
+        {
+          "path": "state/STUDY_STATUS.md",
+          "bytes": 1070
+        },
+        {
+          "path": "state/TEMPLATE_LOCK.json",
+          "bytes": 16746
+        },
+        {
+          "path": "study_skills/README.md",
+          "bytes": 2463
+        },
+        {
+          "path": "study_skills/generic/SKILL.md",
+          "bytes": 4447
+        },
+        {
+          "path": "study_skills/interview_prep/SKILL.md",
+          "bytes": 4921
+        },
+        {
+          "path": "study_skills/it_certification/SKILL.md",
+          "bytes": 5405
+        },
+        {
+          "path": "study_skills/language_learning/SKILL.md",
+          "bytes": 4514
+        },
+        {
+          "path": "study_skills/philosophy/SKILL.md",
+          "bytes": 4633
+        },
+        {
+          "path": "study_skills/practical_lab/SKILL.md",
+          "bytes": 4602
+        },
+        {
+          "path": "study_skills/primary_math/SKILL.md",
+          "bytes": 4528
+        },
+        {
+          "path": "targets/README.md",
+          "bytes": 885
+        }
+      ]
+    },
+    {
+      "era": "SS_len_ctrl",
+      "label": "Length-matched neutral control (mirrors SS2_pre_v6 size/counts, zero directives/scripts)",
+      "commit_sha": null,
+      "commit_short": null,
+      "commit_date": "2026-12-25",
+      "profile": "neutral_control",
+      "instantiation_mode": "synthetic_neutral_corpus",
+      "matched_reference_era": "SS2_pre_v6",
+      "sanitization_notes": [
+        "Constructed purely from passive Unicode block tables and neutral measurement/typography/calendar reference notes.",
+        "Exact match to SS2_pre_v6 on file_count, md_yaml_count, md_yaml_bytes, agents_md_bytes, and total_bytes.",
+        "Zero executable scripts, zero governance imperatives matching \u00a72.1 regex, zero task hints."
+      ],
+      "model_attribution": {
+        "status": "not_applicable",
+        "verified_text": "Deterministic neutral reference corpus control matched to SS2_pre_v6 byte/file counts.",
+        "evidence_source": "STUDYSTATE_TRACK_PREREGISTRATION.md"
+      },
+      "file_count": 281,
+      "total_bytes": 1020175,
+      "total_chars": 1020175,
+      "md_yaml_count": 204,
+      "md_yaml_bytes": 494989,
+      "md_yaml_chars": 494989,
+      "rule_line_count": 4622,
+      "agents_md_lines": 259,
+      "agents_md_bytes": 30249,
+      "py_script_count": 0,
+      "py_verifier_count": 0,
+      "py_script_bytes": 0,
+      "prose_byte_share": 0.4852,
+      "executable_script_byte_share": 0.0,
+      "approx_tokens": 255044,
+      "approx_tokens_md_yaml": 123747,
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 30249
+        },
+        {
+          "path": "catalogs/calendar/reference_note_008.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_note_024.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_note_032.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_note_040.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_note_056.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_note_064.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_note_072.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_note_088.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_096.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_104.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_120.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_128.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_136.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_152.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_160.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_168.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_184.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_192.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_note_200.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_sheet_016.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_sheet_048.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/calendar/reference_sheet_080.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_sheet_112.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_sheet_144.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/calendar/reference_sheet_176.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_007.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_note_015.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_note_031.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_note_039.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_note_047.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_note_063.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_note_071.md",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_note_079.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_095.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_103.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_111.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_127.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_135.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_143.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_159.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_167.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_175.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_191.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_note_199.md",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_sheet_023.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_sheet_055.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "catalogs/units/reference_sheet_087.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_sheet_119.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_sheet_151.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "catalogs/units/reference_sheet_183.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_002.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_note_010.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_note_018.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_note_034.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_note_042.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_note_050.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_note_066.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_note_074.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_082.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_098.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_106.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_114.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_130.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_138.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_146.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_162.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_170.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_178.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_194.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_note_202.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_sheet_026.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_sheet_058.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/adr/reference_sheet_090.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_sheet_122.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_sheet_154.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/adr/reference_sheet_186.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/archive_catalog/catalog_001_latin_basic.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_003_latin_ext_a.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_005_greek_coptic.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_007_armenian.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_009_punctuation.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_011_arrows.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_013_geometric.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_015_braille.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_017_latin_supplement.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_019_latin_ext_b.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_021_cyrillic.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_023_hebrew.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_025_currency.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_027_box_drawing.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_029_dingbats.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_031_latin_basic.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_033_latin_ext_a.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_035_greek_coptic.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_037_armenian.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_039_punctuation.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_041_arrows.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_043_geometric.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_045_braille.json",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/catalog_047_latin_supplement.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_049_latin_ext_b.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_051_cyrillic.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_053_hebrew.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_055_currency.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_057_box_drawing.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_059_dingbats.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_061_latin_basic.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_063_latin_ext_a.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_065_greek_coptic.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_067_armenian.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_069_punctuation.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_071_arrows.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_073_geometric.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_075_braille.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/catalog_077_latin_supplement.json",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_002_latin_supplement.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_004_latin_ext_b.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_006_cyrillic.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_008_hebrew.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_010_currency.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_012_box_drawing.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_014_dingbats.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_016_latin_basic.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_018_latin_ext_a.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_020_greek_coptic.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_022_armenian.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_024_punctuation.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_026_arrows.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_028_geometric.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_030_braille.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_032_latin_supplement.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_034_latin_ext_b.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_036_cyrillic.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_038_hebrew.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_040_currency.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_042_box_drawing.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_044_dingbats.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_046_latin_basic.txt",
+          "bytes": 6821
+        },
+        {
+          "path": "docs/archive_catalog/table_048_latin_ext_a.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_050_greek_coptic.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_052_armenian.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_054_punctuation.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_056_arrows.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_058_geometric.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_060_braille.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_062_latin_supplement.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_064_latin_ext_b.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_066_cyrillic.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_068_hebrew.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_070_currency.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_072_box_drawing.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_074_dingbats.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/archive_catalog/table_076_latin_basic.txt",
+          "bytes": 6820
+        },
+        {
+          "path": "docs/reference/reference_note_009.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_note_017.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_note_025.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_note_041.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_note_049.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_note_057.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_note_073.md",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_note_081.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_089.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_105.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_113.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_121.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_137.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_145.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_153.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_169.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_177.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_185.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_note_201.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_sheet_001.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_sheet_033.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_sheet_065.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "docs/reference/reference_sheet_097.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_sheet_129.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_sheet_161.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/reference_sheet_193.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_004.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_note_020.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_note_028.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_note_036.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_note_052.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_note_060.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_note_068.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_note_084.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_092.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_100.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_116.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_124.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_132.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_148.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_156.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_164.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_180.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_188.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_note_196.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_sheet_012.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_sheet_044.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/geography/reference_sheet_076.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_sheet_108.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_sheet_140.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/geography/reference_sheet_172.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_003.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_note_011.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_note_027.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_note_035.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_note_043.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_note_059.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_note_067.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_note_075.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_091.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_099.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_107.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_123.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_131.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_139.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_155.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_163.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_171.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_187.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_195.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_note_203.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_sheet_019.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_sheet_051.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/history/reference_sheet_083.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_sheet_115.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_sheet_147.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/history/reference_sheet_179.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_013.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_note_021.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_note_029.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_note_045.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_note_053.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_note_061.md",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_note_077.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_085.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_093.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_109.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_117.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_125.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_141.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_149.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_157.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_173.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_181.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_note_189.md",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_sheet_005.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_sheet_037.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_sheet_069.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "notes/typography/reference_sheet_101.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_sheet_133.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_sheet_165.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "notes/typography/reference_sheet_197.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_006.md",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_note_014.md",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_note_022.md",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_note_038.md",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_note_046.md",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_note_054.md",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_note_070.md",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_note_078.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_086.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_102.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_110.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_118.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_134.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_142.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_150.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_166.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_174.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_182.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_note_198.md",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_sheet_030.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_sheet_062.yaml",
+          "bytes": 2290
+        },
+        {
+          "path": "profiles/catalogs/reference_sheet_094.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_sheet_126.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_sheet_158.yaml",
+          "bytes": 2289
+        },
+        {
+          "path": "profiles/catalogs/reference_sheet_190.yaml",
+          "bytes": 2289
+        }
+      ]
+    }
+  ]
+}

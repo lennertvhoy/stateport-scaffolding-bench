@@ -1,0 +1,2567 @@
+{
+  "block": "Miscellaneous Symbols",
+  "range": "U+2600..U+26FF",
+  "count": 256,
+  "characters": [
+    {
+      "code_point": "U+2600",
+      "decimal": 9728,
+      "hex": "0x2600",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SUN WITH RAYS"
+    },
+    {
+      "code_point": "U+2601",
+      "decimal": 9729,
+      "hex": "0x2601",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CLOUD"
+    },
+    {
+      "code_point": "U+2602",
+      "decimal": 9730,
+      "hex": "0x2602",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UMBRELLA"
+    },
+    {
+      "code_point": "U+2603",
+      "decimal": 9731,
+      "hex": "0x2603",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SNOWMAN"
+    },
+    {
+      "code_point": "U+2604",
+      "decimal": 9732,
+      "hex": "0x2604",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMET"
+    },
+    {
+      "code_point": "U+2605",
+      "decimal": 9733,
+      "hex": "0x2605",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK STAR"
+    },
+    {
+      "code_point": "U+2606",
+      "decimal": 9734,
+      "hex": "0x2606",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE STAR"
+    },
+    {
+      "code_point": "U+2607",
+      "decimal": 9735,
+      "hex": "0x2607",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LIGHTNING"
+    },
+    {
+      "code_point": "U+2608",
+      "decimal": 9736,
+      "hex": "0x2608",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THUNDERSTORM"
+    },
+    {
+      "code_point": "U+2609",
+      "decimal": 9737,
+      "hex": "0x2609",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SUN"
+    },
+    {
+      "code_point": "U+260A",
+      "decimal": 9738,
+      "hex": "0x260a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ASCENDING NODE"
+    },
+    {
+      "code_point": "U+260B",
+      "decimal": 9739,
+      "hex": "0x260b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DESCENDING NODE"
+    },
+    {
+      "code_point": "U+260C",
+      "decimal": 9740,
+      "hex": "0x260c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CONJUNCTION"
+    },
+    {
+      "code_point": "U+260D",
+      "decimal": 9741,
+      "hex": "0x260d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OPPOSITION"
+    },
+    {
+      "code_point": "U+260E",
+      "decimal": 9742,
+      "hex": "0x260e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK TELEPHONE"
+    },
+    {
+      "code_point": "U+260F",
+      "decimal": 9743,
+      "hex": "0x260f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE TELEPHONE"
+    },
+    {
+      "code_point": "U+2610",
+      "decimal": 9744,
+      "hex": "0x2610",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BALLOT BOX"
+    },
+    {
+      "code_point": "U+2611",
+      "decimal": 9745,
+      "hex": "0x2611",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BALLOT BOX WITH CHECK"
+    },
+    {
+      "code_point": "U+2612",
+      "decimal": 9746,
+      "hex": "0x2612",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BALLOT BOX WITH X"
+    },
+    {
+      "code_point": "U+2613",
+      "decimal": 9747,
+      "hex": "0x2613",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SALTIRE"
+    },
+    {
+      "code_point": "U+2614",
+      "decimal": 9748,
+      "hex": "0x2614",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UMBRELLA WITH RAIN DROPS"
+    },
+    {
+      "code_point": "U+2615",
+      "decimal": 9749,
+      "hex": "0x2615",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HOT BEVERAGE"
+    },
+    {
+      "code_point": "U+2616",
+      "decimal": 9750,
+      "hex": "0x2616",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SHOGI PIECE"
+    },
+    {
+      "code_point": "U+2617",
+      "decimal": 9751,
+      "hex": "0x2617",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SHOGI PIECE"
+    },
+    {
+      "code_point": "U+2618",
+      "decimal": 9752,
+      "hex": "0x2618",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SHAMROCK"
+    },
+    {
+      "code_point": "U+2619",
+      "decimal": 9753,
+      "hex": "0x2619",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REVERSED ROTATED FLORAL HEART BULLET"
+    },
+    {
+      "code_point": "U+261A",
+      "decimal": 9754,
+      "hex": "0x261a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK LEFT POINTING INDEX"
+    },
+    {
+      "code_point": "U+261B",
+      "decimal": 9755,
+      "hex": "0x261b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK RIGHT POINTING INDEX"
+    },
+    {
+      "code_point": "U+261C",
+      "decimal": 9756,
+      "hex": "0x261c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE LEFT POINTING INDEX"
+    },
+    {
+      "code_point": "U+261D",
+      "decimal": 9757,
+      "hex": "0x261d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE UP POINTING INDEX"
+    },
+    {
+      "code_point": "U+261E",
+      "decimal": 9758,
+      "hex": "0x261e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE RIGHT POINTING INDEX"
+    },
+    {
+      "code_point": "U+261F",
+      "decimal": 9759,
+      "hex": "0x261f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DOWN POINTING INDEX"
+    },
+    {
+      "code_point": "U+2620",
+      "decimal": 9760,
+      "hex": "0x2620",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SKULL AND CROSSBONES"
+    },
+    {
+      "code_point": "U+2621",
+      "decimal": 9761,
+      "hex": "0x2621",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CAUTION SIGN"
+    },
+    {
+      "code_point": "U+2622",
+      "decimal": 9762,
+      "hex": "0x2622",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RADIOACTIVE SIGN"
+    },
+    {
+      "code_point": "U+2623",
+      "decimal": 9763,
+      "hex": "0x2623",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BIOHAZARD SIGN"
+    },
+    {
+      "code_point": "U+2624",
+      "decimal": 9764,
+      "hex": "0x2624",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CADUCEUS"
+    },
+    {
+      "code_point": "U+2625",
+      "decimal": 9765,
+      "hex": "0x2625",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ANKH"
+    },
+    {
+      "code_point": "U+2626",
+      "decimal": 9766,
+      "hex": "0x2626",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ORTHODOX CROSS"
+    },
+    {
+      "code_point": "U+2627",
+      "decimal": 9767,
+      "hex": "0x2627",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CHI RHO"
+    },
+    {
+      "code_point": "U+2628",
+      "decimal": 9768,
+      "hex": "0x2628",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CROSS OF LORRAINE"
+    },
+    {
+      "code_point": "U+2629",
+      "decimal": 9769,
+      "hex": "0x2629",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CROSS OF JERUSALEM"
+    },
+    {
+      "code_point": "U+262A",
+      "decimal": 9770,
+      "hex": "0x262a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "STAR AND CRESCENT"
+    },
+    {
+      "code_point": "U+262B",
+      "decimal": 9771,
+      "hex": "0x262b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FARSI SYMBOL"
+    },
+    {
+      "code_point": "U+262C",
+      "decimal": 9772,
+      "hex": "0x262c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ADI SHAKTI"
+    },
+    {
+      "code_point": "U+262D",
+      "decimal": 9773,
+      "hex": "0x262d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HAMMER AND SICKLE"
+    },
+    {
+      "code_point": "U+262E",
+      "decimal": 9774,
+      "hex": "0x262e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PEACE SYMBOL"
+    },
+    {
+      "code_point": "U+262F",
+      "decimal": 9775,
+      "hex": "0x262f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "YIN YANG"
+    },
+    {
+      "code_point": "U+2630",
+      "decimal": 9776,
+      "hex": "0x2630",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIGRAM FOR HEAVEN"
+    },
+    {
+      "code_point": "U+2631",
+      "decimal": 9777,
+      "hex": "0x2631",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIGRAM FOR LAKE"
+    },
+    {
+      "code_point": "U+2632",
+      "decimal": 9778,
+      "hex": "0x2632",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIGRAM FOR FIRE"
+    },
+    {
+      "code_point": "U+2633",
+      "decimal": 9779,
+      "hex": "0x2633",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIGRAM FOR THUNDER"
+    },
+    {
+      "code_point": "U+2634",
+      "decimal": 9780,
+      "hex": "0x2634",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIGRAM FOR WIND"
+    },
+    {
+      "code_point": "U+2635",
+      "decimal": 9781,
+      "hex": "0x2635",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIGRAM FOR WATER"
+    },
+    {
+      "code_point": "U+2636",
+      "decimal": 9782,
+      "hex": "0x2636",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIGRAM FOR MOUNTAIN"
+    },
+    {
+      "code_point": "U+2637",
+      "decimal": 9783,
+      "hex": "0x2637",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIGRAM FOR EARTH"
+    },
+    {
+      "code_point": "U+2638",
+      "decimal": 9784,
+      "hex": "0x2638",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHEEL OF DHARMA"
+    },
+    {
+      "code_point": "U+2639",
+      "decimal": 9785,
+      "hex": "0x2639",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE FROWNING FACE"
+    },
+    {
+      "code_point": "U+263A",
+      "decimal": 9786,
+      "hex": "0x263a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SMILING FACE"
+    },
+    {
+      "code_point": "U+263B",
+      "decimal": 9787,
+      "hex": "0x263b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SMILING FACE"
+    },
+    {
+      "code_point": "U+263C",
+      "decimal": 9788,
+      "hex": "0x263c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SUN WITH RAYS"
+    },
+    {
+      "code_point": "U+263D",
+      "decimal": 9789,
+      "hex": "0x263d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FIRST QUARTER MOON"
+    },
+    {
+      "code_point": "U+263E",
+      "decimal": 9790,
+      "hex": "0x263e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LAST QUARTER MOON"
+    },
+    {
+      "code_point": "U+263F",
+      "decimal": 9791,
+      "hex": "0x263f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MERCURY"
+    },
+    {
+      "code_point": "U+2640",
+      "decimal": 9792,
+      "hex": "0x2640",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FEMALE SIGN"
+    },
+    {
+      "code_point": "U+2641",
+      "decimal": 9793,
+      "hex": "0x2641",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EARTH"
+    },
+    {
+      "code_point": "U+2642",
+      "decimal": 9794,
+      "hex": "0x2642",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MALE SIGN"
+    },
+    {
+      "code_point": "U+2643",
+      "decimal": 9795,
+      "hex": "0x2643",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "JUPITER"
+    },
+    {
+      "code_point": "U+2644",
+      "decimal": 9796,
+      "hex": "0x2644",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SATURN"
+    },
+    {
+      "code_point": "U+2645",
+      "decimal": 9797,
+      "hex": "0x2645",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "URANUS"
+    },
+    {
+      "code_point": "U+2646",
+      "decimal": 9798,
+      "hex": "0x2646",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NEPTUNE"
+    },
+    {
+      "code_point": "U+2647",
+      "decimal": 9799,
+      "hex": "0x2647",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PLUTO"
+    },
+    {
+      "code_point": "U+2648",
+      "decimal": 9800,
+      "hex": "0x2648",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ARIES"
+    },
+    {
+      "code_point": "U+2649",
+      "decimal": 9801,
+      "hex": "0x2649",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TAURUS"
+    },
+    {
+      "code_point": "U+264A",
+      "decimal": 9802,
+      "hex": "0x264a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GEMINI"
+    },
+    {
+      "code_point": "U+264B",
+      "decimal": 9803,
+      "hex": "0x264b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CANCER"
+    },
+    {
+      "code_point": "U+264C",
+      "decimal": 9804,
+      "hex": "0x264c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEO"
+    },
+    {
+      "code_point": "U+264D",
+      "decimal": 9805,
+      "hex": "0x264d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VIRGO"
+    },
+    {
+      "code_point": "U+264E",
+      "decimal": 9806,
+      "hex": "0x264e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LIBRA"
+    },
+    {
+      "code_point": "U+264F",
+      "decimal": 9807,
+      "hex": "0x264f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCORPIUS"
+    },
+    {
+      "code_point": "U+2650",
+      "decimal": 9808,
+      "hex": "0x2650",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SAGITTARIUS"
+    },
+    {
+      "code_point": "U+2651",
+      "decimal": 9809,
+      "hex": "0x2651",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CAPRICORN"
+    },
+    {
+      "code_point": "U+2652",
+      "decimal": 9810,
+      "hex": "0x2652",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "AQUARIUS"
+    },
+    {
+      "code_point": "U+2653",
+      "decimal": 9811,
+      "hex": "0x2653",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PISCES"
+    },
+    {
+      "code_point": "U+2654",
+      "decimal": 9812,
+      "hex": "0x2654",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CHESS KING"
+    },
+    {
+      "code_point": "U+2655",
+      "decimal": 9813,
+      "hex": "0x2655",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CHESS QUEEN"
+    },
+    {
+      "code_point": "U+2656",
+      "decimal": 9814,
+      "hex": "0x2656",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CHESS ROOK"
+    },
+    {
+      "code_point": "U+2657",
+      "decimal": 9815,
+      "hex": "0x2657",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CHESS BISHOP"
+    },
+    {
+      "code_point": "U+2658",
+      "decimal": 9816,
+      "hex": "0x2658",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CHESS KNIGHT"
+    },
+    {
+      "code_point": "U+2659",
+      "decimal": 9817,
+      "hex": "0x2659",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CHESS PAWN"
+    },
+    {
+      "code_point": "U+265A",
+      "decimal": 9818,
+      "hex": "0x265a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CHESS KING"
+    },
+    {
+      "code_point": "U+265B",
+      "decimal": 9819,
+      "hex": "0x265b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CHESS QUEEN"
+    },
+    {
+      "code_point": "U+265C",
+      "decimal": 9820,
+      "hex": "0x265c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CHESS ROOK"
+    },
+    {
+      "code_point": "U+265D",
+      "decimal": 9821,
+      "hex": "0x265d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CHESS BISHOP"
+    },
+    {
+      "code_point": "U+265E",
+      "decimal": 9822,
+      "hex": "0x265e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CHESS KNIGHT"
+    },
+    {
+      "code_point": "U+265F",
+      "decimal": 9823,
+      "hex": "0x265f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CHESS PAWN"
+    },
+    {
+      "code_point": "U+2660",
+      "decimal": 9824,
+      "hex": "0x2660",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SPADE SUIT"
+    },
+    {
+      "code_point": "U+2661",
+      "decimal": 9825,
+      "hex": "0x2661",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE HEART SUIT"
+    },
+    {
+      "code_point": "U+2662",
+      "decimal": 9826,
+      "hex": "0x2662",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DIAMOND SUIT"
+    },
+    {
+      "code_point": "U+2663",
+      "decimal": 9827,
+      "hex": "0x2663",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CLUB SUIT"
+    },
+    {
+      "code_point": "U+2664",
+      "decimal": 9828,
+      "hex": "0x2664",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SPADE SUIT"
+    },
+    {
+      "code_point": "U+2665",
+      "decimal": 9829,
+      "hex": "0x2665",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK HEART SUIT"
+    },
+    {
+      "code_point": "U+2666",
+      "decimal": 9830,
+      "hex": "0x2666",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK DIAMOND SUIT"
+    },
+    {
+      "code_point": "U+2667",
+      "decimal": 9831,
+      "hex": "0x2667",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CLUB SUIT"
+    },
+    {
+      "code_point": "U+2668",
+      "decimal": 9832,
+      "hex": "0x2668",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HOT SPRINGS"
+    },
+    {
+      "code_point": "U+2669",
+      "decimal": 9833,
+      "hex": "0x2669",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUARTER NOTE"
+    },
+    {
+      "code_point": "U+266A",
+      "decimal": 9834,
+      "hex": "0x266a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EIGHTH NOTE"
+    },
+    {
+      "code_point": "U+266B",
+      "decimal": 9835,
+      "hex": "0x266b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BEAMED EIGHTH NOTES"
+    },
+    {
+      "code_point": "U+266C",
+      "decimal": 9836,
+      "hex": "0x266c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BEAMED SIXTEENTH NOTES"
+    },
+    {
+      "code_point": "U+266D",
+      "decimal": 9837,
+      "hex": "0x266d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MUSIC FLAT SIGN"
+    },
+    {
+      "code_point": "U+266E",
+      "decimal": 9838,
+      "hex": "0x266e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MUSIC NATURAL SIGN"
+    },
+    {
+      "code_point": "U+266F",
+      "decimal": 9839,
+      "hex": "0x266f",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MUSIC SHARP SIGN"
+    },
+    {
+      "code_point": "U+2670",
+      "decimal": 9840,
+      "hex": "0x2670",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WEST SYRIAC CROSS"
+    },
+    {
+      "code_point": "U+2671",
+      "decimal": 9841,
+      "hex": "0x2671",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EAST SYRIAC CROSS"
+    },
+    {
+      "code_point": "U+2672",
+      "decimal": 9842,
+      "hex": "0x2672",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UNIVERSAL RECYCLING SYMBOL"
+    },
+    {
+      "code_point": "U+2673",
+      "decimal": 9843,
+      "hex": "0x2673",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLING SYMBOL FOR TYPE-1 PLASTICS"
+    },
+    {
+      "code_point": "U+2674",
+      "decimal": 9844,
+      "hex": "0x2674",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLING SYMBOL FOR TYPE-2 PLASTICS"
+    },
+    {
+      "code_point": "U+2675",
+      "decimal": 9845,
+      "hex": "0x2675",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLING SYMBOL FOR TYPE-3 PLASTICS"
+    },
+    {
+      "code_point": "U+2676",
+      "decimal": 9846,
+      "hex": "0x2676",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLING SYMBOL FOR TYPE-4 PLASTICS"
+    },
+    {
+      "code_point": "U+2677",
+      "decimal": 9847,
+      "hex": "0x2677",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLING SYMBOL FOR TYPE-5 PLASTICS"
+    },
+    {
+      "code_point": "U+2678",
+      "decimal": 9848,
+      "hex": "0x2678",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLING SYMBOL FOR TYPE-6 PLASTICS"
+    },
+    {
+      "code_point": "U+2679",
+      "decimal": 9849,
+      "hex": "0x2679",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLING SYMBOL FOR TYPE-7 PLASTICS"
+    },
+    {
+      "code_point": "U+267A",
+      "decimal": 9850,
+      "hex": "0x267a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLING SYMBOL FOR GENERIC MATERIALS"
+    },
+    {
+      "code_point": "U+267B",
+      "decimal": 9851,
+      "hex": "0x267b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK UNIVERSAL RECYCLING SYMBOL"
+    },
+    {
+      "code_point": "U+267C",
+      "decimal": 9852,
+      "hex": "0x267c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RECYCLED PAPER SYMBOL"
+    },
+    {
+      "code_point": "U+267D",
+      "decimal": 9853,
+      "hex": "0x267d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PARTIALLY-RECYCLED PAPER SYMBOL"
+    },
+    {
+      "code_point": "U+267E",
+      "decimal": 9854,
+      "hex": "0x267e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PERMANENT PAPER SIGN"
+    },
+    {
+      "code_point": "U+267F",
+      "decimal": 9855,
+      "hex": "0x267f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHEELCHAIR SYMBOL"
+    },
+    {
+      "code_point": "U+2680",
+      "decimal": 9856,
+      "hex": "0x2680",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIE FACE-1"
+    },
+    {
+      "code_point": "U+2681",
+      "decimal": 9857,
+      "hex": "0x2681",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIE FACE-2"
+    },
+    {
+      "code_point": "U+2682",
+      "decimal": 9858,
+      "hex": "0x2682",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIE FACE-3"
+    },
+    {
+      "code_point": "U+2683",
+      "decimal": 9859,
+      "hex": "0x2683",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIE FACE-4"
+    },
+    {
+      "code_point": "U+2684",
+      "decimal": 9860,
+      "hex": "0x2684",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIE FACE-5"
+    },
+    {
+      "code_point": "U+2685",
+      "decimal": 9861,
+      "hex": "0x2685",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIE FACE-6"
+    },
+    {
+      "code_point": "U+2686",
+      "decimal": 9862,
+      "hex": "0x2686",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CIRCLE WITH DOT RIGHT"
+    },
+    {
+      "code_point": "U+2687",
+      "decimal": 9863,
+      "hex": "0x2687",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CIRCLE WITH TWO DOTS"
+    },
+    {
+      "code_point": "U+2688",
+      "decimal": 9864,
+      "hex": "0x2688",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CIRCLE WITH WHITE DOT RIGHT"
+    },
+    {
+      "code_point": "U+2689",
+      "decimal": 9865,
+      "hex": "0x2689",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CIRCLE WITH TWO WHITE DOTS"
+    },
+    {
+      "code_point": "U+268A",
+      "decimal": 9866,
+      "hex": "0x268a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MONOGRAM FOR YANG"
+    },
+    {
+      "code_point": "U+268B",
+      "decimal": 9867,
+      "hex": "0x268b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MONOGRAM FOR YIN"
+    },
+    {
+      "code_point": "U+268C",
+      "decimal": 9868,
+      "hex": "0x268c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIGRAM FOR GREATER YANG"
+    },
+    {
+      "code_point": "U+268D",
+      "decimal": 9869,
+      "hex": "0x268d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIGRAM FOR LESSER YIN"
+    },
+    {
+      "code_point": "U+268E",
+      "decimal": 9870,
+      "hex": "0x268e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIGRAM FOR LESSER YANG"
+    },
+    {
+      "code_point": "U+268F",
+      "decimal": 9871,
+      "hex": "0x268f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIGRAM FOR GREATER YIN"
+    },
+    {
+      "code_point": "U+2690",
+      "decimal": 9872,
+      "hex": "0x2690",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE FLAG"
+    },
+    {
+      "code_point": "U+2691",
+      "decimal": 9873,
+      "hex": "0x2691",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK FLAG"
+    },
+    {
+      "code_point": "U+2692",
+      "decimal": 9874,
+      "hex": "0x2692",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HAMMER AND PICK"
+    },
+    {
+      "code_point": "U+2693",
+      "decimal": 9875,
+      "hex": "0x2693",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ANCHOR"
+    },
+    {
+      "code_point": "U+2694",
+      "decimal": 9876,
+      "hex": "0x2694",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CROSSED SWORDS"
+    },
+    {
+      "code_point": "U+2695",
+      "decimal": 9877,
+      "hex": "0x2695",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "STAFF OF AESCULAPIUS"
+    },
+    {
+      "code_point": "U+2696",
+      "decimal": 9878,
+      "hex": "0x2696",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SCALES"
+    },
+    {
+      "code_point": "U+2697",
+      "decimal": 9879,
+      "hex": "0x2697",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ALEMBIC"
+    },
+    {
+      "code_point": "U+2698",
+      "decimal": 9880,
+      "hex": "0x2698",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FLOWER"
+    },
+    {
+      "code_point": "U+2699",
+      "decimal": 9881,
+      "hex": "0x2699",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GEAR"
+    },
+    {
+      "code_point": "U+269A",
+      "decimal": 9882,
+      "hex": "0x269a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "STAFF OF HERMES"
+    },
+    {
+      "code_point": "U+269B",
+      "decimal": 9883,
+      "hex": "0x269b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ATOM SYMBOL"
+    },
+    {
+      "code_point": "U+269C",
+      "decimal": 9884,
+      "hex": "0x269c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FLEUR-DE-LIS"
+    },
+    {
+      "code_point": "U+269D",
+      "decimal": 9885,
+      "hex": "0x269d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OUTLINED WHITE STAR"
+    },
+    {
+      "code_point": "U+269E",
+      "decimal": 9886,
+      "hex": "0x269e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THREE LINES CONVERGING RIGHT"
+    },
+    {
+      "code_point": "U+269F",
+      "decimal": 9887,
+      "hex": "0x269f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THREE LINES CONVERGING LEFT"
+    },
+    {
+      "code_point": "U+26A0",
+      "decimal": 9888,
+      "hex": "0x26a0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WARNING SIGN"
+    },
+    {
+      "code_point": "U+26A1",
+      "decimal": 9889,
+      "hex": "0x26a1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIGH VOLTAGE SIGN"
+    },
+    {
+      "code_point": "U+26A2",
+      "decimal": 9890,
+      "hex": "0x26a2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLED FEMALE SIGN"
+    },
+    {
+      "code_point": "U+26A3",
+      "decimal": 9891,
+      "hex": "0x26a3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLED MALE SIGN"
+    },
+    {
+      "code_point": "U+26A4",
+      "decimal": 9892,
+      "hex": "0x26a4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INTERLOCKED FEMALE AND MALE SIGN"
+    },
+    {
+      "code_point": "U+26A5",
+      "decimal": 9893,
+      "hex": "0x26a5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MALE AND FEMALE SIGN"
+    },
+    {
+      "code_point": "U+26A6",
+      "decimal": 9894,
+      "hex": "0x26a6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MALE WITH STROKE SIGN"
+    },
+    {
+      "code_point": "U+26A7",
+      "decimal": 9895,
+      "hex": "0x26a7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MALE WITH STROKE AND MALE AND FEMALE SIGN"
+    },
+    {
+      "code_point": "U+26A8",
+      "decimal": 9896,
+      "hex": "0x26a8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL MALE WITH STROKE SIGN"
+    },
+    {
+      "code_point": "U+26A9",
+      "decimal": 9897,
+      "hex": "0x26a9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HORIZONTAL MALE WITH STROKE SIGN"
+    },
+    {
+      "code_point": "U+26AA",
+      "decimal": 9898,
+      "hex": "0x26aa",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MEDIUM WHITE CIRCLE"
+    },
+    {
+      "code_point": "U+26AB",
+      "decimal": 9899,
+      "hex": "0x26ab",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MEDIUM BLACK CIRCLE"
+    },
+    {
+      "code_point": "U+26AC",
+      "decimal": 9900,
+      "hex": "0x26ac",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MEDIUM SMALL WHITE CIRCLE"
+    },
+    {
+      "code_point": "U+26AD",
+      "decimal": 9901,
+      "hex": "0x26ad",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MARRIAGE SYMBOL"
+    },
+    {
+      "code_point": "U+26AE",
+      "decimal": 9902,
+      "hex": "0x26ae",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DIVORCE SYMBOL"
+    },
+    {
+      "code_point": "U+26AF",
+      "decimal": 9903,
+      "hex": "0x26af",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UNMARRIED PARTNERSHIP SYMBOL"
+    },
+    {
+      "code_point": "U+26B0",
+      "decimal": 9904,
+      "hex": "0x26b0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COFFIN"
+    },
+    {
+      "code_point": "U+26B1",
+      "decimal": 9905,
+      "hex": "0x26b1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FUNERAL URN"
+    },
+    {
+      "code_point": "U+26B2",
+      "decimal": 9906,
+      "hex": "0x26b2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NEUTER"
+    },
+    {
+      "code_point": "U+26B3",
+      "decimal": 9907,
+      "hex": "0x26b3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CERES"
+    },
+    {
+      "code_point": "U+26B4",
+      "decimal": 9908,
+      "hex": "0x26b4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PALLAS"
+    },
+    {
+      "code_point": "U+26B5",
+      "decimal": 9909,
+      "hex": "0x26b5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "JUNO"
+    },
+    {
+      "code_point": "U+26B6",
+      "decimal": 9910,
+      "hex": "0x26b6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VESTA"
+    },
+    {
+      "code_point": "U+26B7",
+      "decimal": 9911,
+      "hex": "0x26b7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CHIRON"
+    },
+    {
+      "code_point": "U+26B8",
+      "decimal": 9912,
+      "hex": "0x26b8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK MOON LILITH"
+    },
+    {
+      "code_point": "U+26B9",
+      "decimal": 9913,
+      "hex": "0x26b9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SEXTILE"
+    },
+    {
+      "code_point": "U+26BA",
+      "decimal": 9914,
+      "hex": "0x26ba",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SEMISEXTILE"
+    },
+    {
+      "code_point": "U+26BB",
+      "decimal": 9915,
+      "hex": "0x26bb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUINCUNX"
+    },
+    {
+      "code_point": "U+26BC",
+      "decimal": 9916,
+      "hex": "0x26bc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SESQUIQUADRATE"
+    },
+    {
+      "code_point": "U+26BD",
+      "decimal": 9917,
+      "hex": "0x26bd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SOCCER BALL"
+    },
+    {
+      "code_point": "U+26BE",
+      "decimal": 9918,
+      "hex": "0x26be",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BASEBALL"
+    },
+    {
+      "code_point": "U+26BF",
+      "decimal": 9919,
+      "hex": "0x26bf",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARED KEY"
+    },
+    {
+      "code_point": "U+26C0",
+      "decimal": 9920,
+      "hex": "0x26c0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DRAUGHTS MAN"
+    },
+    {
+      "code_point": "U+26C1",
+      "decimal": 9921,
+      "hex": "0x26c1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DRAUGHTS KING"
+    },
+    {
+      "code_point": "U+26C2",
+      "decimal": 9922,
+      "hex": "0x26c2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK DRAUGHTS MAN"
+    },
+    {
+      "code_point": "U+26C3",
+      "decimal": 9923,
+      "hex": "0x26c3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK DRAUGHTS KING"
+    },
+    {
+      "code_point": "U+26C4",
+      "decimal": 9924,
+      "hex": "0x26c4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SNOWMAN WITHOUT SNOW"
+    },
+    {
+      "code_point": "U+26C5",
+      "decimal": 9925,
+      "hex": "0x26c5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SUN BEHIND CLOUD"
+    },
+    {
+      "code_point": "U+26C6",
+      "decimal": 9926,
+      "hex": "0x26c6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RAIN"
+    },
+    {
+      "code_point": "U+26C7",
+      "decimal": 9927,
+      "hex": "0x26c7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SNOWMAN"
+    },
+    {
+      "code_point": "U+26C8",
+      "decimal": 9928,
+      "hex": "0x26c8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THUNDER CLOUD AND RAIN"
+    },
+    {
+      "code_point": "U+26C9",
+      "decimal": 9929,
+      "hex": "0x26c9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED WHITE SHOGI PIECE"
+    },
+    {
+      "code_point": "U+26CA",
+      "decimal": 9930,
+      "hex": "0x26ca",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TURNED BLACK SHOGI PIECE"
+    },
+    {
+      "code_point": "U+26CB",
+      "decimal": 9931,
+      "hex": "0x26cb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DIAMOND IN SQUARE"
+    },
+    {
+      "code_point": "U+26CC",
+      "decimal": 9932,
+      "hex": "0x26cc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CROSSING LANES"
+    },
+    {
+      "code_point": "U+26CD",
+      "decimal": 9933,
+      "hex": "0x26cd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DISABLED CAR"
+    },
+    {
+      "code_point": "U+26CE",
+      "decimal": 9934,
+      "hex": "0x26ce",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OPHIUCHUS"
+    },
+    {
+      "code_point": "U+26CF",
+      "decimal": 9935,
+      "hex": "0x26cf",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PICK"
+    },
+    {
+      "code_point": "U+26D0",
+      "decimal": 9936,
+      "hex": "0x26d0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CAR SLIDING"
+    },
+    {
+      "code_point": "U+26D1",
+      "decimal": 9937,
+      "hex": "0x26d1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HELMET WITH WHITE CROSS"
+    },
+    {
+      "code_point": "U+26D2",
+      "decimal": 9938,
+      "hex": "0x26d2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED CROSSING LANES"
+    },
+    {
+      "code_point": "U+26D3",
+      "decimal": 9939,
+      "hex": "0x26d3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CHAINS"
+    },
+    {
+      "code_point": "U+26D4",
+      "decimal": 9940,
+      "hex": "0x26d4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NO ENTRY"
+    },
+    {
+      "code_point": "U+26D5",
+      "decimal": 9941,
+      "hex": "0x26d5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ALTERNATE ONE-WAY LEFT WAY TRAFFIC"
+    },
+    {
+      "code_point": "U+26D6",
+      "decimal": 9942,
+      "hex": "0x26d6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK TWO-WAY LEFT WAY TRAFFIC"
+    },
+    {
+      "code_point": "U+26D7",
+      "decimal": 9943,
+      "hex": "0x26d7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE TWO-WAY LEFT WAY TRAFFIC"
+    },
+    {
+      "code_point": "U+26D8",
+      "decimal": 9944,
+      "hex": "0x26d8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK LEFT LANE MERGE"
+    },
+    {
+      "code_point": "U+26D9",
+      "decimal": 9945,
+      "hex": "0x26d9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE LEFT LANE MERGE"
+    },
+    {
+      "code_point": "U+26DA",
+      "decimal": 9946,
+      "hex": "0x26da",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DRIVE SLOW SIGN"
+    },
+    {
+      "code_point": "U+26DB",
+      "decimal": 9947,
+      "hex": "0x26db",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY WHITE DOWN-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+26DC",
+      "decimal": 9948,
+      "hex": "0x26dc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT CLOSED ENTRY"
+    },
+    {
+      "code_point": "U+26DD",
+      "decimal": 9949,
+      "hex": "0x26dd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARED SALTIRE"
+    },
+    {
+      "code_point": "U+26DE",
+      "decimal": 9950,
+      "hex": "0x26de",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FALLING DIAGONAL IN WHITE CIRCLE IN BLACK SQUARE"
+    },
+    {
+      "code_point": "U+26DF",
+      "decimal": 9951,
+      "hex": "0x26df",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK TRUCK"
+    },
+    {
+      "code_point": "U+26E0",
+      "decimal": 9952,
+      "hex": "0x26e0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RESTRICTED LEFT ENTRY-1"
+    },
+    {
+      "code_point": "U+26E1",
+      "decimal": 9953,
+      "hex": "0x26e1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RESTRICTED LEFT ENTRY-2"
+    },
+    {
+      "code_point": "U+26E2",
+      "decimal": 9954,
+      "hex": "0x26e2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ASTRONOMICAL SYMBOL FOR URANUS"
+    },
+    {
+      "code_point": "U+26E3",
+      "decimal": 9955,
+      "hex": "0x26e3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY CIRCLE WITH STROKE AND TWO DOTS ABOVE"
+    },
+    {
+      "code_point": "U+26E4",
+      "decimal": 9956,
+      "hex": "0x26e4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PENTAGRAM"
+    },
+    {
+      "code_point": "U+26E5",
+      "decimal": 9957,
+      "hex": "0x26e5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT-HANDED INTERLACED PENTAGRAM"
+    },
+    {
+      "code_point": "U+26E6",
+      "decimal": 9958,
+      "hex": "0x26e6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT-HANDED INTERLACED PENTAGRAM"
+    },
+    {
+      "code_point": "U+26E7",
+      "decimal": 9959,
+      "hex": "0x26e7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INVERTED PENTAGRAM"
+    },
+    {
+      "code_point": "U+26E8",
+      "decimal": 9960,
+      "hex": "0x26e8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CROSS ON SHIELD"
+    },
+    {
+      "code_point": "U+26E9",
+      "decimal": 9961,
+      "hex": "0x26e9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SHINTO SHRINE"
+    },
+    {
+      "code_point": "U+26EA",
+      "decimal": 9962,
+      "hex": "0x26ea",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CHURCH"
+    },
+    {
+      "code_point": "U+26EB",
+      "decimal": 9963,
+      "hex": "0x26eb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CASTLE"
+    },
+    {
+      "code_point": "U+26EC",
+      "decimal": 9964,
+      "hex": "0x26ec",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HISTORIC SITE"
+    },
+    {
+      "code_point": "U+26ED",
+      "decimal": 9965,
+      "hex": "0x26ed",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GEAR WITHOUT HUB"
+    },
+    {
+      "code_point": "U+26EE",
+      "decimal": 9966,
+      "hex": "0x26ee",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GEAR WITH HANDLES"
+    },
+    {
+      "code_point": "U+26EF",
+      "decimal": 9967,
+      "hex": "0x26ef",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MAP SYMBOL FOR LIGHTHOUSE"
+    },
+    {
+      "code_point": "U+26F0",
+      "decimal": 9968,
+      "hex": "0x26f0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MOUNTAIN"
+    },
+    {
+      "code_point": "U+26F1",
+      "decimal": 9969,
+      "hex": "0x26f1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UMBRELLA ON GROUND"
+    },
+    {
+      "code_point": "U+26F2",
+      "decimal": 9970,
+      "hex": "0x26f2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FOUNTAIN"
+    },
+    {
+      "code_point": "U+26F3",
+      "decimal": 9971,
+      "hex": "0x26f3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FLAG IN HOLE"
+    },
+    {
+      "code_point": "U+26F4",
+      "decimal": 9972,
+      "hex": "0x26f4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FERRY"
+    },
+    {
+      "code_point": "U+26F5",
+      "decimal": 9973,
+      "hex": "0x26f5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SAILBOAT"
+    },
+    {
+      "code_point": "U+26F6",
+      "decimal": 9974,
+      "hex": "0x26f6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE FOUR CORNERS"
+    },
+    {
+      "code_point": "U+26F7",
+      "decimal": 9975,
+      "hex": "0x26f7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SKIER"
+    },
+    {
+      "code_point": "U+26F8",
+      "decimal": 9976,
+      "hex": "0x26f8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ICE SKATE"
+    },
+    {
+      "code_point": "U+26F9",
+      "decimal": 9977,
+      "hex": "0x26f9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PERSON WITH BALL"
+    },
+    {
+      "code_point": "U+26FA",
+      "decimal": 9978,
+      "hex": "0x26fa",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TENT"
+    },
+    {
+      "code_point": "U+26FB",
+      "decimal": 9979,
+      "hex": "0x26fb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "JAPANESE BANK SYMBOL"
+    },
+    {
+      "code_point": "U+26FC",
+      "decimal": 9980,
+      "hex": "0x26fc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEADSTONE GRAVEYARD SYMBOL"
+    },
+    {
+      "code_point": "U+26FD",
+      "decimal": 9981,
+      "hex": "0x26fd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FUEL PUMP"
+    },
+    {
+      "code_point": "U+26FE",
+      "decimal": 9982,
+      "hex": "0x26fe",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CUP ON BLACK SQUARE"
+    },
+    {
+      "code_point": "U+26FF",
+      "decimal": 9983,
+      "hex": "0x26ff",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE FLAG WITH HORIZONTAL MIDDLE BLACK STRIPE"
+    }
+  ]
+}

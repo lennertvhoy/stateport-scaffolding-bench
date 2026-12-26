@@ -1,0 +1,127 @@
+Unicode Block Reference: latin_basic (sheet 016)
+======================================================
+U+0021  Po   EXCLAMATION MARK
+U+0022  Po   QUOTATION MARK
+U+0023  Po   NUMBER SIGN
+U+0024  Sc   DOLLAR SIGN
+U+0025  Po   PERCENT SIGN
+U+0026  Po   AMPERSAND
+U+0027  Po   APOSTROPHE
+U+0028  Ps   LEFT PARENTHESIS
+U+0029  Pe   RIGHT PARENTHESIS
+U+002A  Po   ASTERISK
+U+002B  Sm   PLUS SIGN
+U+002C  Po   COMMA
+U+002D  Pd   HYPHEN-MINUS
+U+002E  Po   FULL STOP
+U+002F  Po   SOLIDUS
+U+0030  Nd   DIGIT ZERO
+U+0031  Nd   DIGIT ONE
+U+0032  Nd   DIGIT TWO
+U+0033  Nd   DIGIT THREE
+U+0034  Nd   DIGIT FOUR
+U+0035  Nd   DIGIT FIVE
+U+0036  Nd   DIGIT SIX
+U+0037  Nd   DIGIT SEVEN
+U+0038  Nd   DIGIT EIGHT
+U+0039  Nd   DIGIT NINE
+U+003A  Po   COLON
+U+003B  Po   SEMICOLON
+U+003C  Sm   LESS-THAN SIGN
+U+003D  Sm   EQUALS SIGN
+U+003E  Sm   GREATER-THAN SIGN
+U+003F  Po   QUESTION MARK
+U+0040  Po   COMMERCIAL AT
+U+0041  Lu   LATIN CAPITAL LETTER A
+U+0042  Lu   LATIN CAPITAL LETTER B
+U+0043  Lu   LATIN CAPITAL LETTER C
+U+0044  Lu   LATIN CAPITAL LETTER D
+U+0045  Lu   LATIN CAPITAL LETTER E
+U+0046  Lu   LATIN CAPITAL LETTER F
+U+0047  Lu   LATIN CAPITAL LETTER G
+U+0048  Lu   LATIN CAPITAL LETTER H
+U+0049  Lu   LATIN CAPITAL LETTER I
+U+004A  Lu   LATIN CAPITAL LETTER J
+U+004B  Lu   LATIN CAPITAL LETTER K
+U+004C  Lu   LATIN CAPITAL LETTER L
+U+004D  Lu   LATIN CAPITAL LETTER M
+U+004E  Lu   LATIN CAPITAL LETTER N
+U+004F  Lu   LATIN CAPITAL LETTER O
+U+0050  Lu   LATIN CAPITAL LETTER P
+U+0051  Lu   LATIN CAPITAL LETTER Q
+U+0052  Lu   LATIN CAPITAL LETTER R
+U+0053  Lu   LATIN CAPITAL LETTER S
+U+0054  Lu   LATIN CAPITAL LETTER T
+U+0055  Lu   LATIN CAPITAL LETTER U
+U+0056  Lu   LATIN CAPITAL LETTER V
+U+0057  Lu   LATIN CAPITAL LETTER W
+U+0058  Lu   LATIN CAPITAL LETTER X
+U+0059  Lu   LATIN CAPITAL LETTER Y
+U+005A  Lu   LATIN CAPITAL LETTER Z
+U+005B  Ps   LEFT SQUARE BRACKET
+U+005C  Po   REVERSE SOLIDUS
+U+005D  Pe   RIGHT SQUARE BRACKET
+U+005E  Sk   CIRCUMFLEX ACCENT
+U+005F  Pc   LOW LINE
+U+0060  Sk   GRAVE ACCENT
+U+0061  Ll   LATIN SMALL LETTER A
+U+0062  Ll   LATIN SMALL LETTER B
+U+0063  Ll   LATIN SMALL LETTER C
+U+0064  Ll   LATIN SMALL LETTER D
+U+0065  Ll   LATIN SMALL LETTER E
+U+0066  Ll   LATIN SMALL LETTER F
+U+0067  Ll   LATIN SMALL LETTER G
+U+0068  Ll   LATIN SMALL LETTER H
+U+0069  Ll   LATIN SMALL LETTER I
+U+006A  Ll   LATIN SMALL LETTER J
+U+006B  Ll   LATIN SMALL LETTER K
+U+006C  Ll   LATIN SMALL LETTER L
+U+006D  Ll   LATIN SMALL LETTER M
+U+006E  Ll   LATIN SMALL LETTER N
+U+006F  Ll   LATIN SMALL LETTER O
+U+0070  Ll   LATIN SMALL LETTER P
+U+0071  Ll   LATIN SMALL LETTER Q
+U+0072  Ll   LATIN SMALL LETTER R
+U+0073  Ll   LATIN SMALL LETTER S
+U+0074  Ll   LATIN SMALL LETTER T
+U+0075  Ll   LATIN SMALL LETTER U
+U+0076  Ll   LATIN SMALL LETTER V
+U+0077  Ll   LATIN SMALL LETTER W
+U+0078  Ll   LATIN SMALL LETTER X
+U+0079  Ll   LATIN SMALL LETTER Y
+U+007A  Ll   LATIN SMALL LETTER Z
+U+007B  Ps   LEFT CURLY BRACKET
+U+007C  Sm   VERTICAL LINE
+U+007D  Pe   RIGHT CURLY BRACKET
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes,  

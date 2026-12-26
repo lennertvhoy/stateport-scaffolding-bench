@@ -1,0 +1,270 @@
+{
+  "units": [
+    {
+      "name": "meter",
+      "symbol": "m",
+      "quantity": "length",
+      "kind": "base"
+    },
+    {
+      "name": "kilogram",
+      "symbol": "kg",
+      "quantity": "mass",
+      "kind": "base"
+    },
+    {
+      "name": "second",
+      "symbol": "s",
+      "quantity": "time",
+      "kind": "base"
+    },
+    {
+      "name": "ampere",
+      "symbol": "A",
+      "quantity": "electric current",
+      "kind": "base"
+    },
+    {
+      "name": "kelvin",
+      "symbol": "K",
+      "quantity": "thermodynamic temperature",
+      "kind": "base"
+    },
+    {
+      "name": "mole",
+      "symbol": "mol",
+      "quantity": "amount of substance",
+      "kind": "base"
+    },
+    {
+      "name": "candela",
+      "symbol": "cd",
+      "quantity": "luminous intensity",
+      "kind": "base"
+    },
+    {
+      "name": "hertz",
+      "symbol": "Hz",
+      "quantity": "frequency",
+      "kind": "derived"
+    },
+    {
+      "name": "newton",
+      "symbol": "N",
+      "quantity": "force",
+      "kind": "derived"
+    },
+    {
+      "name": "pascal",
+      "symbol": "Pa",
+      "quantity": "pressure",
+      "kind": "derived"
+    },
+    {
+      "name": "joule",
+      "symbol": "J",
+      "quantity": "energy",
+      "kind": "derived"
+    },
+    {
+      "name": "watt",
+      "symbol": "W",
+      "quantity": "power",
+      "kind": "derived"
+    },
+    {
+      "name": "coulomb",
+      "symbol": "C",
+      "quantity": "electric charge",
+      "kind": "derived"
+    },
+    {
+      "name": "volt",
+      "symbol": "V",
+      "quantity": "electric potential",
+      "kind": "derived"
+    },
+    {
+      "name": "farad",
+      "symbol": "F",
+      "quantity": "capacitance",
+      "kind": "derived"
+    },
+    {
+      "name": "ohm",
+      "symbol": "Ohm",
+      "quantity": "electric resistance",
+      "kind": "derived"
+    },
+    {
+      "name": "siemens",
+      "symbol": "S",
+      "quantity": "electric conductance",
+      "kind": "derived"
+    },
+    {
+      "name": "weber",
+      "symbol": "Wb",
+      "quantity": "magnetic flux",
+      "kind": "derived"
+    },
+    {
+      "name": "tesla",
+      "symbol": "T",
+      "quantity": "magnetic flux density",
+      "kind": "derived"
+    },
+    {
+      "name": "henry",
+      "symbol": "H",
+      "quantity": "inductance",
+      "kind": "derived"
+    },
+    {
+      "name": "lumen",
+      "symbol": "lm",
+      "quantity": "luminous flux",
+      "kind": "derived"
+    },
+    {
+      "name": "lux",
+      "symbol": "lx",
+      "quantity": "illuminance",
+      "kind": "derived"
+    },
+    {
+      "name": "radian",
+      "symbol": "rad",
+      "quantity": "plane angle",
+      "kind": "derived"
+    },
+    {
+      "name": "steradian",
+      "symbol": "sr",
+      "quantity": "solid angle",
+      "kind": "derived"
+    }
+  ],
+  "prefixes": [
+    {
+      "prefix": "quetta",
+      "symbol": "Q",
+      "exponent": 30
+    },
+    {
+      "prefix": "ronna",
+      "symbol": "R",
+      "exponent": 27
+    },
+    {
+      "prefix": "yotta",
+      "symbol": "Y",
+      "exponent": 24
+    },
+    {
+      "prefix": "zetta",
+      "symbol": "Z",
+      "exponent": 21
+    },
+    {
+      "prefix": "exa",
+      "symbol": "E",
+      "exponent": 18
+    },
+    {
+      "prefix": "peta",
+      "symbol": "P",
+      "exponent": 15
+    },
+    {
+      "prefix": "tera",
+      "symbol": "T",
+      "exponent": 12
+    },
+    {
+      "prefix": "giga",
+      "symbol": "G",
+      "exponent": 9
+    },
+    {
+      "prefix": "mega",
+      "symbol": "M",
+      "exponent": 6
+    },
+    {
+      "prefix": "kilo",
+      "symbol": "k",
+      "exponent": 3
+    },
+    {
+      "prefix": "hecto",
+      "symbol": "h",
+      "exponent": 2
+    },
+    {
+      "prefix": "deca",
+      "symbol": "da",
+      "exponent": 1
+    },
+    {
+      "prefix": "deci",
+      "symbol": "d",
+      "exponent": -1
+    },
+    {
+      "prefix": "centi",
+      "symbol": "c",
+      "exponent": -2
+    },
+    {
+      "prefix": "milli",
+      "symbol": "m",
+      "exponent": -3
+    },
+    {
+      "prefix": "micro",
+      "symbol": "u",
+      "exponent": -6
+    },
+    {
+      "prefix": "nano",
+      "symbol": "n",
+      "exponent": -9
+    },
+    {
+      "prefix": "pico",
+      "symbol": "p",
+      "exponent": -12
+    },
+    {
+      "prefix": "femto",
+      "symbol": "f",
+      "exponent": -15
+    },
+    {
+      "prefix": "atto",
+      "symbol": "a",
+      "exponent": -18
+    },
+    {
+      "prefix": "zepto",
+      "symbol": "z",
+      "exponent": -21
+    },
+    {
+      "prefix": "yocto",
+      "symbol": "y",
+      "exponent": -24
+    },
+    {
+      "prefix": "ronto",
+      "symbol": "r",
+      "exponent": -27
+    },
+    {
+      "prefix": "quecto",
+      "symbol": "q",
+      "exponent": -30
+    }
+  ]
+}

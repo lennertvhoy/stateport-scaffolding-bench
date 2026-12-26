@@ -1,0 +1,193 @@
+{
+  "block": "hebrew",
+  "catalog": "archive-023",
+  "entries": [
+    {
+      "category": "Mn",
+      "codepoint": "U+0591",
+      "name": "HEBREW ACCENT ETNAHTA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+0592",
+      "name": "HEBREW ACCENT SEGOL"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+0593",
+      "name": "HEBREW ACCENT SHALSHELET"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+0594",
+      "name": "HEBREW ACCENT ZAQEF QATAN"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+0595",
+      "name": "HEBREW ACCENT ZAQEF GADOL"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+0596",
+      "name": "HEBREW ACCENT TIPEHA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+0597",
+      "name": "HEBREW ACCENT REVIA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+0598",
+      "name": "HEBREW ACCENT ZARQA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+0599",
+      "name": "HEBREW ACCENT PASHTA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+059A",
+      "name": "HEBREW ACCENT YETIV"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+059B",
+      "name": "HEBREW ACCENT TEVIR"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+059C",
+      "name": "HEBREW ACCENT GERESH"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+059D",
+      "name": "HEBREW ACCENT GERESH MUQDAM"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+059E",
+      "name": "HEBREW ACCENT GERSHAYIM"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+059F",
+      "name": "HEBREW ACCENT QARNEY PARA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A0",
+      "name": "HEBREW ACCENT TELISHA GEDOLA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A1",
+      "name": "HEBREW ACCENT PAZER"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A2",
+      "name": "HEBREW ACCENT ATNAH HAFUKH"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A3",
+      "name": "HEBREW ACCENT MUNAH"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A4",
+      "name": "HEBREW ACCENT MAHAPAKH"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A5",
+      "name": "HEBREW ACCENT MERKHA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A6",
+      "name": "HEBREW ACCENT MERKHA KEFULA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A7",
+      "name": "HEBREW ACCENT DARGA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A8",
+      "name": "HEBREW ACCENT QADMA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05A9",
+      "name": "HEBREW ACCENT TELISHA QETANA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05AA",
+      "name": "HEBREW ACCENT YERAH BEN YOMO"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05AB",
+      "name": "HEBREW ACCENT OLE"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05AC",
+      "name": "HEBREW ACCENT ILUY"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05AD",
+      "name": "HEBREW ACCENT DEHI"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05AE",
+      "name": "HEBREW ACCENT ZINOR"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05AF",
+      "name": "HEBREW MARK MASORA CIRCLE"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05B0",
+      "name": "HEBREW POINT SHEVA"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05B1",
+      "name": "HEBREW POINT HATAF SEGOL"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05B2",
+      "name": "HEBREW POINT HATAF PATAH"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05B3",
+      "name": "HEBREW POINT HATAF QAMATS"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05B4",
+      "name": "HEBREW POINT HIRIQ"
+    },
+    {
+      "category": "Mn",
+      "codepoint": "U+05B5",
+      "name": "HEBREW POINT TSERE"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference cata"
+}

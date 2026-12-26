@@ -1,0 +1,193 @@
+{
+  "block": "punctuation",
+  "catalog": "archive-039",
+  "entries": [
+    {
+      "category": "Zs",
+      "codepoint": "U+2000",
+      "name": "EN QUAD"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2001",
+      "name": "EM QUAD"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2002",
+      "name": "EN SPACE"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2003",
+      "name": "EM SPACE"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2004",
+      "name": "THREE-PER-EM SPACE"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2005",
+      "name": "FOUR-PER-EM SPACE"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2006",
+      "name": "SIX-PER-EM SPACE"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2007",
+      "name": "FIGURE SPACE"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2008",
+      "name": "PUNCTUATION SPACE"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+2009",
+      "name": "THIN SPACE"
+    },
+    {
+      "category": "Zs",
+      "codepoint": "U+200A",
+      "name": "HAIR SPACE"
+    },
+    {
+      "category": "Cf",
+      "codepoint": "U+200B",
+      "name": "ZERO WIDTH SPACE"
+    },
+    {
+      "category": "Cf",
+      "codepoint": "U+200C",
+      "name": "ZERO WIDTH NON-JOINER"
+    },
+    {
+      "category": "Cf",
+      "codepoint": "U+200D",
+      "name": "ZERO WIDTH JOINER"
+    },
+    {
+      "category": "Cf",
+      "codepoint": "U+200E",
+      "name": "LEFT-TO-RIGHT MARK"
+    },
+    {
+      "category": "Cf",
+      "codepoint": "U+200F",
+      "name": "RIGHT-TO-LEFT MARK"
+    },
+    {
+      "category": "Pd",
+      "codepoint": "U+2010",
+      "name": "HYPHEN"
+    },
+    {
+      "category": "Pd",
+      "codepoint": "U+2011",
+      "name": "NON-BREAKING HYPHEN"
+    },
+    {
+      "category": "Pd",
+      "codepoint": "U+2012",
+      "name": "FIGURE DASH"
+    },
+    {
+      "category": "Pd",
+      "codepoint": "U+2013",
+      "name": "EN DASH"
+    },
+    {
+      "category": "Pd",
+      "codepoint": "U+2014",
+      "name": "EM DASH"
+    },
+    {
+      "category": "Pd",
+      "codepoint": "U+2015",
+      "name": "HORIZONTAL BAR"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+2016",
+      "name": "DOUBLE VERTICAL LINE"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+2017",
+      "name": "DOUBLE LOW LINE"
+    },
+    {
+      "category": "Pi",
+      "codepoint": "U+2018",
+      "name": "LEFT SINGLE QUOTATION MARK"
+    },
+    {
+      "category": "Pf",
+      "codepoint": "U+2019",
+      "name": "RIGHT SINGLE QUOTATION MARK"
+    },
+    {
+      "category": "Ps",
+      "codepoint": "U+201A",
+      "name": "SINGLE LOW-9 QUOTATION MARK"
+    },
+    {
+      "category": "Pi",
+      "codepoint": "U+201B",
+      "name": "SINGLE HIGH-REVERSED-9 QUOTATION MARK"
+    },
+    {
+      "category": "Pi",
+      "codepoint": "U+201C",
+      "name": "LEFT DOUBLE QUOTATION MARK"
+    },
+    {
+      "category": "Pf",
+      "codepoint": "U+201D",
+      "name": "RIGHT DOUBLE QUOTATION MARK"
+    },
+    {
+      "category": "Ps",
+      "codepoint": "U+201E",
+      "name": "DOUBLE LOW-9 QUOTATION MARK"
+    },
+    {
+      "category": "Pi",
+      "codepoint": "U+201F",
+      "name": "DOUBLE HIGH-REVERSED-9 QUOTATION MARK"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+2020",
+      "name": "DAGGER"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+2021",
+      "name": "DOUBLE DAGGER"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+2022",
+      "name": "BULLET"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+2023",
+      "name": "TRIANGULAR BULLET"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+2024",
+      "name": "ONE DOT LEADER"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival "
+}

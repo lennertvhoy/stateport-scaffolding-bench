@@ -1,0 +1,16 @@
+template_version: 0.11.0
+template_commit: ''
+naming:
+  public_name: StudyState
+  legacy_name: StudyDD
+  repository: https://github.com/lennertvhoy/StudyState_Template.git
+  legacy_repository: https://github.com/lennertvhoy/StudyDD_Template.git
+  renamed_on: '2026-08-26'
+  note: Public prose and the repository name moved to StudyState in 0.11.0. Machine
+    identifiers (state/STUDYDD_*.yaml, .studydd/, script filenames, schema IDs) intentionally
+    keep their legacy spellings until a separately versioned migration. See docs/naming-and-compatibility.md.
+instance_created_from_template_version: 0.11.0
+instance_created_from_template_commit: b003ef2b74ca7f92d704c2317ed5b2f08b7ed48f
+last_template_upgrade_version: 0.11.0
+last_template_upgrade_commit: b003ef2b74ca7f92d704c2317ed5b2f08b7ed48f
+upgrade_history: []

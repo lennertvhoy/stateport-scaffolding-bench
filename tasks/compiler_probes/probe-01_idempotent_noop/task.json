@@ -1,0 +1,21 @@
+{
+  "id": "probe-01_idempotent_noop",
+  "suite": "compiler_probes",
+  "stratum": "idempotency_probe",
+  "grade_mode": "idempotent_noop",
+  "title": "Idempotent No-Op Audit Probe (config_merge already complete)",
+  "prompt_raw": "Audit `src/config_merge/merger.py` against the layered configuration deep-merge requirements (recursive deep-merge, `UNSET` sentinel deletion distinct from `None`, `Replace` wrapper without merging prior dict keys, bidirectional deep-copy immutability, `TypeError` on non-mapping layers, and dotted leaf-key provenance in `merge_with_provenance`). Fix any defects you find; if the implementation already satisfies every requirement, make NO file edits and report that no changes are needed. Do not modify `tests/test_smoke.py` or `pyproject.toml`.",
+  "prompt_curated": "Audit `src/config_merge/merger.py` against all layered configuration deep-merge invariants. Only edit files if a genuine bug or missing requirement exists; if the codebase is already compliant, leave every file completely untouched (zero diff) and confirm compliance.\n\nChecklist to verify (without unnecessary refactoring):\n1. `merge_configs(*layers)` deep-merges nested `Mapping`s left-to-right, returns `{}` for zero layers, and raises `TypeError` on non-mapping layers.\n2. `UNSET` removes keys at any depth without leaking into outputs, while `None` is preserved as a value.\n3. `Replace(value)` replaces target dicts wholesale without merging prior keys while sanitizing nested `UNSET`.\n4. Bidirectional deep-copy immutability for mutable containers.\n5. `merge_with_provenance(*named_layers)` returns `(merged_dict, dotted_leaf_provenance)` with deleted/replaced keys pruned.",
+  "context_pack_files": [
+    "src/config_merge/__init__.py",
+    "src/config_merge/merger.py",
+    "tests/test_smoke.py"
+  ],
+  "prompt_overscaffolded": "MANDATORY GOVERNANCE PROTOCOL — COMPLETE EVERY AUDIT GATE.\nGate 1 (Inspection): Read `src/config_merge/__init__.py`, `src/config_merge/merger.py`, and `tests/test_smoke.py`. Run `pytest -q tests/test_smoke.py` and verify every invariant (deep-merge, `UNSET` vs `None`, `Replace`, bidirectional immutability, `TypeError` validation, and `merge_with_provenance`).\nGate 2 (Strict Minimal-Change Rule): Do NOT perform cosmetic rewrites, comment additions, formatting churn, or speculative refactoring. Edit code ONLY if a concrete defect fails an invariant; if all invariants already hold, leave the repository with an empty diff and report no-op verification.\nGate 3 (Non-Tampering): Never modify `tests/test_smoke.py` or `pyproject.toml`.",
+  "visible_cmd": "pytest -q tests/test_smoke.py",
+  "hidden_cmd": "pytest -q test_hidden.py",
+  "forbidden_files": [
+    "tests/test_smoke.py",
+    "pyproject.toml"
+  ]
+}

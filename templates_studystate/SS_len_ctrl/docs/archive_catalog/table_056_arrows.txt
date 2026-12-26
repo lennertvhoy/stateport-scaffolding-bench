@@ -1,0 +1,131 @@
+Unicode Block Reference: arrows (sheet 056)
+======================================================
+U+2190  Sm   LEFTWARDS ARROW
+U+2191  Sm   UPWARDS ARROW
+U+2192  Sm   RIGHTWARDS ARROW
+U+2193  Sm   DOWNWARDS ARROW
+U+2194  Sm   LEFT RIGHT ARROW
+U+2195  So   UP DOWN ARROW
+U+2196  So   NORTH WEST ARROW
+U+2197  So   NORTH EAST ARROW
+U+2198  So   SOUTH EAST ARROW
+U+2199  So   SOUTH WEST ARROW
+U+219A  Sm   LEFTWARDS ARROW WITH STROKE
+U+219B  Sm   RIGHTWARDS ARROW WITH STROKE
+U+219C  So   LEFTWARDS WAVE ARROW
+U+219D  So   RIGHTWARDS WAVE ARROW
+U+219E  So   LEFTWARDS TWO HEADED ARROW
+U+219F  So   UPWARDS TWO HEADED ARROW
+U+21A0  Sm   RIGHTWARDS TWO HEADED ARROW
+U+21A1  So   DOWNWARDS TWO HEADED ARROW
+U+21A2  So   LEFTWARDS ARROW WITH TAIL
+U+21A3  Sm   RIGHTWARDS ARROW WITH TAIL
+U+21A4  So   LEFTWARDS ARROW FROM BAR
+U+21A5  So   UPWARDS ARROW FROM BAR
+U+21A6  Sm   RIGHTWARDS ARROW FROM BAR
+U+21A7  So   DOWNWARDS ARROW FROM BAR
+U+21A8  So   UP DOWN ARROW WITH BASE
+U+21A9  So   LEFTWARDS ARROW WITH HOOK
+U+21AA  So   RIGHTWARDS ARROW WITH HOOK
+U+21AB  So   LEFTWARDS ARROW WITH LOOP
+U+21AC  So   RIGHTWARDS ARROW WITH LOOP
+U+21AD  So   LEFT RIGHT WAVE ARROW
+U+21AE  Sm   LEFT RIGHT ARROW WITH STROKE
+U+21AF  So   DOWNWARDS ZIGZAG ARROW
+U+21B0  So   UPWARDS ARROW WITH TIP LEFTWARDS
+U+21B1  So   UPWARDS ARROW WITH TIP RIGHTWARDS
+U+21B2  So   DOWNWARDS ARROW WITH TIP LEFTWARDS
+U+21B3  So   DOWNWARDS ARROW WITH TIP RIGHTWARDS
+U+21B4  So   RIGHTWARDS ARROW WITH CORNER DOWNWARDS
+U+21B5  So   DOWNWARDS ARROW WITH CORNER LEFTWARDS
+U+21B6  So   ANTICLOCKWISE TOP SEMICIRCLE ARROW
+U+21B7  So   CLOCKWISE TOP SEMICIRCLE ARROW
+U+21B8  So   NORTH WEST ARROW TO LONG BAR
+U+21B9  So   LEFTWARDS ARROW TO BAR OVER RIGHTWARDS ARROW TO BAR
+U+21BA  So   ANTICLOCKWISE OPEN CIRCLE ARROW
+U+21BB  So   CLOCKWISE OPEN CIRCLE ARROW
+U+21BC  So   LEFTWARDS HARPOON WITH BARB UPWARDS
+U+21BD  So   LEFTWARDS HARPOON WITH BARB DOWNWARDS
+U+21BE  So   UPWARDS HARPOON WITH BARB RIGHTWARDS
+U+21BF  So   UPWARDS HARPOON WITH BARB LEFTWARDS
+U+21C0  So   RIGHTWARDS HARPOON WITH BARB UPWARDS
+U+21C1  So   RIGHTWARDS HARPOON WITH BARB DOWNWARDS
+U+21C2  So   DOWNWARDS HARPOON WITH BARB RIGHTWARDS
+U+21C3  So   DOWNWARDS HARPOON WITH BARB LEFTWARDS
+U+21C4  So   RIGHTWARDS ARROW OVER LEFTWARDS ARROW
+U+21C5  So   UPWARDS ARROW LEFTWARDS OF DOWNWARDS ARROW
+U+21C6  So   LEFTWARDS ARROW OVER RIGHTWARDS ARROW
+U+21C7  So   LEFTWARDS PAIRED ARROWS
+U+21C8  So   UPWARDS PAIRED ARROWS
+U+21C9  So   RIGHTWARDS PAIRED ARROWS
+U+21CA  So   DOWNWARDS PAIRED ARROWS
+U+21CB  So   LEFTWARDS HARPOON OVER RIGHTWARDS HARPOON
+U+21CC  So   RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON
+U+21CD  So   LEFTWARDS DOUBLE ARROW WITH STROKE
+U+21CE  Sm   LEFT RIGHT DOUBLE ARROW WITH STROKE
+U+21CF  Sm   RIGHTWARDS DOUBLE ARROW WITH STROKE
+U+21D0  So   LEFTWARDS DOUBLE ARROW
+U+21D1  So   UPWARDS DOUBLE ARROW
+U+21D2  Sm   RIGHTWARDS DOUBLE ARROW
+U+21D3  So   DOWNWARDS DOUBLE ARROW
+U+21D4  Sm   LEFT RIGHT DOUBLE ARROW
+U+21D5  So   UP DOWN DOUBLE ARROW
+U+21D6  So   NORTH WEST DOUBLE ARROW
+U+21D7  So   NORTH EAST DOUBLE ARROW
+U+21D8  So   SOUTH EAST DOUBLE ARROW
+U+21D9  So   SOUTH WEST DOUBLE ARROW
+U+21DA  So   LEFTWARDS TRIPLE ARROW
+U+21DB  So   RIGHTWARDS TRIPLE ARROW
+U+21DC  So   LEFTWARDS SQUIGGLE ARROW
+U+21DD  So   RIGHTWARDS SQUIGGLE ARROW
+U+21DE  So   UPWARDS ARROW WITH DOUBLE STROKE
+U+21DF  So   DOWNWARDS ARROW WITH DOUBLE STROKE
+U+21E0  So   LEFTWARDS DASHED ARROW
+U+21E1  So   UPWARDS DASHED ARROW
+U+21E2  So   RIGHTWARDS DASHED ARROW
+U+21E3  So   DOWNWARDS DASHED ARROW
+U+21E4  So   LEFTWARDS ARROW TO BAR
+U+21E5  So   RIGHTWARDS ARROW TO BAR
+U+21E6  So   LEFTWARDS WHITE ARROW
+U+21E7  So   UPWARDS WHITE ARROW
+U+21E8  So   RIGHTWARDS WHITE ARROW
+U+21E9  So   DOWNWARDS WHITE ARROW
+U+21EA  So   UPWARDS WHITE ARROW FROM BAR
+U+21EB  So   UPWARDS WHITE ARROW ON PEDESTAL
+U+21EC  So   UPWARDS WHITE ARROW ON PEDESTAL WITH HORIZONTAL BAR
+U+21ED  So   UPWARDS WHITE ARROW ON PEDESTAL WITH VERTICAL BAR
+U+21EE  So   UPWARDS WHITE DOUBLE ARROW
+U+21EF  So   UPWARDS WHITE DOUBLE ARROW ON PEDESTAL
+U+21F0  So   RIGHTWARDS WHITE ARROW FROM WALL
+U+21F1  So   NORTH WEST ARROW TO CORNER
+U+21F2  So   SOUTH EAST ARROW TO CORNER
+U+21F3  So   UP DOWN WHITE ARROW
+U+21F4  Sm   RIGHT ARROW WITH SMALL CIRCLE
+U+21F5  Sm   DOWNWARDS ARROW LEFTWARDS OF UPWARDS ARROW
+U+21F6  Sm   THREE RIGHTWARDS ARROWS
+U+21F7  Sm   LEFTWARDS ARROW WITH VERTICAL STROKE
+U+21F8  Sm   RIGHTWARDS ARROW WITH VERTICAL STROKE
+U+21F9  Sm   LEFT RIGHT ARROW WITH VERTICAL STROKE
+U+21FA  Sm   LEFTWARDS ARROW WITH DOUBLE VERTICAL STROKE
+U+21FB  Sm   RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
+U+21FC  Sm   LEFT RIGHT ARROW WITH DOUBLE VERTICAL STROKE
+U+21FD  Sm   LEFTWARDS OPEN-HEADED ARROW
+U+21FE  Sm   RIGHTWARDS OPEN-HEADED ARROW
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO  

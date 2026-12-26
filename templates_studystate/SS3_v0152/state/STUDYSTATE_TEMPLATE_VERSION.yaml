@@ -1,0 +1,43 @@
+---
+# StudyState template version tracking.
+#
+# Canonical template-version marker (see docs/naming-and-compatibility.md).
+#
+# This file is required in both the public template and every learner instance.
+#
+# Template mode:
+#   template_version           : public version of the template mold.
+#   template_commit            : HEAD commit of the template repo (populated by CI or agents).
+#
+# Learner instance mode:
+#   instance_created_from_template_version : version of the template this instance was cast from.
+#   instance_created_from_template_commit  : template HEAD at creation time.
+#   last_template_upgrade_version          : version of the last generic upgrade applied.
+#   last_template_upgrade_commit           : template HEAD of the last generic upgrade.
+#   upgrade_history                        : list of applied upgrades with dates and notes.
+#
+# Do not edit template_version manually in a learner instance. Use the upgrade
+# protocol in protocols/UPGRADE_INSTANCE_FROM_TEMPLATE.md.
+
+template_version: "0.15.2"
+template_commit: ""
+naming:
+  public_name: StudyState
+  legacy_name: StudyDD
+  repository: "https://github.com/lennertvhoy/StudyState_Template.git"
+  legacy_repository: "https://github.com/lennertvhoy/StudyDD_Template.git"
+  renamed_on: "2026-08-26"
+  migration_phase: "phase_2_canonical"
+  note: >-
+    Public prose and the repository name moved to StudyState in 0.11.0.
+    Release 0.14.0 introduced canonical studystate machine identifiers
+    alongside legacy studydd compatibility aliases. Release 0.15.0 completes
+    Phase 2 alias retirement (canonical layout only, .studystate/ runtime
+    directory, and studystate.compatibility-view/v1) while retaining read-only
+    legacy marker reading and one-step migration in scripts/migrate_identifiers.py.
+    See docs/naming-and-compatibility.md.
+instance_created_from_template_version: "0.15.2"
+instance_created_from_template_commit: "ef30b189134033d4b8b636c7cee985949d6d5f72"
+last_template_upgrade_version: "0.15.2"
+last_template_upgrade_commit: "ef30b189134033d4b8b636c7cee985949d6d5f72"
+upgrade_history: []

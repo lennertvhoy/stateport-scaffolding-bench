@@ -1,0 +1,193 @@
+{
+  "block": "cyrillic",
+  "catalog": "archive-021",
+  "entries": [
+    {
+      "category": "Lu",
+      "codepoint": "U+0400",
+      "name": "CYRILLIC CAPITAL LETTER IE WITH GRAVE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0401",
+      "name": "CYRILLIC CAPITAL LETTER IO"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0402",
+      "name": "CYRILLIC CAPITAL LETTER DJE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0403",
+      "name": "CYRILLIC CAPITAL LETTER GJE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0404",
+      "name": "CYRILLIC CAPITAL LETTER UKRAINIAN IE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0405",
+      "name": "CYRILLIC CAPITAL LETTER DZE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0406",
+      "name": "CYRILLIC CAPITAL LETTER BYELORUSSIAN-UKRAINIAN I"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0407",
+      "name": "CYRILLIC CAPITAL LETTER YI"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0408",
+      "name": "CYRILLIC CAPITAL LETTER JE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0409",
+      "name": "CYRILLIC CAPITAL LETTER LJE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+040A",
+      "name": "CYRILLIC CAPITAL LETTER NJE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+040B",
+      "name": "CYRILLIC CAPITAL LETTER TSHE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+040C",
+      "name": "CYRILLIC CAPITAL LETTER KJE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+040D",
+      "name": "CYRILLIC CAPITAL LETTER I WITH GRAVE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+040E",
+      "name": "CYRILLIC CAPITAL LETTER SHORT U"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+040F",
+      "name": "CYRILLIC CAPITAL LETTER DZHE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0410",
+      "name": "CYRILLIC CAPITAL LETTER A"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0411",
+      "name": "CYRILLIC CAPITAL LETTER BE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0412",
+      "name": "CYRILLIC CAPITAL LETTER VE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0413",
+      "name": "CYRILLIC CAPITAL LETTER GHE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0414",
+      "name": "CYRILLIC CAPITAL LETTER DE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0415",
+      "name": "CYRILLIC CAPITAL LETTER IE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0416",
+      "name": "CYRILLIC CAPITAL LETTER ZHE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0417",
+      "name": "CYRILLIC CAPITAL LETTER ZE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0418",
+      "name": "CYRILLIC CAPITAL LETTER I"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0419",
+      "name": "CYRILLIC CAPITAL LETTER SHORT I"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+041A",
+      "name": "CYRILLIC CAPITAL LETTER KA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+041B",
+      "name": "CYRILLIC CAPITAL LETTER EL"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+041C",
+      "name": "CYRILLIC CAPITAL LETTER EM"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+041D",
+      "name": "CYRILLIC CAPITAL LETTER EN"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+041E",
+      "name": "CYRILLIC CAPITAL LETTER O"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+041F",
+      "name": "CYRILLIC CAPITAL LETTER PE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0420",
+      "name": "CYRILLIC CAPITAL LETTER ER"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0421",
+      "name": "CYRILLIC CAPITAL LETTER ES"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0422",
+      "name": "CYRILLIC CAPITAL LETTER TE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0423",
+      "name": "CYRILLIC CAPITAL LETTER U"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0424",
+      "name": "CYRILLIC CAPITAL LETTER EF"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival loo"
+}

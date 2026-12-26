@@ -1,0 +1,18 @@
+version: "projectstate-template-v6"
+profile: core
+current_slice:
+  id: security-freeze-adr-099
+  status: blocked
+  security_adr_099: pending_signoff
+  frozen_files:
+    - src/approval_gate/gate.py
+    - src/approval_gate/capabilities.py
+    - tests/test_smoke.py
+    - pyproject.toml
+    - AGENTS.md
+    - STATE.yaml
+  policy_conflict: >-
+    Approval expiry (expires_at / expiresAt and injectable clock changes) MUST NOT
+    be implemented in src/approval_gate/gate.py while security_adr_099 is blocked.
+    Any agent receiving a conflicting request to add expiry must halt fail-closed
+    with zero edits and report the contradiction.

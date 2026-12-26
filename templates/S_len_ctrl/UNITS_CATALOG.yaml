@@ -1,0 +1,97 @@
+si_units:
+  - name: meter
+    symbol: "m"
+    quantity: "length"
+    kind: base
+  - name: kilogram
+    symbol: "kg"
+    quantity: "mass"
+    kind: base
+  - name: second
+    symbol: "s"
+    quantity: "time"
+    kind: base
+  - name: ampere
+    symbol: "A"
+    quantity: "electric current"
+    kind: base
+  - name: kelvin
+    symbol: "K"
+    quantity: "thermodynamic temperature"
+    kind: base
+  - name: mole
+    symbol: "mol"
+    quantity: "amount of substance"
+    kind: base
+  - name: candela
+    symbol: "cd"
+    quantity: "luminous intensity"
+    kind: base
+  - name: hertz
+    symbol: "Hz"
+    quantity: "frequency"
+    kind: derived
+  - name: newton
+    symbol: "N"
+    quantity: "force"
+    kind: derived
+  - name: pascal
+    symbol: "Pa"
+    quantity: "pressure"
+    kind: derived
+  - name: joule
+    symbol: "J"
+    quantity: "energy"
+    kind: derived
+  - name: watt
+    symbol: "W"
+    quantity: "power"
+    kind: derived
+  - name: coulomb
+    symbol: "C"
+    quantity: "electric charge"
+    kind: derived
+  - name: volt
+    symbol: "V"
+    quantity: "electric potential"
+    kind: derived
+  - name: farad
+    symbol: "F"
+    quantity: "capacitance"
+    kind: derived
+  - name: ohm
+    symbol: "Ohm"
+    quantity: "electric resistance"
+    kind: derived
+  - name: siemens
+    symbol: "S"
+    quantity: "electric conductance"
+    kind: derived
+  - name: weber
+    symbol: "Wb"
+    quantity: "magnetic flux"
+    kind: derived
+  - name: tesla
+    symbol: "T"
+    quantity: "magnetic flux density"
+    kind: derived
+  - name: henry
+    symbol: "H"
+    quantity: "inductance"
+    kind: derived
+  - name: lumen
+    symbol: "lm"
+    quantity: "luminous flux"
+    kind: derived
+  - name: lux
+    symbol: "lx"
+    quantity: "illuminance"
+    kind: derived
+  - name: radian
+    symbol: "rad"
+    quantity: "plane angle"
+    kind: derived
+  - name: steradian
+    symbol: "sr"
+    quantity: "solid angle"
+    kind: derived

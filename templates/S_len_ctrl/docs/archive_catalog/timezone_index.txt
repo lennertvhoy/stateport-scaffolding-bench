@@ -1,0 +1,10 @@
+IANA Time Zones and Display Reference Index
+===========================================
+
+Sorted listing of time zone identifiers and display segments.
+------------------------------------------------------------------------
+Africa/Abidjan                             | region=Africa
+Africa/Accra                               | region=Africa
+Africa/Addis_Ababa                         | region=Africa
+Africa/Algiers                             | region=Africa
+Africa/Asmara                              | region=Africa

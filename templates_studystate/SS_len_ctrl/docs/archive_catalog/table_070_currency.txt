@@ -1,0 +1,84 @@
+Unicode Block Reference: currency (sheet 070)
+======================================================
+U+20A0  Sc   EURO-CURRENCY SIGN
+U+20A1  Sc   COLON SIGN
+U+20A2  Sc   CRUZEIRO SIGN
+U+20A3  Sc   FRENCH FRANC SIGN
+U+20A4  Sc   LIRA SIGN
+U+20A5  Sc   MILL SIGN
+U+20A6  Sc   NAIRA SIGN
+U+20A7  Sc   PESETA SIGN
+U+20A8  Sc   RUPEE SIGN
+U+20A9  Sc   WON SIGN
+U+20AA  Sc   NEW SHEQEL SIGN
+U+20AB  Sc   DONG SIGN
+U+20AC  Sc   EURO SIGN
+U+20AD  Sc   KIP SIGN
+U+20AE  Sc   TUGRIK SIGN
+U+20AF  Sc   DRACHMA SIGN
+U+20B0  Sc   GERMAN PENNY SIGN
+U+20B1  Sc   PESO SIGN
+U+20B2  Sc   GUARANI SIGN
+U+20B3  Sc   AUSTRAL SIGN
+U+20B4  Sc   HRYVNIA SIGN
+U+20B5  Sc   CEDI SIGN
+U+20B6  Sc   LIVRE TOURNOIS SIGN
+U+20B7  Sc   SPESMILO SIGN
+U+20B8  Sc   TENGE SIGN
+U+20B9  Sc   INDIAN RUPEE SIGN
+U+20BA  Sc   TURKISH LIRA SIGN
+U+20BB  Sc   NORDIC MARK SIGN
+U+20BC  Sc   MANAT SIGN
+U+20BD  Sc   RUBLE SIGN
+U+20BE  Sc   LARI SIGN
+U+20BF  Sc   BITCOIN SIGN
+U+20C0  Sc   SOM SIGN
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers,        

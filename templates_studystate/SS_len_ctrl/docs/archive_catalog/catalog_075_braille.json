@@ -1,0 +1,193 @@
+{
+  "block": "braille",
+  "catalog": "archive-075",
+  "entries": [
+    {
+      "category": "So",
+      "codepoint": "U+2800",
+      "name": "BRAILLE PATTERN BLANK"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2801",
+      "name": "BRAILLE PATTERN DOTS-1"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2802",
+      "name": "BRAILLE PATTERN DOTS-2"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2803",
+      "name": "BRAILLE PATTERN DOTS-12"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2804",
+      "name": "BRAILLE PATTERN DOTS-3"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2805",
+      "name": "BRAILLE PATTERN DOTS-13"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2806",
+      "name": "BRAILLE PATTERN DOTS-23"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2807",
+      "name": "BRAILLE PATTERN DOTS-123"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2808",
+      "name": "BRAILLE PATTERN DOTS-4"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2809",
+      "name": "BRAILLE PATTERN DOTS-14"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+280A",
+      "name": "BRAILLE PATTERN DOTS-24"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+280B",
+      "name": "BRAILLE PATTERN DOTS-124"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+280C",
+      "name": "BRAILLE PATTERN DOTS-34"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+280D",
+      "name": "BRAILLE PATTERN DOTS-134"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+280E",
+      "name": "BRAILLE PATTERN DOTS-234"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+280F",
+      "name": "BRAILLE PATTERN DOTS-1234"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2810",
+      "name": "BRAILLE PATTERN DOTS-5"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2811",
+      "name": "BRAILLE PATTERN DOTS-15"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2812",
+      "name": "BRAILLE PATTERN DOTS-25"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2813",
+      "name": "BRAILLE PATTERN DOTS-125"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2814",
+      "name": "BRAILLE PATTERN DOTS-35"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2815",
+      "name": "BRAILLE PATTERN DOTS-135"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2816",
+      "name": "BRAILLE PATTERN DOTS-235"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2817",
+      "name": "BRAILLE PATTERN DOTS-1235"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2818",
+      "name": "BRAILLE PATTERN DOTS-45"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2819",
+      "name": "BRAILLE PATTERN DOTS-145"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+281A",
+      "name": "BRAILLE PATTERN DOTS-245"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+281B",
+      "name": "BRAILLE PATTERN DOTS-1245"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+281C",
+      "name": "BRAILLE PATTERN DOTS-345"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+281D",
+      "name": "BRAILLE PATTERN DOTS-1345"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+281E",
+      "name": "BRAILLE PATTERN DOTS-2345"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+281F",
+      "name": "BRAILLE PATTERN DOTS-12345"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2820",
+      "name": "BRAILLE PATTERN DOTS-6"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2821",
+      "name": "BRAILLE PATTERN DOTS-16"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2822",
+      "name": "BRAILLE PATTERN DOTS-26"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2823",
+      "name": "BRAILLE PATTERN DOTS-126"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2824",
+      "name": "BRAILLE PATTERN DOTS-36"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Re"
+}

@@ -1,0 +1,1287 @@
+{
+  "block": "Latin Extended-A",
+  "range": "U+0100..U+017F",
+  "count": 128,
+  "characters": [
+    {
+      "code_point": "U+0100",
+      "decimal": 256,
+      "hex": "0x0100",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER A WITH MACRON"
+    },
+    {
+      "code_point": "U+0101",
+      "decimal": 257,
+      "hex": "0x0101",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER A WITH MACRON"
+    },
+    {
+      "code_point": "U+0102",
+      "decimal": 258,
+      "hex": "0x0102",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER A WITH BREVE"
+    },
+    {
+      "code_point": "U+0103",
+      "decimal": 259,
+      "hex": "0x0103",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER A WITH BREVE"
+    },
+    {
+      "code_point": "U+0104",
+      "decimal": 260,
+      "hex": "0x0104",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER A WITH OGONEK"
+    },
+    {
+      "code_point": "U+0105",
+      "decimal": 261,
+      "hex": "0x0105",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER A WITH OGONEK"
+    },
+    {
+      "code_point": "U+0106",
+      "decimal": 262,
+      "hex": "0x0106",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER C WITH ACUTE"
+    },
+    {
+      "code_point": "U+0107",
+      "decimal": 263,
+      "hex": "0x0107",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER C WITH ACUTE"
+    },
+    {
+      "code_point": "U+0108",
+      "decimal": 264,
+      "hex": "0x0108",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER C WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0109",
+      "decimal": 265,
+      "hex": "0x0109",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER C WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+010A",
+      "decimal": 266,
+      "hex": "0x010a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER C WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+010B",
+      "decimal": 267,
+      "hex": "0x010b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER C WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+010C",
+      "decimal": 268,
+      "hex": "0x010c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER C WITH CARON"
+    },
+    {
+      "code_point": "U+010D",
+      "decimal": 269,
+      "hex": "0x010d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER C WITH CARON"
+    },
+    {
+      "code_point": "U+010E",
+      "decimal": 270,
+      "hex": "0x010e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER D WITH CARON"
+    },
+    {
+      "code_point": "U+010F",
+      "decimal": 271,
+      "hex": "0x010f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER D WITH CARON"
+    },
+    {
+      "code_point": "U+0110",
+      "decimal": 272,
+      "hex": "0x0110",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER D WITH STROKE"
+    },
+    {
+      "code_point": "U+0111",
+      "decimal": 273,
+      "hex": "0x0111",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER D WITH STROKE"
+    },
+    {
+      "code_point": "U+0112",
+      "decimal": 274,
+      "hex": "0x0112",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER E WITH MACRON"
+    },
+    {
+      "code_point": "U+0113",
+      "decimal": 275,
+      "hex": "0x0113",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER E WITH MACRON"
+    },
+    {
+      "code_point": "U+0114",
+      "decimal": 276,
+      "hex": "0x0114",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER E WITH BREVE"
+    },
+    {
+      "code_point": "U+0115",
+      "decimal": 277,
+      "hex": "0x0115",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER E WITH BREVE"
+    },
+    {
+      "code_point": "U+0116",
+      "decimal": 278,
+      "hex": "0x0116",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER E WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+0117",
+      "decimal": 279,
+      "hex": "0x0117",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER E WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+0118",
+      "decimal": 280,
+      "hex": "0x0118",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER E WITH OGONEK"
+    },
+    {
+      "code_point": "U+0119",
+      "decimal": 281,
+      "hex": "0x0119",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER E WITH OGONEK"
+    },
+    {
+      "code_point": "U+011A",
+      "decimal": 282,
+      "hex": "0x011a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER E WITH CARON"
+    },
+    {
+      "code_point": "U+011B",
+      "decimal": 283,
+      "hex": "0x011b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER E WITH CARON"
+    },
+    {
+      "code_point": "U+011C",
+      "decimal": 284,
+      "hex": "0x011c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER G WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+011D",
+      "decimal": 285,
+      "hex": "0x011d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER G WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+011E",
+      "decimal": 286,
+      "hex": "0x011e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER G WITH BREVE"
+    },
+    {
+      "code_point": "U+011F",
+      "decimal": 287,
+      "hex": "0x011f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER G WITH BREVE"
+    },
+    {
+      "code_point": "U+0120",
+      "decimal": 288,
+      "hex": "0x0120",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER G WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+0121",
+      "decimal": 289,
+      "hex": "0x0121",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER G WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+0122",
+      "decimal": 290,
+      "hex": "0x0122",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER G WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0123",
+      "decimal": 291,
+      "hex": "0x0123",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER G WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0124",
+      "decimal": 292,
+      "hex": "0x0124",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER H WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0125",
+      "decimal": 293,
+      "hex": "0x0125",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER H WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0126",
+      "decimal": 294,
+      "hex": "0x0126",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER H WITH STROKE"
+    },
+    {
+      "code_point": "U+0127",
+      "decimal": 295,
+      "hex": "0x0127",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER H WITH STROKE"
+    },
+    {
+      "code_point": "U+0128",
+      "decimal": 296,
+      "hex": "0x0128",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER I WITH TILDE"
+    },
+    {
+      "code_point": "U+0129",
+      "decimal": 297,
+      "hex": "0x0129",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER I WITH TILDE"
+    },
+    {
+      "code_point": "U+012A",
+      "decimal": 298,
+      "hex": "0x012a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER I WITH MACRON"
+    },
+    {
+      "code_point": "U+012B",
+      "decimal": 299,
+      "hex": "0x012b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER I WITH MACRON"
+    },
+    {
+      "code_point": "U+012C",
+      "decimal": 300,
+      "hex": "0x012c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER I WITH BREVE"
+    },
+    {
+      "code_point": "U+012D",
+      "decimal": 301,
+      "hex": "0x012d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER I WITH BREVE"
+    },
+    {
+      "code_point": "U+012E",
+      "decimal": 302,
+      "hex": "0x012e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER I WITH OGONEK"
+    },
+    {
+      "code_point": "U+012F",
+      "decimal": 303,
+      "hex": "0x012f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER I WITH OGONEK"
+    },
+    {
+      "code_point": "U+0130",
+      "decimal": 304,
+      "hex": "0x0130",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER I WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+0131",
+      "decimal": 305,
+      "hex": "0x0131",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER DOTLESS I"
+    },
+    {
+      "code_point": "U+0132",
+      "decimal": 306,
+      "hex": "0x0132",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LIGATURE IJ"
+    },
+    {
+      "code_point": "U+0133",
+      "decimal": 307,
+      "hex": "0x0133",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LIGATURE IJ"
+    },
+    {
+      "code_point": "U+0134",
+      "decimal": 308,
+      "hex": "0x0134",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER J WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0135",
+      "decimal": 309,
+      "hex": "0x0135",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER J WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0136",
+      "decimal": 310,
+      "hex": "0x0136",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER K WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0137",
+      "decimal": 311,
+      "hex": "0x0137",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER K WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0138",
+      "decimal": 312,
+      "hex": "0x0138",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER KRA"
+    },
+    {
+      "code_point": "U+0139",
+      "decimal": 313,
+      "hex": "0x0139",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER L WITH ACUTE"
+    },
+    {
+      "code_point": "U+013A",
+      "decimal": 314,
+      "hex": "0x013a",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER L WITH ACUTE"
+    },
+    {
+      "code_point": "U+013B",
+      "decimal": 315,
+      "hex": "0x013b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER L WITH CEDILLA"
+    },
+    {
+      "code_point": "U+013C",
+      "decimal": 316,
+      "hex": "0x013c",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER L WITH CEDILLA"
+    },
+    {
+      "code_point": "U+013D",
+      "decimal": 317,
+      "hex": "0x013d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER L WITH CARON"
+    },
+    {
+      "code_point": "U+013E",
+      "decimal": 318,
+      "hex": "0x013e",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER L WITH CARON"
+    },
+    {
+      "code_point": "U+013F",
+      "decimal": 319,
+      "hex": "0x013f",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER L WITH MIDDLE DOT"
+    },
+    {
+      "code_point": "U+0140",
+      "decimal": 320,
+      "hex": "0x0140",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER L WITH MIDDLE DOT"
+    },
+    {
+      "code_point": "U+0141",
+      "decimal": 321,
+      "hex": "0x0141",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER L WITH STROKE"
+    },
+    {
+      "code_point": "U+0142",
+      "decimal": 322,
+      "hex": "0x0142",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER L WITH STROKE"
+    },
+    {
+      "code_point": "U+0143",
+      "decimal": 323,
+      "hex": "0x0143",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER N WITH ACUTE"
+    },
+    {
+      "code_point": "U+0144",
+      "decimal": 324,
+      "hex": "0x0144",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER N WITH ACUTE"
+    },
+    {
+      "code_point": "U+0145",
+      "decimal": 325,
+      "hex": "0x0145",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER N WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0146",
+      "decimal": 326,
+      "hex": "0x0146",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER N WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0147",
+      "decimal": 327,
+      "hex": "0x0147",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER N WITH CARON"
+    },
+    {
+      "code_point": "U+0148",
+      "decimal": 328,
+      "hex": "0x0148",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER N WITH CARON"
+    },
+    {
+      "code_point": "U+0149",
+      "decimal": 329,
+      "hex": "0x0149",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER N PRECEDED BY APOSTROPHE"
+    },
+    {
+      "code_point": "U+014A",
+      "decimal": 330,
+      "hex": "0x014a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER ENG"
+    },
+    {
+      "code_point": "U+014B",
+      "decimal": 331,
+      "hex": "0x014b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER ENG"
+    },
+    {
+      "code_point": "U+014C",
+      "decimal": 332,
+      "hex": "0x014c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER O WITH MACRON"
+    },
+    {
+      "code_point": "U+014D",
+      "decimal": 333,
+      "hex": "0x014d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER O WITH MACRON"
+    },
+    {
+      "code_point": "U+014E",
+      "decimal": 334,
+      "hex": "0x014e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER O WITH BREVE"
+    },
+    {
+      "code_point": "U+014F",
+      "decimal": 335,
+      "hex": "0x014f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER O WITH BREVE"
+    },
+    {
+      "code_point": "U+0150",
+      "decimal": 336,
+      "hex": "0x0150",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER O WITH DOUBLE ACUTE"
+    },
+    {
+      "code_point": "U+0151",
+      "decimal": 337,
+      "hex": "0x0151",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER O WITH DOUBLE ACUTE"
+    },
+    {
+      "code_point": "U+0152",
+      "decimal": 338,
+      "hex": "0x0152",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LIGATURE OE"
+    },
+    {
+      "code_point": "U+0153",
+      "decimal": 339,
+      "hex": "0x0153",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LIGATURE OE"
+    },
+    {
+      "code_point": "U+0154",
+      "decimal": 340,
+      "hex": "0x0154",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER R WITH ACUTE"
+    },
+    {
+      "code_point": "U+0155",
+      "decimal": 341,
+      "hex": "0x0155",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER R WITH ACUTE"
+    },
+    {
+      "code_point": "U+0156",
+      "decimal": 342,
+      "hex": "0x0156",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER R WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0157",
+      "decimal": 343,
+      "hex": "0x0157",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER R WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0158",
+      "decimal": 344,
+      "hex": "0x0158",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER R WITH CARON"
+    },
+    {
+      "code_point": "U+0159",
+      "decimal": 345,
+      "hex": "0x0159",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER R WITH CARON"
+    },
+    {
+      "code_point": "U+015A",
+      "decimal": 346,
+      "hex": "0x015a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER S WITH ACUTE"
+    },
+    {
+      "code_point": "U+015B",
+      "decimal": 347,
+      "hex": "0x015b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER S WITH ACUTE"
+    },
+    {
+      "code_point": "U+015C",
+      "decimal": 348,
+      "hex": "0x015c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER S WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+015D",
+      "decimal": 349,
+      "hex": "0x015d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER S WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+015E",
+      "decimal": 350,
+      "hex": "0x015e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER S WITH CEDILLA"
+    },
+    {
+      "code_point": "U+015F",
+      "decimal": 351,
+      "hex": "0x015f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER S WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0160",
+      "decimal": 352,
+      "hex": "0x0160",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER S WITH CARON"
+    },
+    {
+      "code_point": "U+0161",
+      "decimal": 353,
+      "hex": "0x0161",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER S WITH CARON"
+    },
+    {
+      "code_point": "U+0162",
+      "decimal": 354,
+      "hex": "0x0162",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER T WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0163",
+      "decimal": 355,
+      "hex": "0x0163",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER T WITH CEDILLA"
+    },
+    {
+      "code_point": "U+0164",
+      "decimal": 356,
+      "hex": "0x0164",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER T WITH CARON"
+    },
+    {
+      "code_point": "U+0165",
+      "decimal": 357,
+      "hex": "0x0165",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER T WITH CARON"
+    },
+    {
+      "code_point": "U+0166",
+      "decimal": 358,
+      "hex": "0x0166",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER T WITH STROKE"
+    },
+    {
+      "code_point": "U+0167",
+      "decimal": 359,
+      "hex": "0x0167",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER T WITH STROKE"
+    },
+    {
+      "code_point": "U+0168",
+      "decimal": 360,
+      "hex": "0x0168",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER U WITH TILDE"
+    },
+    {
+      "code_point": "U+0169",
+      "decimal": 361,
+      "hex": "0x0169",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER U WITH TILDE"
+    },
+    {
+      "code_point": "U+016A",
+      "decimal": 362,
+      "hex": "0x016a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER U WITH MACRON"
+    },
+    {
+      "code_point": "U+016B",
+      "decimal": 363,
+      "hex": "0x016b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER U WITH MACRON"
+    },
+    {
+      "code_point": "U+016C",
+      "decimal": 364,
+      "hex": "0x016c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER U WITH BREVE"
+    },
+    {
+      "code_point": "U+016D",
+      "decimal": 365,
+      "hex": "0x016d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER U WITH BREVE"
+    },
+    {
+      "code_point": "U+016E",
+      "decimal": 366,
+      "hex": "0x016e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER U WITH RING ABOVE"
+    },
+    {
+      "code_point": "U+016F",
+      "decimal": 367,
+      "hex": "0x016f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER U WITH RING ABOVE"
+    },
+    {
+      "code_point": "U+0170",
+      "decimal": 368,
+      "hex": "0x0170",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER U WITH DOUBLE ACUTE"
+    },
+    {
+      "code_point": "U+0171",
+      "decimal": 369,
+      "hex": "0x0171",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER U WITH DOUBLE ACUTE"
+    },
+    {
+      "code_point": "U+0172",
+      "decimal": 370,
+      "hex": "0x0172",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER U WITH OGONEK"
+    },
+    {
+      "code_point": "U+0173",
+      "decimal": 371,
+      "hex": "0x0173",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER U WITH OGONEK"
+    },
+    {
+      "code_point": "U+0174",
+      "decimal": 372,
+      "hex": "0x0174",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER W WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0175",
+      "decimal": 373,
+      "hex": "0x0175",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER W WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0176",
+      "decimal": 374,
+      "hex": "0x0176",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER Y WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0177",
+      "decimal": 375,
+      "hex": "0x0177",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER Y WITH CIRCUMFLEX"
+    },
+    {
+      "code_point": "U+0178",
+      "decimal": 376,
+      "hex": "0x0178",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER Y WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+0179",
+      "decimal": 377,
+      "hex": "0x0179",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER Z WITH ACUTE"
+    },
+    {
+      "code_point": "U+017A",
+      "decimal": 378,
+      "hex": "0x017a",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER Z WITH ACUTE"
+    },
+    {
+      "code_point": "U+017B",
+      "decimal": 379,
+      "hex": "0x017b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER Z WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+017C",
+      "decimal": 380,
+      "hex": "0x017c",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER Z WITH DOT ABOVE"
+    },
+    {
+      "code_point": "U+017D",
+      "decimal": 381,
+      "hex": "0x017d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CAPITAL LETTER Z WITH CARON"
+    },
+    {
+      "code_point": "U+017E",
+      "decimal": 382,
+      "hex": "0x017e",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER Z WITH CARON"
+    },
+    {
+      "code_point": "U+017F",
+      "decimal": 383,
+      "hex": "0x017f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN SMALL LETTER LONG S"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+# PROJECT_DNA.yaml - Canonical architecture blueprint
+
+version: "projectstate-template-v5"
+schema_version: "1.0"
+
+product:
+  name: "bench-target"
+  one_sentence: "Project using the ProjectState Template workflow."
+
+truth_rules:
+  contract_files:
+    agents: AGENTS.md
+    status: STATUS.md
+    project_state: PROJECT_STATE.yaml
+    project_dna: PROJECT_DNA.yaml
+    next_actions: NEXT_ACTIONS.md
+    backlog: BACKLOG.md
+    worklog: WORKLOG.md
+
+  hard_rules:
+    - no_fake_completeness
+    - no_history_in_live_state
+    - evidence_required_for_user_facing_claims
+    - runtime_identity_required_for_user_facing_acceptance
+    - quality_gates_required_for_user_or_operator_facing_closure
+    - bad_events_become_incidents_and_regression_fixtures
+    - repo_truth_and_runtime_truth_are_separate
+    - handoffs_are_claims_not_verified_truth
+    - negative_search_results_do_not_prove_nonexistence
+    - active_queue_remains_short
+
+architecture:
+  state: PROJECT_STATE.yaml is canonical current truth
+  evidence: artifacts prove claims across truth boundaries
+  history: WORKLOG.md records completed work
+
+invariants:
+  - "STATUS.md stays short and current."
+  - "PROJECT_STATE.yaml stores structured live truth only."
+  - "PROJECT_DNA.yaml changes slowly."
+  - "NEXT_ACTIONS.md contains open work only."
+  - "BACKLOG.md assigns stable backlog IDs."
+  - "Accepted user-facing milestones are frozen to source, runtime, and evidence."
+  - "WORKLOG.md is append-only."
+  - "Implemented, validated, closure-grade, and accepted are distinct states."
+  - "A slice cannot close only because its own checklist passed."
+  - "P0 product behavior failures trigger quality_freeze or incident_response until the freeze condition is addressed."
+  - "Non-trivial fixes name and test a durable anti-brittleness invariant."
+
+governance:
+  hygiene_check: scripts/check_state_docs.py
+  schema_validation: scripts/projectstate_validate_schema.py
+  quality_gate: scripts/projectstate_quality_gate.py

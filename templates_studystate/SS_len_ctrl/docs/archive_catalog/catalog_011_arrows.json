@@ -1,0 +1,193 @@
+{
+  "block": "arrows",
+  "catalog": "archive-011",
+  "entries": [
+    {
+      "category": "Sm",
+      "codepoint": "U+2190",
+      "name": "LEFTWARDS ARROW"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+2191",
+      "name": "UPWARDS ARROW"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+2192",
+      "name": "RIGHTWARDS ARROW"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+2193",
+      "name": "DOWNWARDS ARROW"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+2194",
+      "name": "LEFT RIGHT ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2195",
+      "name": "UP DOWN ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2196",
+      "name": "NORTH WEST ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2197",
+      "name": "NORTH EAST ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2198",
+      "name": "SOUTH EAST ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2199",
+      "name": "SOUTH WEST ARROW"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+219A",
+      "name": "LEFTWARDS ARROW WITH STROKE"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+219B",
+      "name": "RIGHTWARDS ARROW WITH STROKE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+219C",
+      "name": "LEFTWARDS WAVE ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+219D",
+      "name": "RIGHTWARDS WAVE ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+219E",
+      "name": "LEFTWARDS TWO HEADED ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+219F",
+      "name": "UPWARDS TWO HEADED ARROW"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+21A0",
+      "name": "RIGHTWARDS TWO HEADED ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21A1",
+      "name": "DOWNWARDS TWO HEADED ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21A2",
+      "name": "LEFTWARDS ARROW WITH TAIL"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+21A3",
+      "name": "RIGHTWARDS ARROW WITH TAIL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21A4",
+      "name": "LEFTWARDS ARROW FROM BAR"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21A5",
+      "name": "UPWARDS ARROW FROM BAR"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+21A6",
+      "name": "RIGHTWARDS ARROW FROM BAR"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21A7",
+      "name": "DOWNWARDS ARROW FROM BAR"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21A8",
+      "name": "UP DOWN ARROW WITH BASE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21A9",
+      "name": "LEFTWARDS ARROW WITH HOOK"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21AA",
+      "name": "RIGHTWARDS ARROW WITH HOOK"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21AB",
+      "name": "LEFTWARDS ARROW WITH LOOP"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21AC",
+      "name": "RIGHTWARDS ARROW WITH LOOP"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21AD",
+      "name": "LEFT RIGHT WAVE ARROW"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+21AE",
+      "name": "LEFT RIGHT ARROW WITH STROKE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21AF",
+      "name": "DOWNWARDS ZIGZAG ARROW"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21B0",
+      "name": "UPWARDS ARROW WITH TIP LEFTWARDS"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21B1",
+      "name": "UPWARDS ARROW WITH TIP RIGHTWARDS"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21B2",
+      "name": "DOWNWARDS ARROW WITH TIP LEFTWARDS"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21B3",
+      "name": "DOWNWARDS ARROW WITH TIP RIGHTWARDS"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+21B4",
+      "name": "RIGHTWARDS ARROW WITH CORNER DOWNWARDS"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Refere"
+}

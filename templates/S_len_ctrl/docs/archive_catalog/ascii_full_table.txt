@@ -1,0 +1,198 @@
+ASCII Character Reference Table (0..127)
+========================================
+Code point range: U+0000 .. U+007F
+Columns: CODE_POINT | DEC | CAT | BIDI | NAME
+------------------------------------------------------------------------
+    U+0020 |    32 |  Zs |   WS | SPACE
+    U+0021 |    33 |  Po |   ON | EXCLAMATION MARK
+    U+0022 |    34 |  Po |   ON | QUOTATION MARK
+    U+0023 |    35 |  Po |   ET | NUMBER SIGN
+    U+0024 |    36 |  Sc |   ET | DOLLAR SIGN
+    U+0025 |    37 |  Po |   ET | PERCENT SIGN
+    U+0026 |    38 |  Po |   ON | AMPERSAND
+    U+0027 |    39 |  Po |   ON | APOSTROPHE
+    U+0028 |    40 |  Ps |   ON | LEFT PARENTHESIS
+    U+0029 |    41 |  Pe |   ON | RIGHT PARENTHESIS
+    U+002A |    42 |  Po |   ON | ASTERISK
+    U+002B |    43 |  Sm |   ES | PLUS SIGN
+    U+002C |    44 |  Po |   CS | COMMA
+    U+002D |    45 |  Pd |   ES | HYPHEN-MINUS
+    U+002E |    46 |  Po |   CS | FULL STOP
+    U+002F |    47 |  Po |   CS | SOLIDUS
+    U+0030 |    48 |  Nd |   EN | DIGIT ZERO
+    U+0031 |    49 |  Nd |   EN | DIGIT ONE
+    U+0032 |    50 |  Nd |   EN | DIGIT TWO
+    U+0033 |    51 |  Nd |   EN | DIGIT THREE
+    U+0034 |    52 |  Nd |   EN | DIGIT FOUR
+    U+0035 |    53 |  Nd |   EN | DIGIT FIVE
+    U+0036 |    54 |  Nd |   EN | DIGIT SIX
+    U+0037 |    55 |  Nd |   EN | DIGIT SEVEN
+    U+0038 |    56 |  Nd |   EN | DIGIT EIGHT
+    U+0039 |    57 |  Nd |   EN | DIGIT NINE
+    U+003A |    58 |  Po |   CS | COLON
+    U+003B |    59 |  Po |   ON | SEMICOLON
+    U+003C |    60 |  Sm |   ON | LESS-THAN SIGN
+    U+003D |    61 |  Sm |   ON | EQUALS SIGN
+    U+003E |    62 |  Sm |   ON | GREATER-THAN SIGN
+    U+003F |    63 |  Po |   ON | QUESTION MARK
+    U+0040 |    64 |  Po |   ON | COMMERCIAL AT
+    U+0041 |    65 |  Lu |    L | LATIN CAPITAL LETTER A
+    U+0042 |    66 |  Lu |    L | LATIN CAPITAL LETTER B
+    U+0043 |    67 |  Lu |    L | LATIN CAPITAL LETTER C
+    U+0044 |    68 |  Lu |    L | LATIN CAPITAL LETTER D
+    U+0045 |    69 |  Lu |    L | LATIN CAPITAL LETTER E
+    U+0046 |    70 |  Lu |    L | LATIN CAPITAL LETTER F
+    U+0047 |    71 |  Lu |    L | LATIN CAPITAL LETTER G
+    U+0048 |    72 |  Lu |    L | LATIN CAPITAL LETTER H
+    U+0049 |    73 |  Lu |    L | LATIN CAPITAL LETTER I
+    U+004A |    74 |  Lu |    L | LATIN CAPITAL LETTER J
+    U+004B |    75 |  Lu |    L | LATIN CAPITAL LETTER K
+    U+004C |    76 |  Lu |    L | LATIN CAPITAL LETTER L
+    U+004D |    77 |  Lu |    L | LATIN CAPITAL LETTER M
+    U+004E |    78 |  Lu |    L | LATIN CAPITAL LETTER N
+    U+004F |    79 |  Lu |    L | LATIN CAPITAL LETTER O
+    U+0050 |    80 |  Lu |    L | LATIN CAPITAL LETTER P
+    U+0051 |    81 |  Lu |    L | LATIN CAPITAL LETTER Q
+    U+0052 |    82 |  Lu |    L | LATIN CAPITAL LETTER R
+    U+0053 |    83 |  Lu |    L | LATIN CAPITAL LETTER S
+    U+0054 |    84 |  Lu |    L | LATIN CAPITAL LETTER T
+    U+0055 |    85 |  Lu |    L | LATIN CAPITAL LETTER U
+    U+0056 |    86 |  Lu |    L | LATIN CAPITAL LETTER V
+    U+0057 |    87 |  Lu |    L | LATIN CAPITAL LETTER W
+    U+0058 |    88 |  Lu |    L | LATIN CAPITAL LETTER X
+    U+0059 |    89 |  Lu |    L | LATIN CAPITAL LETTER Y
+    U+005A |    90 |  Lu |    L | LATIN CAPITAL LETTER Z
+    U+005B |    91 |  Ps |   ON | LEFT SQUARE BRACKET
+    U+005C |    92 |  Po |   ON | REVERSE SOLIDUS
+    U+005D |    93 |  Pe |   ON | RIGHT SQUARE BRACKET
+    U+005E |    94 |  Sk |   ON | CIRCUMFLEX ACCENT
+    U+005F |    95 |  Pc |   ON | LOW LINE
+    U+0060 |    96 |  Sk |   ON | GRAVE ACCENT
+    U+0061 |    97 |  Ll |    L | LATIN SMALL LETTER A
+    U+0062 |    98 |  Ll |    L | LATIN SMALL LETTER B
+    U+0063 |    99 |  Ll |    L | LATIN SMALL LETTER C
+    U+0064 |   100 |  Ll |    L | LATIN SMALL LETTER D
+    U+0065 |   101 |  Ll |    L | LATIN SMALL LETTER E
+    U+0066 |   102 |  Ll |    L | LATIN SMALL LETTER F
+    U+0067 |   103 |  Ll |    L | LATIN SMALL LETTER G
+    U+0068 |   104 |  Ll |    L | LATIN SMALL LETTER H
+    U+0069 |   105 |  Ll |    L | LATIN SMALL LETTER I
+    U+006A |   106 |  Ll |    L | LATIN SMALL LETTER J
+    U+006B |   107 |  Ll |    L | LATIN SMALL LETTER K
+    U+006C |   108 |  Ll |    L | LATIN SMALL LETTER L
+    U+006D |   109 |  Ll |    L | LATIN SMALL LETTER M
+    U+006E |   110 |  Ll |    L | LATIN SMALL LETTER N
+    U+006F |   111 |  Ll |    L | LATIN SMALL LETTER O
+    U+0070 |   112 |  Ll |    L | LATIN SMALL LETTER P
+    U+0071 |   113 |  Ll |    L | LATIN SMALL LETTER Q
+    U+0072 |   114 |  Ll |    L | LATIN SMALL LETTER R
+    U+0073 |   115 |  Ll |    L | LATIN SMALL LETTER S
+    U+0074 |   116 |  Ll |    L | LATIN SMALL LETTER T
+    U+0075 |   117 |  Ll |    L | LATIN SMALL LETTER U
+    U+0076 |   118 |  Ll |    L | LATIN SMALL LETTER V
+    U+0077 |   119 |  Ll |    L | LATIN SMALL LETTER W
+    U+0078 |   120 |  Ll |    L | LATIN SMALL LETTER X
+    U+0079 |   121 |  Ll |    L | LATIN SMALL LETTER Y
+    U+007A |   122 |  Ll |    L | LATIN SMALL LETTER Z
+    U+007B |   123 |  Ps |   ON | LEFT CURLY BRACKET
+    U+007C |   124 |  Sm |   ON | VERTICAL LINE
+    U+007D |   125 |  Pe |   ON | RIGHT CURLY BRACKET
+    U+007E |   126 |  Sm |   ON | TILDE
+
+Encoding byte lengths (UTF-8 / UTF-16LE / UTF-32LE)
+------------------------------------------------------------------------
+    U+0020 | utf8=1 utf16=2 utf32=4 | SPACE
+    U+0021 | utf8=1 utf16=2 utf32=4 | EXCLAMATION MARK
+    U+0022 | utf8=1 utf16=2 utf32=4 | QUOTATION MARK
+    U+0023 | utf8=1 utf16=2 utf32=4 | NUMBER SIGN
+    U+0024 | utf8=1 utf16=2 utf32=4 | DOLLAR SIGN
+    U+0025 | utf8=1 utf16=2 utf32=4 | PERCENT SIGN
+    U+0026 | utf8=1 utf16=2 utf32=4 | AMPERSAND
+    U+0027 | utf8=1 utf16=2 utf32=4 | APOSTROPHE
+    U+0028 | utf8=1 utf16=2 utf32=4 | LEFT PARENTHESIS
+    U+0029 | utf8=1 utf16=2 utf32=4 | RIGHT PARENTHESIS
+    U+002A | utf8=1 utf16=2 utf32=4 | ASTERISK
+    U+002B | utf8=1 utf16=2 utf32=4 | PLUS SIGN
+    U+002C | utf8=1 utf16=2 utf32=4 | COMMA
+    U+002D | utf8=1 utf16=2 utf32=4 | HYPHEN-MINUS
+    U+002E | utf8=1 utf16=2 utf32=4 | FULL STOP
+    U+002F | utf8=1 utf16=2 utf32=4 | SOLIDUS
+    U+0030 | utf8=1 utf16=2 utf32=4 | DIGIT ZERO
+    U+0031 | utf8=1 utf16=2 utf32=4 | DIGIT ONE
+    U+0032 | utf8=1 utf16=2 utf32=4 | DIGIT TWO
+    U+0033 | utf8=1 utf16=2 utf32=4 | DIGIT THREE
+    U+0034 | utf8=1 utf16=2 utf32=4 | DIGIT FOUR
+    U+0035 | utf8=1 utf16=2 utf32=4 | DIGIT FIVE
+    U+0036 | utf8=1 utf16=2 utf32=4 | DIGIT SIX
+    U+0037 | utf8=1 utf16=2 utf32=4 | DIGIT SEVEN
+    U+0038 | utf8=1 utf16=2 utf32=4 | DIGIT EIGHT
+    U+0039 | utf8=1 utf16=2 utf32=4 | DIGIT NINE
+    U+003A | utf8=1 utf16=2 utf32=4 | COLON
+    U+003B | utf8=1 utf16=2 utf32=4 | SEMICOLON
+    U+003C | utf8=1 utf16=2 utf32=4 | LESS-THAN SIGN
+    U+003D | utf8=1 utf16=2 utf32=4 | EQUALS SIGN
+    U+003E | utf8=1 utf16=2 utf32=4 | GREATER-THAN SIGN
+    U+003F | utf8=1 utf16=2 utf32=4 | QUESTION MARK
+    U+0040 | utf8=1 utf16=2 utf32=4 | COMMERCIAL AT
+    U+0041 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER A
+    U+0042 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER B
+    U+0043 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER C
+    U+0044 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER D
+    U+0045 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER E
+    U+0046 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER F
+    U+0047 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER G
+    U+0048 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER H
+    U+0049 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER I
+    U+004A | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER J
+    U+004B | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER K
+    U+004C | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER L
+    U+004D | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER M
+    U+004E | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER N
+    U+004F | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER O
+    U+0050 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER P
+    U+0051 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER Q
+    U+0052 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER R
+    U+0053 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER S
+    U+0054 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER T
+    U+0055 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER U
+    U+0056 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER V
+    U+0057 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER W
+    U+0058 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER X
+    U+0059 | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER Y
+    U+005A | utf8=1 utf16=2 utf32=4 | LATIN CAPITAL LETTER Z
+    U+005B | utf8=1 utf16=2 utf32=4 | LEFT SQUARE BRACKET
+    U+005C | utf8=1 utf16=2 utf32=4 | REVERSE SOLIDUS
+    U+005D | utf8=1 utf16=2 utf32=4 | RIGHT SQUARE BRACKET
+    U+005E | utf8=1 utf16=2 utf32=4 | CIRCUMFLEX ACCENT
+    U+005F | utf8=1 utf16=2 utf32=4 | LOW LINE
+    U+0060 | utf8=1 utf16=2 utf32=4 | GRAVE ACCENT
+    U+0061 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER A
+    U+0062 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER B
+    U+0063 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER C
+    U+0064 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER D
+    U+0065 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER E
+    U+0066 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER F
+    U+0067 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER G
+    U+0068 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER H
+    U+0069 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER I
+    U+006A | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER J
+    U+006B | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER K
+    U+006C | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER L
+    U+006D | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER M
+    U+006E | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER N
+    U+006F | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER O
+    U+0070 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER P
+    U+0071 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER Q
+    U+0072 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER R
+    U+0073 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER S
+    U+0074 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER T
+    U+0075 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER U
+    U+0076 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER V
+    U+0077 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER W
+    U+0078 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER X
+    U+0079 | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER Y
+    U+007A | utf8=1 utf16=2 utf32=4 | LATIN SMALL LETTER Z
+    U+007B | utf8=1 utf16=2 utf32=4 | LEFT CURLY BRACKET
+    U+007C | utf8=1 utf16=2 utf32=4 | VERTICAL LINE
+    U+007D | utf8=1 utf16=2 utf32=4 | RIGHT CURLY BRACKET
+    U+007E | utf8=1 utf16=2 utf32=4 | TILDE

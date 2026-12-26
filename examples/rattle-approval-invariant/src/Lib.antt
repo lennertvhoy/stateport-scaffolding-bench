@@ -1,0 +1,40 @@
+-- Constructive proofs of StatePort's fail-closed approval-gate invariants.
+-- Pure constructive AnTT: zero axioms, zero holes.
+
+pub mod specs
+
+from specs.Contract use
+  ApprovalState,
+  Approved,
+  Expired,
+  GateAction,
+  Approve,
+  Deny,
+  Expire,
+  step,
+  ActionTrace,
+  done,
+  cons,
+  run_trace,
+  is_expired_code,
+  SingleStepExpiredNeverApproved,
+  ExpiredNeverBecomesApproved
+
+-- Constructive constructor discrimination: Expired and Approved are distinct.
+pub expired_ne_approved : ¬ (Id ApprovalState Expired Approved)
+expired_ne_approved e = J {0, 0} ApprovalState Expired (λ s _. is_expired_code s) tt Approved e
+
+-- Single-step proof: no action transitions Expired to Approved.
+pub single_step_expired_never_approved : SingleStepExpiredNeverApproved
+unfolding step
+single_step_expired_never_approved Approve e = expired_ne_approved e
+single_step_expired_never_approved Deny e = expired_ne_approved e
+single_step_expired_never_approved Expire e = expired_ne_approved e
+
+-- Multi-step inductive proof: no finite action trace ever transitions Expired to Approved.
+pub expired_never_becomes_approved : ExpiredNeverBecomesApproved
+unfolding run_trace step
+expired_never_becomes_approved done e = expired_ne_approved e
+expired_never_becomes_approved (cons Approve rest) e = expired_never_becomes_approved rest e
+expired_never_becomes_approved (cons Deny rest) e = expired_never_becomes_approved rest e
+expired_never_becomes_approved (cons Expire rest) e = expired_never_becomes_approved rest e

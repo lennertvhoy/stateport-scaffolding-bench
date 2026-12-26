@@ -1,0 +1,12 @@
+archive_name: neutral-reference-corpus
+edition: "2025.4"
+content_license: CC-BY-4.0
+format_families:
+  - markdown
+  - yaml
+  - json
+  - plain_text
+character_set: utf-8
+line_endings: lf
+executable_files: 0
+notes: Passive technical and scientific reference material assembled for offline reading.

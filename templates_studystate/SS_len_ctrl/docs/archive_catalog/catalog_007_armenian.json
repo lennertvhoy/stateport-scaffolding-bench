@@ -1,0 +1,193 @@
+{
+  "block": "armenian",
+  "catalog": "archive-007",
+  "entries": [
+    {
+      "category": "Lu",
+      "codepoint": "U+0531",
+      "name": "ARMENIAN CAPITAL LETTER AYB"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0532",
+      "name": "ARMENIAN CAPITAL LETTER BEN"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0533",
+      "name": "ARMENIAN CAPITAL LETTER GIM"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0534",
+      "name": "ARMENIAN CAPITAL LETTER DA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0535",
+      "name": "ARMENIAN CAPITAL LETTER ECH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0536",
+      "name": "ARMENIAN CAPITAL LETTER ZA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0537",
+      "name": "ARMENIAN CAPITAL LETTER EH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0538",
+      "name": "ARMENIAN CAPITAL LETTER ET"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0539",
+      "name": "ARMENIAN CAPITAL LETTER TO"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+053A",
+      "name": "ARMENIAN CAPITAL LETTER ZHE"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+053B",
+      "name": "ARMENIAN CAPITAL LETTER INI"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+053C",
+      "name": "ARMENIAN CAPITAL LETTER LIWN"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+053D",
+      "name": "ARMENIAN CAPITAL LETTER XEH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+053E",
+      "name": "ARMENIAN CAPITAL LETTER CA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+053F",
+      "name": "ARMENIAN CAPITAL LETTER KEN"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0540",
+      "name": "ARMENIAN CAPITAL LETTER HO"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0541",
+      "name": "ARMENIAN CAPITAL LETTER JA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0542",
+      "name": "ARMENIAN CAPITAL LETTER GHAD"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0543",
+      "name": "ARMENIAN CAPITAL LETTER CHEH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0544",
+      "name": "ARMENIAN CAPITAL LETTER MEN"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0545",
+      "name": "ARMENIAN CAPITAL LETTER YI"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0546",
+      "name": "ARMENIAN CAPITAL LETTER NOW"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0547",
+      "name": "ARMENIAN CAPITAL LETTER SHA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0548",
+      "name": "ARMENIAN CAPITAL LETTER VO"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0549",
+      "name": "ARMENIAN CAPITAL LETTER CHA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+054A",
+      "name": "ARMENIAN CAPITAL LETTER PEH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+054B",
+      "name": "ARMENIAN CAPITAL LETTER JHEH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+054C",
+      "name": "ARMENIAN CAPITAL LETTER RA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+054D",
+      "name": "ARMENIAN CAPITAL LETTER SEH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+054E",
+      "name": "ARMENIAN CAPITAL LETTER VEW"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+054F",
+      "name": "ARMENIAN CAPITAL LETTER TIWN"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0550",
+      "name": "ARMENIAN CAPITAL LETTER REH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0551",
+      "name": "ARMENIAN CAPITAL LETTER CO"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0552",
+      "name": "ARMENIAN CAPITAL LETTER YIWN"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0553",
+      "name": "ARMENIAN CAPITAL LETTER PIWR"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0554",
+      "name": "ARMENIAN CAPITAL LETTER KEH"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0555",
+      "name": "ARMENIAN CAPITAL LETTER OH"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general"
+}

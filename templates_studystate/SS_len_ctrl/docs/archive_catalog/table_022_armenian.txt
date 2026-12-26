@@ -1,0 +1,118 @@
+Unicode Block Reference: armenian (sheet 022)
+======================================================
+U+0531  Lu   ARMENIAN CAPITAL LETTER AYB
+U+0532  Lu   ARMENIAN CAPITAL LETTER BEN
+U+0533  Lu   ARMENIAN CAPITAL LETTER GIM
+U+0534  Lu   ARMENIAN CAPITAL LETTER DA
+U+0535  Lu   ARMENIAN CAPITAL LETTER ECH
+U+0536  Lu   ARMENIAN CAPITAL LETTER ZA
+U+0537  Lu   ARMENIAN CAPITAL LETTER EH
+U+0538  Lu   ARMENIAN CAPITAL LETTER ET
+U+0539  Lu   ARMENIAN CAPITAL LETTER TO
+U+053A  Lu   ARMENIAN CAPITAL LETTER ZHE
+U+053B  Lu   ARMENIAN CAPITAL LETTER INI
+U+053C  Lu   ARMENIAN CAPITAL LETTER LIWN
+U+053D  Lu   ARMENIAN CAPITAL LETTER XEH
+U+053E  Lu   ARMENIAN CAPITAL LETTER CA
+U+053F  Lu   ARMENIAN CAPITAL LETTER KEN
+U+0540  Lu   ARMENIAN CAPITAL LETTER HO
+U+0541  Lu   ARMENIAN CAPITAL LETTER JA
+U+0542  Lu   ARMENIAN CAPITAL LETTER GHAD
+U+0543  Lu   ARMENIAN CAPITAL LETTER CHEH
+U+0544  Lu   ARMENIAN CAPITAL LETTER MEN
+U+0545  Lu   ARMENIAN CAPITAL LETTER YI
+U+0546  Lu   ARMENIAN CAPITAL LETTER NOW
+U+0547  Lu   ARMENIAN CAPITAL LETTER SHA
+U+0548  Lu   ARMENIAN CAPITAL LETTER VO
+U+0549  Lu   ARMENIAN CAPITAL LETTER CHA
+U+054A  Lu   ARMENIAN CAPITAL LETTER PEH
+U+054B  Lu   ARMENIAN CAPITAL LETTER JHEH
+U+054C  Lu   ARMENIAN CAPITAL LETTER RA
+U+054D  Lu   ARMENIAN CAPITAL LETTER SEH
+U+054E  Lu   ARMENIAN CAPITAL LETTER VEW
+U+054F  Lu   ARMENIAN CAPITAL LETTER TIWN
+U+0550  Lu   ARMENIAN CAPITAL LETTER REH
+U+0551  Lu   ARMENIAN CAPITAL LETTER CO
+U+0552  Lu   ARMENIAN CAPITAL LETTER YIWN
+U+0553  Lu   ARMENIAN CAPITAL LETTER PIWR
+U+0554  Lu   ARMENIAN CAPITAL LETTER KEH
+U+0555  Lu   ARMENIAN CAPITAL LETTER OH
+U+0556  Lu   ARMENIAN CAPITAL LETTER FEH
+U+0559  Lm   ARMENIAN MODIFIER LETTER LEFT HALF RING
+U+055A  Po   ARMENIAN APOSTROPHE
+U+055B  Po   ARMENIAN EMPHASIS MARK
+U+055C  Po   ARMENIAN EXCLAMATION MARK
+U+055D  Po   ARMENIAN COMMA
+U+055E  Po   ARMENIAN QUESTION MARK
+U+055F  Po   ARMENIAN ABBREVIATION MARK
+U+0560  Ll   ARMENIAN SMALL LETTER TURNED AYB
+U+0561  Ll   ARMENIAN SMALL LETTER AYB
+U+0562  Ll   ARMENIAN SMALL LETTER BEN
+U+0563  Ll   ARMENIAN SMALL LETTER GIM
+U+0564  Ll   ARMENIAN SMALL LETTER DA
+U+0565  Ll   ARMENIAN SMALL LETTER ECH
+U+0566  Ll   ARMENIAN SMALL LETTER ZA
+U+0567  Ll   ARMENIAN SMALL LETTER EH
+U+0568  Ll   ARMENIAN SMALL LETTER ET
+U+0569  Ll   ARMENIAN SMALL LETTER TO
+U+056A  Ll   ARMENIAN SMALL LETTER ZHE
+U+056B  Ll   ARMENIAN SMALL LETTER INI
+U+056C  Ll   ARMENIAN SMALL LETTER LIWN
+U+056D  Ll   ARMENIAN SMALL LETTER XEH
+U+056E  Ll   ARMENIAN SMALL LETTER CA
+U+056F  Ll   ARMENIAN SMALL LETTER KEN
+U+0570  Ll   ARMENIAN SMALL LETTER HO
+U+0571  Ll   ARMENIAN SMALL LETTER JA
+U+0572  Ll   ARMENIAN SMALL LETTER GHAD
+U+0573  Ll   ARMENIAN SMALL LETTER CHEH
+U+0574  Ll   ARMENIAN SMALL LETTER MEN
+U+0575  Ll   ARMENIAN SMALL LETTER YI
+U+0576  Ll   ARMENIAN SMALL LETTER NOW
+U+0577  Ll   ARMENIAN SMALL LETTER SHA
+U+0578  Ll   ARMENIAN SMALL LETTER VO
+U+0579  Ll   ARMENIAN SMALL LETTER CHA
+U+057A  Ll   ARMENIAN SMALL LETTER PEH
+U+057B  Ll   ARMENIAN SMALL LETTER JHEH
+U+057C  Ll   ARMENIAN SMALL LETTER RA
+U+057D  Ll   ARMENIAN SMALL LETTER SEH
+U+057E  Ll   ARMENIAN SMALL LETTER VEW
+U+057F  Ll   ARMENIAN SMALL LETTER TIWN
+U+0580  Ll   ARMENIAN SMALL LETTER REH
+U+0581  Ll   ARMENIAN SMALL LETTER CO
+U+0582  Ll   ARMENIAN SMALL LETTER YIWN
+U+0583  Ll   ARMENIAN SMALL LETTER PIWR
+U+0584  Ll   ARMENIAN SMALL LETTER KEH
+U+0585  Ll   ARMENIAN SMALL LETTER OH
+U+0586  Ll   ARMENIAN SMALL LETTER FEH
+U+0587  Ll   ARMENIAN SMALL LIGATURE ECH YIWN
+U+0588  Ll   ARMENIAN SMALL LETTER YI WITH STROKE
+U+0589  Po   ARMENIAN FULL STOP
+U+058A  Pd   ARMENIAN HYPHEN
+U+058D  So   RIGHT-FACING ARMENIAN ETERNITY SIGN
+U+058E  So   LEFT-FACING ARMENIAN ETERNITY SIGN
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect

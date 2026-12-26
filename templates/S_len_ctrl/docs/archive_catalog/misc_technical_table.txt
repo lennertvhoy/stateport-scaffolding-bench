@@ -1,0 +1,10 @@
+Miscellaneous Technical Symbols Table
+=====================================
+Code point range: U+2300 .. U+23FF
+Columns: CODE_POINT | DEC | CAT | BIDI | NAME
+------------------------------------------------------------------------
+    U+2300 |  8960 |  So |   ON | DIAMETER SIGN
+    U+2301 |  8961 |  So |   ON | ELECTRIC ARROW
+    U+2302 |  8962 |  So |   ON | HOUSE
+    U+2303 |  8963 |  So |   ON | UP ARROWHEAD
+    U+2304 |  8964 |  So |   ON | DOWN ARROWHEAD

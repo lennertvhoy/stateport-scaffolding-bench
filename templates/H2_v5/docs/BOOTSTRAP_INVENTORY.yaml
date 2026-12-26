@@ -1,0 +1,48 @@
+# BOOTSTRAP_INVENTORY.yaml - Repo detail loaded only when needed
+
+metadata:
+  captured_at: 2026-08-29T11:59:44+00:00
+  status: observed
+
+repository:
+  top_level_entries:
+    - ".github"
+    - ".gitignore"
+    - "AGENTS.md"
+    - "ANTI_BRITTLENESS_GUARD.md"
+    - "BACKLOG.md"
+    - "EFFICIENCY_BUDGET.yaml"
+    - "FAILURE_TAXONOMY.md"
+    - "INCIDENT_RESPONSE.md"
+    - "NEXT_ACTIONS.md"
+    - "PROJECTSTATE_ASSETS.json"
+    - "PROJECT_ADAPTER.yaml"
+    - "PROJECT_DNA.yaml"
+    - "PROJECT_STATE.yaml"
+    - "QUALITY_FIREWALL.md"
+    - "README.md"
+    - "STATUS.md"
+    - "VERSION"
+    - "WORKLOG.md"
+    - "commands"
+    - "docs"
+    - "profiles"
+    - "prompts"
+    - "schemas"
+    - "scripts"
+    - "skills"
+  manifests:
+    - "README.md"
+    - "PROJECTSTATE_ASSETS.json"
+    - "VERSION"
+  entrypoints:
+    - "scripts/check_state_docs.py"
+    - "scripts/projectstate_version_check.py"
+    - "scripts/projectstate_validate_schema.py"
+    - "scripts/projectstate_quality_gate.py"
+  test_setup:
+    - "project test setup not yet discovered"
+  deployment_assumptions:
+    - "deployment target not yet proven"
+  contradictions:
+    - "project-specific contradictions not yet investigated"

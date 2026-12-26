@@ -1,0 +1,13 @@
+catalog_location: docs/archive_catalog
+format_breakdown:
+  json_tables: reference dictionaries in UTF-8 JSON
+  txt_tables: fixed-width plain-text lookup tables
+topic_groups:
+  - unicode_blocks
+  - timezones
+  - iso_codes
+  - web_standards
+  - chemistry_and_physics
+  - typography_and_color
+  - python_stdlib_index
+  - release_archives

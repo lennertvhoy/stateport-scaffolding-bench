@@ -1,0 +1,21 @@
+# PEP Historical Timeline (2020–2025)
+
+- **PEP 614 (2020):** Relaxed grammar restrictions on decorator expressions.
+- **PEP 615 (2020):** Added the zoneinfo module exposing IANA time zone definitions.
+- **PEP 616 (2020):** Added removeprefix and removesuffix string helper methods.
+- **PEP 618 (2020):** Added an optional strict argument to the zip built-in function.
+- **PEP 621 (2020):** Standardized storing project metadata in pyproject.toml tables.
+- **PEP 634 (2020):** Added structural pattern matching with match and case blocks.
+- **PEP 654 (2021):** Added exception groups and except* syntax for grouped failures.
+- **PEP 657 (2021):** Included fine-grained expression column ranges in tracebacks.
+- **PEP 673 (2021):** Added the Self type annotation helper for fluent methods.
+- **PEP 678 (2021):** Enabled attaching descriptive notes directly to exception objects.
+- **PEP 680 (2022):** Added the read-only tomllib module for parsing TOML documents.
+- **PEP 684 (2022):** Supported per-interpreter global interpreter locks in CPython.
+- **PEP 692 (2022):** Enabled TypedDict typing for arbitrary keyword arguments.
+- **PEP 695 (2022):** Introduced concise type parameter syntax for generic definitions.
+- **PEP 698 (2022):** Added the override decorator in the typing module.
+- **PEP 701 (2023):** Formalized f-string grammar allowing nested quotes and comments.
+- **PEP 703 (2023):** Outlined optional free-threaded CPython build configuration.
+- **PEP 709 (2023):** Inlined list, dictionary, and set comprehensions in bytecode.
+- **PEP 742 (2024):** Added TypeIs narrowing helper complementing TypeGuard.

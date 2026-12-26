@@ -1,0 +1,660 @@
+{
+  "catalog": "posix_errno",
+  "entries": [
+    {
+      "code": 1,
+      "symbol": "EPERM",
+      "description": "Operation not permitted"
+    },
+    {
+      "code": 2,
+      "symbol": "ENOENT",
+      "description": "No such file or directory"
+    },
+    {
+      "code": 3,
+      "symbol": "ESRCH",
+      "description": "No such process"
+    },
+    {
+      "code": 4,
+      "symbol": "EINTR",
+      "description": "Interrupted system call"
+    },
+    {
+      "code": 5,
+      "symbol": "EIO",
+      "description": "Input/output error"
+    },
+    {
+      "code": 6,
+      "symbol": "ENXIO",
+      "description": "No such device or address"
+    },
+    {
+      "code": 7,
+      "symbol": "E2BIG",
+      "description": "Argument list too long"
+    },
+    {
+      "code": 8,
+      "symbol": "ENOEXEC",
+      "description": "Exec format error"
+    },
+    {
+      "code": 9,
+      "symbol": "EBADF",
+      "description": "Bad file descriptor"
+    },
+    {
+      "code": 10,
+      "symbol": "ECHILD",
+      "description": "No child processes"
+    },
+    {
+      "code": 11,
+      "symbol": "EAGAIN",
+      "description": "Resource temporarily unavailable"
+    },
+    {
+      "code": 12,
+      "symbol": "ENOMEM",
+      "description": "Cannot allocate memory"
+    },
+    {
+      "code": 13,
+      "symbol": "EACCES",
+      "description": "Permission denied"
+    },
+    {
+      "code": 14,
+      "symbol": "EFAULT",
+      "description": "Bad address"
+    },
+    {
+      "code": 15,
+      "symbol": "ENOTBLK",
+      "description": "Block device expected"
+    },
+    {
+      "code": 16,
+      "symbol": "EBUSY",
+      "description": "Device or resource busy"
+    },
+    {
+      "code": 17,
+      "symbol": "EEXIST",
+      "description": "File exists"
+    },
+    {
+      "code": 18,
+      "symbol": "EXDEV",
+      "description": "Invalid cross-device link"
+    },
+    {
+      "code": 19,
+      "symbol": "ENODEV",
+      "description": "No such device"
+    },
+    {
+      "code": 20,
+      "symbol": "ENOTDIR",
+      "description": "Not a directory"
+    },
+    {
+      "code": 21,
+      "symbol": "EISDIR",
+      "description": "Is a directory"
+    },
+    {
+      "code": 22,
+      "symbol": "EINVAL",
+      "description": "Invalid argument"
+    },
+    {
+      "code": 23,
+      "symbol": "ENFILE",
+      "description": "Too many open files in system"
+    },
+    {
+      "code": 24,
+      "symbol": "EMFILE",
+      "description": "Too many open files"
+    },
+    {
+      "code": 25,
+      "symbol": "ENOTTY",
+      "description": "Inappropriate ioctl for device"
+    },
+    {
+      "code": 26,
+      "symbol": "ETXTBSY",
+      "description": "Text file busy"
+    },
+    {
+      "code": 27,
+      "symbol": "EFBIG",
+      "description": "File too large"
+    },
+    {
+      "code": 28,
+      "symbol": "ENOSPC",
+      "description": "No space left on device"
+    },
+    {
+      "code": 29,
+      "symbol": "ESPIPE",
+      "description": "Illegal seek"
+    },
+    {
+      "code": 30,
+      "symbol": "EROFS",
+      "description": "Read-only file system"
+    },
+    {
+      "code": 31,
+      "symbol": "EMLINK",
+      "description": "Too many links"
+    },
+    {
+      "code": 32,
+      "symbol": "EPIPE",
+      "description": "Broken pipe"
+    },
+    {
+      "code": 33,
+      "symbol": "EDOM",
+      "description": "Numerical argument out of domain"
+    },
+    {
+      "code": 34,
+      "symbol": "ERANGE",
+      "description": "Numerical result out of range"
+    },
+    {
+      "code": 35,
+      "symbol": "EDEADLOCK",
+      "description": "Resource deadlock avoided"
+    },
+    {
+      "code": 36,
+      "symbol": "ENAMETOOLONG",
+      "description": "File name too long"
+    },
+    {
+      "code": 37,
+      "symbol": "ENOLCK",
+      "description": "No locks available"
+    },
+    {
+      "code": 38,
+      "symbol": "ENOSYS",
+      "description": "Function not implemented"
+    },
+    {
+      "code": 39,
+      "symbol": "ENOTEMPTY",
+      "description": "Directory not empty"
+    },
+    {
+      "code": 40,
+      "symbol": "ELOOP",
+      "description": "Too many levels of symbolic links"
+    },
+    {
+      "code": 42,
+      "symbol": "ENOMSG",
+      "description": "No message of desired type"
+    },
+    {
+      "code": 43,
+      "symbol": "EIDRM",
+      "description": "Identifier removed"
+    },
+    {
+      "code": 44,
+      "symbol": "ECHRNG",
+      "description": "Channel number out of range"
+    },
+    {
+      "code": 45,
+      "symbol": "EL2NSYNC",
+      "description": "Level 2 not synchronized"
+    },
+    {
+      "code": 46,
+      "symbol": "EL3HLT",
+      "description": "Level 3 halted"
+    },
+    {
+      "code": 47,
+      "symbol": "EL3RST",
+      "description": "Level 3 reset"
+    },
+    {
+      "code": 48,
+      "symbol": "ELNRNG",
+      "description": "Link number out of range"
+    },
+    {
+      "code": 49,
+      "symbol": "EUNATCH",
+      "description": "Protocol driver not attached"
+    },
+    {
+      "code": 50,
+      "symbol": "ENOCSI",
+      "description": "No CSI structure available"
+    },
+    {
+      "code": 51,
+      "symbol": "EL2HLT",
+      "description": "Level 2 halted"
+    },
+    {
+      "code": 52,
+      "symbol": "EBADE",
+      "description": "Invalid exchange"
+    },
+    {
+      "code": 53,
+      "symbol": "EBADR",
+      "description": "Invalid request descriptor"
+    },
+    {
+      "code": 54,
+      "symbol": "EXFULL",
+      "description": "Exchange full"
+    },
+    {
+      "code": 55,
+      "symbol": "ENOANO",
+      "description": "No anode"
+    },
+    {
+      "code": 56,
+      "symbol": "EBADRQC",
+      "description": "Invalid request code"
+    },
+    {
+      "code": 57,
+      "symbol": "EBADSLT",
+      "description": "Invalid slot"
+    },
+    {
+      "code": 59,
+      "symbol": "EBFONT",
+      "description": "Bad font file format"
+    },
+    {
+      "code": 60,
+      "symbol": "ENOSTR",
+      "description": "Device not a stream"
+    },
+    {
+      "code": 61,
+      "symbol": "ENODATA",
+      "description": "No data available"
+    },
+    {
+      "code": 62,
+      "symbol": "ETIME",
+      "description": "Timer lapsing"
+    },
+    {
+      "code": 63,
+      "symbol": "ENOSR",
+      "description": "Out of streams resources"
+    },
+    {
+      "code": 64,
+      "symbol": "ENONET",
+      "description": "Machine is not on the network"
+    },
+    {
+      "code": 65,
+      "symbol": "ENOPKG",
+      "description": "Package not installed"
+    },
+    {
+      "code": 66,
+      "symbol": "EREMOTE",
+      "description": "Object is remote"
+    },
+    {
+      "code": 67,
+      "symbol": "ENOLINK",
+      "description": "Link has been severed"
+    },
+    {
+      "code": 68,
+      "symbol": "EADV",
+      "description": "Advertise error"
+    },
+    {
+      "code": 69,
+      "symbol": "ESRMNT",
+      "description": "Srmount error"
+    },
+    {
+      "code": 70,
+      "symbol": "ECOMM",
+      "description": "Communication error on send"
+    },
+    {
+      "code": 71,
+      "symbol": "EPROTO",
+      "description": "Protocol error"
+    },
+    {
+      "code": 72,
+      "symbol": "EMULTIHOP",
+      "description": "Multihop attempted"
+    },
+    {
+      "code": 73,
+      "symbol": "EDOTDOT",
+      "description": "RFS specific error"
+    },
+    {
+      "code": 74,
+      "symbol": "EBADMSG",
+      "description": "Bad message"
+    },
+    {
+      "code": 75,
+      "symbol": "EOVERFLOW",
+      "description": "Value too large for defined data type"
+    },
+    {
+      "code": 76,
+      "symbol": "ENOTUNIQ",
+      "description": "Name not unique on network"
+    },
+    {
+      "code": 77,
+      "symbol": "EBADFD",
+      "description": "File descriptor in bad state"
+    },
+    {
+      "code": 78,
+      "symbol": "EREMCHG",
+      "description": "Remote address changed"
+    },
+    {
+      "code": 79,
+      "symbol": "ELIBACC",
+      "description": "Can not access a needed shared library"
+    },
+    {
+      "code": 80,
+      "symbol": "ELIBBAD",
+      "description": "Accessing a corrupted shared library"
+    },
+    {
+      "code": 81,
+      "symbol": "ELIBSCN",
+      "description": ".lib section in a.out corrupted"
+    },
+    {
+      "code": 82,
+      "symbol": "ELIBMAX",
+      "description": "Attempting to link in too many shared libraries"
+    },
+    {
+      "code": 83,
+      "symbol": "ELIBEXEC",
+      "description": "Cannot exec a shared library directly"
+    },
+    {
+      "code": 84,
+      "symbol": "EILSEQ",
+      "description": "Invalid or incomplete multibyte or wide character"
+    },
+    {
+      "code": 85,
+      "symbol": "ERESTART",
+      "description": "Interrupted system call should be restarted"
+    },
+    {
+      "code": 86,
+      "symbol": "ESTRPIPE",
+      "description": "Streams pipe error"
+    },
+    {
+      "code": 87,
+      "symbol": "EUSERS",
+      "description": "Too many users"
+    },
+    {
+      "code": 88,
+      "symbol": "ENOTSOCK",
+      "description": "Socket operation on non-socket"
+    },
+    {
+      "code": 89,
+      "symbol": "EDESTADDRREQ",
+      "description": "Destination address expected"
+    },
+    {
+      "code": 90,
+      "symbol": "EMSGSIZE",
+      "description": "Message too long"
+    },
+    {
+      "code": 91,
+      "symbol": "EPROTOTYPE",
+      "description": "Protocol wrong type for socket"
+    },
+    {
+      "code": 92,
+      "symbol": "ENOPROTOOPT",
+      "description": "Protocol not available"
+    },
+    {
+      "code": 93,
+      "symbol": "EPROTONOSUPPORT",
+      "description": "Protocol not supported"
+    },
+    {
+      "code": 94,
+      "symbol": "ESOCKTNOSUPPORT",
+      "description": "Socket type not supported"
+    },
+    {
+      "code": 95,
+      "symbol": "ENOTSUP",
+      "description": "Operation not supported"
+    },
+    {
+      "code": 96,
+      "symbol": "EPFNOSUPPORT",
+      "description": "Protocol family not supported"
+    },
+    {
+      "code": 97,
+      "symbol": "EAFNOSUPPORT",
+      "description": "Address family not supported by protocol"
+    },
+    {
+      "code": 98,
+      "symbol": "EADDRINUSE",
+      "description": "Address already in use"
+    },
+    {
+      "code": 99,
+      "symbol": "EADDRNOTAVAIL",
+      "description": "Cannot assign requested address"
+    },
+    {
+      "code": 100,
+      "symbol": "ENETDOWN",
+      "description": "Network is down"
+    },
+    {
+      "code": 101,
+      "symbol": "ENETUNREACH",
+      "description": "Network is unreachable"
+    },
+    {
+      "code": 102,
+      "symbol": "ENETRESET",
+      "description": "Network dropped connection on reset"
+    },
+    {
+      "code": 103,
+      "symbol": "ECONNABORTED",
+      "description": "Software caused connection abort"
+    },
+    {
+      "code": 104,
+      "symbol": "ECONNRESET",
+      "description": "Connection reset by peer"
+    },
+    {
+      "code": 105,
+      "symbol": "ENOBUFS",
+      "description": "No buffer space available"
+    },
+    {
+      "code": 106,
+      "symbol": "EISCONN",
+      "description": "Transport endpoint is already connected"
+    },
+    {
+      "code": 107,
+      "symbol": "ENOTCONN",
+      "description": "Transport endpoint is not connected"
+    },
+    {
+      "code": 108,
+      "symbol": "ESHUTDOWN",
+      "description": "Cannot send after transport endpoint shutdown"
+    },
+    {
+      "code": 109,
+      "symbol": "ETOOMANYREFS",
+      "description": "Too many references: cannot splice"
+    },
+    {
+      "code": 110,
+      "symbol": "ETIMEDOUT",
+      "description": "Connection timed out"
+    },
+    {
+      "code": 111,
+      "symbol": "ECONNREFUSED",
+      "description": "Connection refused"
+    },
+    {
+      "code": 112,
+      "symbol": "EHOSTDOWN",
+      "description": "Host is down"
+    },
+    {
+      "code": 113,
+      "symbol": "EHOSTUNREACH",
+      "description": "No route to host"
+    },
+    {
+      "code": 114,
+      "symbol": "EALREADY",
+      "description": "Operation already in progress"
+    },
+    {
+      "code": 115,
+      "symbol": "EINPROGRESS",
+      "description": "Operation now in progress"
+    },
+    {
+      "code": 116,
+      "symbol": "ESTALE",
+      "description": "Stale file handle"
+    },
+    {
+      "code": 117,
+      "symbol": "EUCLEAN",
+      "description": "Structure needs cleaning"
+    },
+    {
+      "code": 118,
+      "symbol": "ENOTNAM",
+      "description": "Not a XENIX named type file"
+    },
+    {
+      "code": 119,
+      "symbol": "ENAVAIL",
+      "description": "No XENIX semaphores available"
+    },
+    {
+      "code": 120,
+      "symbol": "EISNAM",
+      "description": "Is a named type file"
+    },
+    {
+      "code": 121,
+      "symbol": "EREMOTEIO",
+      "description": "Remote I/O error"
+    },
+    {
+      "code": 122,
+      "symbol": "EDQUOT",
+      "description": "Disk allowance exceeded"
+    },
+    {
+      "code": 123,
+      "symbol": "ENOMEDIUM",
+      "description": "No medium found"
+    },
+    {
+      "code": 124,
+      "symbol": "EMEDIUMTYPE",
+      "description": "Wrong medium type"
+    },
+    {
+      "code": 125,
+      "symbol": "ECANCELED",
+      "description": "Operation canceled"
+    },
+    {
+      "code": 127,
+      "symbol": "EKEYEXPIRED",
+      "description": "Key has lapsing"
+    },
+    {
+      "code": 128,
+      "symbol": "EKEYREVOKED",
+      "description": "Key has been revoked"
+    },
+    {
+      "code": 129,
+      "symbol": "EKEYREJECTED",
+      "description": "Key was rejected by service"
+    },
+    {
+      "code": 130,
+      "symbol": "EOWNERDEAD",
+      "description": "Owner died"
+    },
+    {
+      "code": 131,
+      "symbol": "ENOTRECOVERABLE",
+      "description": "State not recoverable"
+    },
+    {
+      "code": 132,
+      "symbol": "ERFKILL",
+      "description": "Operation not possible due to RF-kill"
+    },
+    {
+      "code": 133,
+      "symbol": "EHWPOISON",
+      "description": "Memory page has hardware error"
+    },
+    {
+      "code": 134,
+      "symbol": "EFTYPE",
+      "description": "Inappropriate file type or format"
+    }
+  ]
+}

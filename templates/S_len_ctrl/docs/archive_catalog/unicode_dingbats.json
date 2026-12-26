@@ -1,0 +1,1927 @@
+{
+  "block": "Dingbats",
+  "range": "U+2700..U+27BF",
+  "count": 192,
+  "characters": [
+    {
+      "code_point": "U+2700",
+      "decimal": 9984,
+      "hex": "0x2700",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SAFETY SCISSORS"
+    },
+    {
+      "code_point": "U+2701",
+      "decimal": 9985,
+      "hex": "0x2701",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER BLADE SCISSORS"
+    },
+    {
+      "code_point": "U+2702",
+      "decimal": 9986,
+      "hex": "0x2702",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SCISSORS"
+    },
+    {
+      "code_point": "U+2703",
+      "decimal": 9987,
+      "hex": "0x2703",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER BLADE SCISSORS"
+    },
+    {
+      "code_point": "U+2704",
+      "decimal": 9988,
+      "hex": "0x2704",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SCISSORS"
+    },
+    {
+      "code_point": "U+2705",
+      "decimal": 9989,
+      "hex": "0x2705",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE HEAVY CHECK MARK"
+    },
+    {
+      "code_point": "U+2706",
+      "decimal": 9990,
+      "hex": "0x2706",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TELEPHONE LOCATION SIGN"
+    },
+    {
+      "code_point": "U+2707",
+      "decimal": 9991,
+      "hex": "0x2707",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TAPE DRIVE"
+    },
+    {
+      "code_point": "U+2708",
+      "decimal": 9992,
+      "hex": "0x2708",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "AIRPLANE"
+    },
+    {
+      "code_point": "U+2709",
+      "decimal": 9993,
+      "hex": "0x2709",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ENVELOPE"
+    },
+    {
+      "code_point": "U+270A",
+      "decimal": 9994,
+      "hex": "0x270a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RAISED FIST"
+    },
+    {
+      "code_point": "U+270B",
+      "decimal": 9995,
+      "hex": "0x270b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RAISED HAND"
+    },
+    {
+      "code_point": "U+270C",
+      "decimal": 9996,
+      "hex": "0x270c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VICTORY HAND"
+    },
+    {
+      "code_point": "U+270D",
+      "decimal": 9997,
+      "hex": "0x270d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WRITING HAND"
+    },
+    {
+      "code_point": "U+270E",
+      "decimal": 9998,
+      "hex": "0x270e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER RIGHT PENCIL"
+    },
+    {
+      "code_point": "U+270F",
+      "decimal": 9999,
+      "hex": "0x270f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PENCIL"
+    },
+    {
+      "code_point": "U+2710",
+      "decimal": 10000,
+      "hex": "0x2710",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER RIGHT PENCIL"
+    },
+    {
+      "code_point": "U+2711",
+      "decimal": 10001,
+      "hex": "0x2711",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE NIB"
+    },
+    {
+      "code_point": "U+2712",
+      "decimal": 10002,
+      "hex": "0x2712",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK NIB"
+    },
+    {
+      "code_point": "U+2713",
+      "decimal": 10003,
+      "hex": "0x2713",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CHECK MARK"
+    },
+    {
+      "code_point": "U+2714",
+      "decimal": 10004,
+      "hex": "0x2714",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY CHECK MARK"
+    },
+    {
+      "code_point": "U+2715",
+      "decimal": 10005,
+      "hex": "0x2715",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MULTIPLICATION X"
+    },
+    {
+      "code_point": "U+2716",
+      "decimal": 10006,
+      "hex": "0x2716",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY MULTIPLICATION X"
+    },
+    {
+      "code_point": "U+2717",
+      "decimal": 10007,
+      "hex": "0x2717",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BALLOT X"
+    },
+    {
+      "code_point": "U+2718",
+      "decimal": 10008,
+      "hex": "0x2718",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY BALLOT X"
+    },
+    {
+      "code_point": "U+2719",
+      "decimal": 10009,
+      "hex": "0x2719",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OUTLINED GREEK CROSS"
+    },
+    {
+      "code_point": "U+271A",
+      "decimal": 10010,
+      "hex": "0x271a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY GREEK CROSS"
+    },
+    {
+      "code_point": "U+271B",
+      "decimal": 10011,
+      "hex": "0x271b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OPEN CENTRE CROSS"
+    },
+    {
+      "code_point": "U+271C",
+      "decimal": 10012,
+      "hex": "0x271c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY OPEN CENTRE CROSS"
+    },
+    {
+      "code_point": "U+271D",
+      "decimal": 10013,
+      "hex": "0x271d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LATIN CROSS"
+    },
+    {
+      "code_point": "U+271E",
+      "decimal": 10014,
+      "hex": "0x271e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SHADOWED WHITE LATIN CROSS"
+    },
+    {
+      "code_point": "U+271F",
+      "decimal": 10015,
+      "hex": "0x271f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OUTLINED LATIN CROSS"
+    },
+    {
+      "code_point": "U+2720",
+      "decimal": 10016,
+      "hex": "0x2720",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MALTESE CROSS"
+    },
+    {
+      "code_point": "U+2721",
+      "decimal": 10017,
+      "hex": "0x2721",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "STAR OF DAVID"
+    },
+    {
+      "code_point": "U+2722",
+      "decimal": 10018,
+      "hex": "0x2722",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FOUR TEARDROP-SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+2723",
+      "decimal": 10019,
+      "hex": "0x2723",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FOUR BALLOON-SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+2724",
+      "decimal": 10020,
+      "hex": "0x2724",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY FOUR BALLOON-SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+2725",
+      "decimal": 10021,
+      "hex": "0x2725",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FOUR CLUB-SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+2726",
+      "decimal": 10022,
+      "hex": "0x2726",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK FOUR POINTED STAR"
+    },
+    {
+      "code_point": "U+2727",
+      "decimal": 10023,
+      "hex": "0x2727",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE FOUR POINTED STAR"
+    },
+    {
+      "code_point": "U+2728",
+      "decimal": 10024,
+      "hex": "0x2728",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SPARKLES"
+    },
+    {
+      "code_point": "U+2729",
+      "decimal": 10025,
+      "hex": "0x2729",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "STRESS OUTLINED WHITE STAR"
+    },
+    {
+      "code_point": "U+272A",
+      "decimal": 10026,
+      "hex": "0x272a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED WHITE STAR"
+    },
+    {
+      "code_point": "U+272B",
+      "decimal": 10027,
+      "hex": "0x272b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OPEN CENTRE BLACK STAR"
+    },
+    {
+      "code_point": "U+272C",
+      "decimal": 10028,
+      "hex": "0x272c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CENTRE WHITE STAR"
+    },
+    {
+      "code_point": "U+272D",
+      "decimal": 10029,
+      "hex": "0x272d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OUTLINED BLACK STAR"
+    },
+    {
+      "code_point": "U+272E",
+      "decimal": 10030,
+      "hex": "0x272e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY OUTLINED BLACK STAR"
+    },
+    {
+      "code_point": "U+272F",
+      "decimal": 10031,
+      "hex": "0x272f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PINWHEEL STAR"
+    },
+    {
+      "code_point": "U+2730",
+      "decimal": 10032,
+      "hex": "0x2730",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SHADOWED WHITE STAR"
+    },
+    {
+      "code_point": "U+2731",
+      "decimal": 10033,
+      "hex": "0x2731",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY ASTERISK"
+    },
+    {
+      "code_point": "U+2732",
+      "decimal": 10034,
+      "hex": "0x2732",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OPEN CENTRE ASTERISK"
+    },
+    {
+      "code_point": "U+2733",
+      "decimal": 10035,
+      "hex": "0x2733",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EIGHT SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+2734",
+      "decimal": 10036,
+      "hex": "0x2734",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EIGHT POINTED BLACK STAR"
+    },
+    {
+      "code_point": "U+2735",
+      "decimal": 10037,
+      "hex": "0x2735",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EIGHT POINTED PINWHEEL STAR"
+    },
+    {
+      "code_point": "U+2736",
+      "decimal": 10038,
+      "hex": "0x2736",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SIX POINTED BLACK STAR"
+    },
+    {
+      "code_point": "U+2737",
+      "decimal": 10039,
+      "hex": "0x2737",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EIGHT POINTED RECTILINEAR BLACK STAR"
+    },
+    {
+      "code_point": "U+2738",
+      "decimal": 10040,
+      "hex": "0x2738",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY EIGHT POINTED RECTILINEAR BLACK STAR"
+    },
+    {
+      "code_point": "U+2739",
+      "decimal": 10041,
+      "hex": "0x2739",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TWELVE POINTED BLACK STAR"
+    },
+    {
+      "code_point": "U+273A",
+      "decimal": 10042,
+      "hex": "0x273a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SIXTEEN POINTED ASTERISK"
+    },
+    {
+      "code_point": "U+273B",
+      "decimal": 10043,
+      "hex": "0x273b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TEARDROP-SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+273C",
+      "decimal": 10044,
+      "hex": "0x273c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OPEN CENTRE TEARDROP-SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+273D",
+      "decimal": 10045,
+      "hex": "0x273d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY TEARDROP-SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+273E",
+      "decimal": 10046,
+      "hex": "0x273e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SIX PETALLED BLACK AND WHITE FLORETTE"
+    },
+    {
+      "code_point": "U+273F",
+      "decimal": 10047,
+      "hex": "0x273f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK FLORETTE"
+    },
+    {
+      "code_point": "U+2740",
+      "decimal": 10048,
+      "hex": "0x2740",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE FLORETTE"
+    },
+    {
+      "code_point": "U+2741",
+      "decimal": 10049,
+      "hex": "0x2741",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EIGHT PETALLED OUTLINED BLACK FLORETTE"
+    },
+    {
+      "code_point": "U+2742",
+      "decimal": 10050,
+      "hex": "0x2742",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED OPEN CENTRE EIGHT POINTED STAR"
+    },
+    {
+      "code_point": "U+2743",
+      "decimal": 10051,
+      "hex": "0x2743",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY TEARDROP-SPOKED PINWHEEL ASTERISK"
+    },
+    {
+      "code_point": "U+2744",
+      "decimal": 10052,
+      "hex": "0x2744",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SNOWFLAKE"
+    },
+    {
+      "code_point": "U+2745",
+      "decimal": 10053,
+      "hex": "0x2745",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TIGHT TRIFOLIATE SNOWFLAKE"
+    },
+    {
+      "code_point": "U+2746",
+      "decimal": 10054,
+      "hex": "0x2746",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY CHEVRON SNOWFLAKE"
+    },
+    {
+      "code_point": "U+2747",
+      "decimal": 10055,
+      "hex": "0x2747",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SPARKLE"
+    },
+    {
+      "code_point": "U+2748",
+      "decimal": 10056,
+      "hex": "0x2748",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY SPARKLE"
+    },
+    {
+      "code_point": "U+2749",
+      "decimal": 10057,
+      "hex": "0x2749",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BALLOON-SPOKED ASTERISK"
+    },
+    {
+      "code_point": "U+274A",
+      "decimal": 10058,
+      "hex": "0x274a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EIGHT TEARDROP-SPOKED PROPELLER ASTERISK"
+    },
+    {
+      "code_point": "U+274B",
+      "decimal": 10059,
+      "hex": "0x274b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY EIGHT TEARDROP-SPOKED PROPELLER ASTERISK"
+    },
+    {
+      "code_point": "U+274C",
+      "decimal": 10060,
+      "hex": "0x274c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CROSS MARK"
+    },
+    {
+      "code_point": "U+274D",
+      "decimal": 10061,
+      "hex": "0x274d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SHADOWED WHITE CIRCLE"
+    },
+    {
+      "code_point": "U+274E",
+      "decimal": 10062,
+      "hex": "0x274e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NEGATIVE SQUARED CROSS MARK"
+    },
+    {
+      "code_point": "U+274F",
+      "decimal": 10063,
+      "hex": "0x274f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER RIGHT DROP-SHADOWED WHITE SQUARE"
+    },
+    {
+      "code_point": "U+2750",
+      "decimal": 10064,
+      "hex": "0x2750",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER RIGHT DROP-SHADOWED WHITE SQUARE"
+    },
+    {
+      "code_point": "U+2751",
+      "decimal": 10065,
+      "hex": "0x2751",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER RIGHT SHADOWED WHITE SQUARE"
+    },
+    {
+      "code_point": "U+2752",
+      "decimal": 10066,
+      "hex": "0x2752",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER RIGHT SHADOWED WHITE SQUARE"
+    },
+    {
+      "code_point": "U+2753",
+      "decimal": 10067,
+      "hex": "0x2753",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK QUESTION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+2754",
+      "decimal": 10068,
+      "hex": "0x2754",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE QUESTION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+2755",
+      "decimal": 10069,
+      "hex": "0x2755",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE EXCLAMATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+2756",
+      "decimal": 10070,
+      "hex": "0x2756",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK DIAMOND MINUS WHITE X"
+    },
+    {
+      "code_point": "U+2757",
+      "decimal": 10071,
+      "hex": "0x2757",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY EXCLAMATION MARK SYMBOL"
+    },
+    {
+      "code_point": "U+2758",
+      "decimal": 10072,
+      "hex": "0x2758",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LIGHT VERTICAL BAR"
+    },
+    {
+      "code_point": "U+2759",
+      "decimal": 10073,
+      "hex": "0x2759",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MEDIUM VERTICAL BAR"
+    },
+    {
+      "code_point": "U+275A",
+      "decimal": 10074,
+      "hex": "0x275a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY VERTICAL BAR"
+    },
+    {
+      "code_point": "U+275B",
+      "decimal": 10075,
+      "hex": "0x275b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY SINGLE TURNED COMMA QUOTATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+275C",
+      "decimal": 10076,
+      "hex": "0x275c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY SINGLE COMMA QUOTATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+275D",
+      "decimal": 10077,
+      "hex": "0x275d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY DOUBLE TURNED COMMA QUOTATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+275E",
+      "decimal": 10078,
+      "hex": "0x275e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY DOUBLE COMMA QUOTATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+275F",
+      "decimal": 10079,
+      "hex": "0x275f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY LOW SINGLE COMMA QUOTATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+2760",
+      "decimal": 10080,
+      "hex": "0x2760",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY LOW DOUBLE COMMA QUOTATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+2761",
+      "decimal": 10081,
+      "hex": "0x2761",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CURVED STEM PARAGRAPH SIGN ORNAMENT"
+    },
+    {
+      "code_point": "U+2762",
+      "decimal": 10082,
+      "hex": "0x2762",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY EXCLAMATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+2763",
+      "decimal": 10083,
+      "hex": "0x2763",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY HEART EXCLAMATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+2764",
+      "decimal": 10084,
+      "hex": "0x2764",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY BLACK HEART"
+    },
+    {
+      "code_point": "U+2765",
+      "decimal": 10085,
+      "hex": "0x2765",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ROTATED HEAVY BLACK HEART BULLET"
+    },
+    {
+      "code_point": "U+2766",
+      "decimal": 10086,
+      "hex": "0x2766",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FLORAL HEART"
+    },
+    {
+      "code_point": "U+2767",
+      "decimal": 10087,
+      "hex": "0x2767",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ROTATED FLORAL HEART BULLET"
+    },
+    {
+      "code_point": "U+2768",
+      "decimal": 10088,
+      "hex": "0x2768",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEDIUM LEFT PARENTHESIS ORNAMENT"
+    },
+    {
+      "code_point": "U+2769",
+      "decimal": 10089,
+      "hex": "0x2769",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEDIUM RIGHT PARENTHESIS ORNAMENT"
+    },
+    {
+      "code_point": "U+276A",
+      "decimal": 10090,
+      "hex": "0x276a",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEDIUM FLATTENED LEFT PARENTHESIS ORNAMENT"
+    },
+    {
+      "code_point": "U+276B",
+      "decimal": 10091,
+      "hex": "0x276b",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEDIUM FLATTENED RIGHT PARENTHESIS ORNAMENT"
+    },
+    {
+      "code_point": "U+276C",
+      "decimal": 10092,
+      "hex": "0x276c",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEDIUM LEFT-POINTING ANGLE BRACKET ORNAMENT"
+    },
+    {
+      "code_point": "U+276D",
+      "decimal": 10093,
+      "hex": "0x276d",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEDIUM RIGHT-POINTING ANGLE BRACKET ORNAMENT"
+    },
+    {
+      "code_point": "U+276E",
+      "decimal": 10094,
+      "hex": "0x276e",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "HEAVY LEFT-POINTING ANGLE QUOTATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+276F",
+      "decimal": 10095,
+      "hex": "0x276f",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "HEAVY RIGHT-POINTING ANGLE QUOTATION MARK ORNAMENT"
+    },
+    {
+      "code_point": "U+2770",
+      "decimal": 10096,
+      "hex": "0x2770",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "HEAVY LEFT-POINTING ANGLE BRACKET ORNAMENT"
+    },
+    {
+      "code_point": "U+2771",
+      "decimal": 10097,
+      "hex": "0x2771",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "HEAVY RIGHT-POINTING ANGLE BRACKET ORNAMENT"
+    },
+    {
+      "code_point": "U+2772",
+      "decimal": 10098,
+      "hex": "0x2772",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LIGHT LEFT TORTOISE SHELL BRACKET ORNAMENT"
+    },
+    {
+      "code_point": "U+2773",
+      "decimal": 10099,
+      "hex": "0x2773",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LIGHT RIGHT TORTOISE SHELL BRACKET ORNAMENT"
+    },
+    {
+      "code_point": "U+2774",
+      "decimal": 10100,
+      "hex": "0x2774",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEDIUM LEFT CURLY BRACKET ORNAMENT"
+    },
+    {
+      "code_point": "U+2775",
+      "decimal": 10101,
+      "hex": "0x2775",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "MEDIUM RIGHT CURLY BRACKET ORNAMENT"
+    },
+    {
+      "code_point": "U+2776",
+      "decimal": 10102,
+      "hex": "0x2776",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT ONE"
+    },
+    {
+      "code_point": "U+2777",
+      "decimal": 10103,
+      "hex": "0x2777",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT TWO"
+    },
+    {
+      "code_point": "U+2778",
+      "decimal": 10104,
+      "hex": "0x2778",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT THREE"
+    },
+    {
+      "code_point": "U+2779",
+      "decimal": 10105,
+      "hex": "0x2779",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT FOUR"
+    },
+    {
+      "code_point": "U+277A",
+      "decimal": 10106,
+      "hex": "0x277a",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT FIVE"
+    },
+    {
+      "code_point": "U+277B",
+      "decimal": 10107,
+      "hex": "0x277b",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT SIX"
+    },
+    {
+      "code_point": "U+277C",
+      "decimal": 10108,
+      "hex": "0x277c",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT SEVEN"
+    },
+    {
+      "code_point": "U+277D",
+      "decimal": 10109,
+      "hex": "0x277d",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT EIGHT"
+    },
+    {
+      "code_point": "U+277E",
+      "decimal": 10110,
+      "hex": "0x277e",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED DIGIT NINE"
+    },
+    {
+      "code_point": "U+277F",
+      "decimal": 10111,
+      "hex": "0x277f",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED NUMBER TEN"
+    },
+    {
+      "code_point": "U+2780",
+      "decimal": 10112,
+      "hex": "0x2780",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT ONE"
+    },
+    {
+      "code_point": "U+2781",
+      "decimal": 10113,
+      "hex": "0x2781",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT TWO"
+    },
+    {
+      "code_point": "U+2782",
+      "decimal": 10114,
+      "hex": "0x2782",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT THREE"
+    },
+    {
+      "code_point": "U+2783",
+      "decimal": 10115,
+      "hex": "0x2783",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT FOUR"
+    },
+    {
+      "code_point": "U+2784",
+      "decimal": 10116,
+      "hex": "0x2784",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT FIVE"
+    },
+    {
+      "code_point": "U+2785",
+      "decimal": 10117,
+      "hex": "0x2785",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT SIX"
+    },
+    {
+      "code_point": "U+2786",
+      "decimal": 10118,
+      "hex": "0x2786",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT SEVEN"
+    },
+    {
+      "code_point": "U+2787",
+      "decimal": 10119,
+      "hex": "0x2787",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT EIGHT"
+    },
+    {
+      "code_point": "U+2788",
+      "decimal": 10120,
+      "hex": "0x2788",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF DIGIT NINE"
+    },
+    {
+      "code_point": "U+2789",
+      "decimal": 10121,
+      "hex": "0x2789",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT CIRCLED SANS-SERIF NUMBER TEN"
+    },
+    {
+      "code_point": "U+278A",
+      "decimal": 10122,
+      "hex": "0x278a",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE"
+    },
+    {
+      "code_point": "U+278B",
+      "decimal": 10123,
+      "hex": "0x278b",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT TWO"
+    },
+    {
+      "code_point": "U+278C",
+      "decimal": 10124,
+      "hex": "0x278c",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT THREE"
+    },
+    {
+      "code_point": "U+278D",
+      "decimal": 10125,
+      "hex": "0x278d",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT FOUR"
+    },
+    {
+      "code_point": "U+278E",
+      "decimal": 10126,
+      "hex": "0x278e",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT FIVE"
+    },
+    {
+      "code_point": "U+278F",
+      "decimal": 10127,
+      "hex": "0x278f",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT SIX"
+    },
+    {
+      "code_point": "U+2790",
+      "decimal": 10128,
+      "hex": "0x2790",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT SEVEN"
+    },
+    {
+      "code_point": "U+2791",
+      "decimal": 10129,
+      "hex": "0x2791",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT EIGHT"
+    },
+    {
+      "code_point": "U+2792",
+      "decimal": 10130,
+      "hex": "0x2792",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT NINE"
+    },
+    {
+      "code_point": "U+2793",
+      "decimal": 10131,
+      "hex": "0x2793",
+      "category": "No",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DINGBAT NEGATIVE CIRCLED SANS-SERIF NUMBER TEN"
+    },
+    {
+      "code_point": "U+2794",
+      "decimal": 10132,
+      "hex": "0x2794",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY WIDE-HEADED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+2795",
+      "decimal": 10133,
+      "hex": "0x2795",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY PLUS SIGN"
+    },
+    {
+      "code_point": "U+2796",
+      "decimal": 10134,
+      "hex": "0x2796",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY MINUS SIGN"
+    },
+    {
+      "code_point": "U+2797",
+      "decimal": 10135,
+      "hex": "0x2797",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY DIVISION SIGN"
+    },
+    {
+      "code_point": "U+2798",
+      "decimal": 10136,
+      "hex": "0x2798",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY SOUTH EAST ARROW"
+    },
+    {
+      "code_point": "U+2799",
+      "decimal": 10137,
+      "hex": "0x2799",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+279A",
+      "decimal": 10138,
+      "hex": "0x279a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY NORTH EAST ARROW"
+    },
+    {
+      "code_point": "U+279B",
+      "decimal": 10139,
+      "hex": "0x279b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DRAFTING POINT RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+279C",
+      "decimal": 10140,
+      "hex": "0x279c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY ROUND-TIPPED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+279D",
+      "decimal": 10141,
+      "hex": "0x279d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIANGLE-HEADED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+279E",
+      "decimal": 10142,
+      "hex": "0x279e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY TRIANGLE-HEADED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+279F",
+      "decimal": 10143,
+      "hex": "0x279f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DASHED TRIANGLE-HEADED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27A0",
+      "decimal": 10144,
+      "hex": "0x27a0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY DASHED TRIANGLE-HEADED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27A1",
+      "decimal": 10145,
+      "hex": "0x27a1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27A2",
+      "decimal": 10146,
+      "hex": "0x27a2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THREE-D TOP-LIGHTED RIGHTWARDS ARROWHEAD"
+    },
+    {
+      "code_point": "U+27A3",
+      "decimal": 10147,
+      "hex": "0x27a3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THREE-D BOTTOM-LIGHTED RIGHTWARDS ARROWHEAD"
+    },
+    {
+      "code_point": "U+27A4",
+      "decimal": 10148,
+      "hex": "0x27a4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK RIGHTWARDS ARROWHEAD"
+    },
+    {
+      "code_point": "U+27A5",
+      "decimal": 10149,
+      "hex": "0x27a5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY BLACK CURVED DOWNWARDS AND RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27A6",
+      "decimal": 10150,
+      "hex": "0x27a6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY BLACK CURVED UPWARDS AND RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27A7",
+      "decimal": 10151,
+      "hex": "0x27a7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUAT BLACK RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27A8",
+      "decimal": 10152,
+      "hex": "0x27a8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY CONCAVE-POINTED BLACK RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27A9",
+      "decimal": 10153,
+      "hex": "0x27a9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT-SHADED WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27AA",
+      "decimal": 10154,
+      "hex": "0x27aa",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT-SHADED WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27AB",
+      "decimal": 10155,
+      "hex": "0x27ab",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BACK-TILTED SHADOWED WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27AC",
+      "decimal": 10156,
+      "hex": "0x27ac",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FRONT-TILTED SHADOWED WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27AD",
+      "decimal": 10157,
+      "hex": "0x27ad",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY LOWER RIGHT-SHADOWED WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27AE",
+      "decimal": 10158,
+      "hex": "0x27ae",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY UPPER RIGHT-SHADOWED WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27AF",
+      "decimal": 10159,
+      "hex": "0x27af",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NOTCHED LOWER RIGHT-SHADOWED WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27B0",
+      "decimal": 10160,
+      "hex": "0x27b0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CURLY LOOP"
+    },
+    {
+      "code_point": "U+27B1",
+      "decimal": 10161,
+      "hex": "0x27b1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NOTCHED UPPER RIGHT-SHADOWED WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27B2",
+      "decimal": 10162,
+      "hex": "0x27b2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED HEAVY WHITE RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27B3",
+      "decimal": 10163,
+      "hex": "0x27b3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE-FEATHERED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27B4",
+      "decimal": 10164,
+      "hex": "0x27b4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK-FEATHERED SOUTH EAST ARROW"
+    },
+    {
+      "code_point": "U+27B5",
+      "decimal": 10165,
+      "hex": "0x27b5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK-FEATHERED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27B6",
+      "decimal": 10166,
+      "hex": "0x27b6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK-FEATHERED NORTH EAST ARROW"
+    },
+    {
+      "code_point": "U+27B7",
+      "decimal": 10167,
+      "hex": "0x27b7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY BLACK-FEATHERED SOUTH EAST ARROW"
+    },
+    {
+      "code_point": "U+27B8",
+      "decimal": 10168,
+      "hex": "0x27b8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY BLACK-FEATHERED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27B9",
+      "decimal": 10169,
+      "hex": "0x27b9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY BLACK-FEATHERED NORTH EAST ARROW"
+    },
+    {
+      "code_point": "U+27BA",
+      "decimal": 10170,
+      "hex": "0x27ba",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TEARDROP-BARBED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27BB",
+      "decimal": 10171,
+      "hex": "0x27bb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY TEARDROP-SHANKED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27BC",
+      "decimal": 10172,
+      "hex": "0x27bc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WEDGE-TAILED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27BD",
+      "decimal": 10173,
+      "hex": "0x27bd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HEAVY WEDGE-TAILED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27BE",
+      "decimal": 10174,
+      "hex": "0x27be",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OPEN-OUTLINED RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+27BF",
+      "decimal": 10175,
+      "hex": "0x27bf",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE CURLY LOOP"
+    }
+  ]
+}

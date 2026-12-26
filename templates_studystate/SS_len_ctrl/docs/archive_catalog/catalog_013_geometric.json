@@ -1,0 +1,193 @@
+{
+  "block": "geometric",
+  "catalog": "archive-013",
+  "entries": [
+    {
+      "category": "So",
+      "codepoint": "U+25A0",
+      "name": "BLACK SQUARE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A1",
+      "name": "WHITE SQUARE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A2",
+      "name": "WHITE SQUARE WITH ROUNDED CORNERS"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A3",
+      "name": "WHITE SQUARE CONTAINING BLACK SMALL SQUARE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A4",
+      "name": "SQUARE WITH HORIZONTAL FILL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A5",
+      "name": "SQUARE WITH VERTICAL FILL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A6",
+      "name": "SQUARE WITH ORTHOGONAL CROSSHATCH FILL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A7",
+      "name": "SQUARE WITH UPPER LEFT TO LOWER RIGHT FILL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A8",
+      "name": "SQUARE WITH UPPER RIGHT TO LOWER LEFT FILL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25A9",
+      "name": "SQUARE WITH DIAGONAL CROSSHATCH FILL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25AA",
+      "name": "BLACK SMALL SQUARE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25AB",
+      "name": "WHITE SMALL SQUARE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25AC",
+      "name": "BLACK RECTANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25AD",
+      "name": "WHITE RECTANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25AE",
+      "name": "BLACK VERTICAL RECTANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25AF",
+      "name": "WHITE VERTICAL RECTANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B0",
+      "name": "BLACK PARALLELOGRAM"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B1",
+      "name": "WHITE PARALLELOGRAM"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B2",
+      "name": "BLACK UP-POINTING TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B3",
+      "name": "WHITE UP-POINTING TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B4",
+      "name": "BLACK UP-POINTING SMALL TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B5",
+      "name": "WHITE UP-POINTING SMALL TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B6",
+      "name": "BLACK RIGHT-POINTING TRIANGLE"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+25B7",
+      "name": "WHITE RIGHT-POINTING TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B8",
+      "name": "BLACK RIGHT-POINTING SMALL TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25B9",
+      "name": "WHITE RIGHT-POINTING SMALL TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25BA",
+      "name": "BLACK RIGHT-POINTING POINTER"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25BB",
+      "name": "WHITE RIGHT-POINTING POINTER"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25BC",
+      "name": "BLACK DOWN-POINTING TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25BD",
+      "name": "WHITE DOWN-POINTING TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25BE",
+      "name": "BLACK DOWN-POINTING SMALL TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25BF",
+      "name": "WHITE DOWN-POINTING SMALL TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25C0",
+      "name": "BLACK LEFT-POINTING TRIANGLE"
+    },
+    {
+      "category": "Sm",
+      "codepoint": "U+25C1",
+      "name": "WHITE LEFT-POINTING TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25C2",
+      "name": "BLACK LEFT-POINTING SMALL TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25C3",
+      "name": "WHITE LEFT-POINTING SMALL TRIANGLE"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+25C4",
+      "name": "BLACK LEFT-POINTING POINTER"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival"
+}

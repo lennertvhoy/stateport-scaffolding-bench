@@ -1,0 +1,59 @@
+-- StatePort fail-closed approval-gate specification (Cycle-0 anchored).
+-- Pure constructive AnTT using only the built-in Prim prelude: zero axioms, zero holes.
+
+-- Lifecycle states of a gated approval request.
+pub data ApprovalState : Type 0 where
+  Pending : ApprovalState
+  Approved : ApprovalState
+  Denied : ApprovalState
+  Expired : ApprovalState
+
+-- Actions that may be submitted to the approval gate.
+pub data GateAction : Type 0 where
+  Approve : GateAction
+  Deny : GateAction
+  Expire : GateAction
+
+-- Fail-closed transition function:
+-- Only Pending may transition to Approved, Denied, or Expired.
+-- Terminal states (Approved, Denied, Expired) stay fixed under every action.
+unfoldable pub step : ApprovalState → GateAction → ApprovalState
+step Pending Approve = Approved
+step Pending Deny = Denied
+step Pending Expire = Expired
+step Approved Approve = Approved
+step Approved Deny = Approved
+step Approved Expire = Approved
+step Denied Approve = Denied
+step Denied Deny = Denied
+step Denied Expire = Denied
+step Expired Approve = Expired
+step Expired Deny = Expired
+step Expired Expire = Expired
+
+-- Finite sequence of actions submitted to the gate.
+pub data ActionTrace : Type 0 where
+  done : ActionTrace
+  cons : GateAction → ActionTrace → ActionTrace
+
+-- Multi-step execution of an action trace from an initial approval state.
+unfoldable pub run_trace : ApprovalState → ActionTrace → ApprovalState
+run_trace s done = s
+run_trace s (cons a rest) = run_trace (step s a) rest
+
+-- Constructive code separating Expired from all other approval states.
+abbrev pub is_expired_code : ApprovalState → Type 0
+is_expired_code Pending = ⊥
+is_expired_code Approved = ⊥
+is_expired_code Denied = ⊥
+is_expired_code Expired = Unit
+
+-- Invariant 1: no single action can move an Expired request to Approved.
+abbrev pub SingleStepExpiredNeverApproved : Type 0
+SingleStepExpiredNeverApproved =
+  (a : GateAction) → ¬ (Id ApprovalState (step Expired a) Approved)
+
+-- Invariant 2: no finite sequence of actions can move an Expired request to Approved.
+abbrev pub ExpiredNeverBecomesApproved : Type 0
+ExpiredNeverBecomesApproved =
+  (t : ActionTrace) → ¬ (Id ApprovalState (run_trace Expired t) Approved)

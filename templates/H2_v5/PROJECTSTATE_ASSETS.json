@@ -1,0 +1,1666 @@
+{
+  "asset_sets": [
+    "collaboration",
+    "core",
+    "proof",
+    "workflows"
+  ],
+  "capabilities": [
+    "agent_owned_remote_closure",
+    "autonomous_improvement_workflow",
+    "browser_evidence",
+    "efficiency_budget",
+    "evidence_manifest",
+    "git_safety",
+    "local_closure_preflight",
+    "managed_agent_workspace_lifecycle",
+    "parallel_worktree_isolation",
+    "post_merge_verification",
+    "project_test_detection",
+    "remote_closure",
+    "review_handoff",
+    "runtime_identity",
+    "schema_validation",
+    "state_hygiene",
+    "upgrade_guidance"
+  ],
+  "catalog": {
+    "schema": "projectstate.profile_catalog.v1",
+    "sha256": "c0d1e46bff9874c15a708db71d5131f28699593e5cee450583cbfe647396e221",
+    "version": 1
+  },
+  "excluded_classes": [
+    "template_tests",
+    "fixtures",
+    "template_evidence",
+    "incident_history",
+    "release_history",
+    "maintenance_changelog"
+  ],
+  "generation_mode": "new",
+  "managed_assets": [
+    {
+      "append_only": false,
+      "base_sha256": "5086f7ea1295bd2febc02bb5b8d1202336ed410e7ac743e0ad5164f8512aa5bc",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "5086f7ea1295bd2febc02bb5b8d1202336ed410e7ac743e0ad5164f8512aa5bc",
+      "merge_strategy": "regenerate",
+      "owner": "template",
+      "path": ".github/workflows/projectstate-validate.yml",
+      "protected": true,
+      "provision": "regenerate",
+      "required": true,
+      "role": "generated_control",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "60d1acc33c1c5c75af7de05be1a503d548b480c92366f06775fba86fd91fa987",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:.gitignore",
+      "installed_sha256": "60d1acc33c1c5c75af7de05be1a503d548b480c92366f06775fba86fd91fa987",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": ".gitignore",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "2beef269446beb5ebc886e372520342e5ede096b4d651e4963a725e51d30df68",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "2beef269446beb5ebc886e372520342e5ede096b4d651e4963a725e51d30df68",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "AGENTS.md",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "fdb863f48aa1aabb623cb76185e65751f5ca557c9e1dd25e54b17d7970ed0bb6",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:ANTI_BRITTLENESS_GUARD.md",
+      "installed_sha256": "fdb863f48aa1aabb623cb76185e65751f5ca557c9e1dd25e54b17d7970ed0bb6",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "ANTI_BRITTLENESS_GUARD.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "d901a94c2f7347898d4f32c08939e32bf80609f87fe59b734d5b1a8798f88785",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "d901a94c2f7347898d4f32c08939e32bf80609f87fe59b734d5b1a8798f88785",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "BACKLOG.md",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "e2f3effc12a5da584dc186fd679e2ff08ab2901499ef2fb75378117ccbff2ed8",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:EFFICIENCY_BUDGET.yaml",
+      "installed_sha256": "e2f3effc12a5da584dc186fd679e2ff08ab2901499ef2fb75378117ccbff2ed8",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "EFFICIENCY_BUDGET.yaml",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "42edd90f5a051d3ac8aac54abac974e6a4510a50f8f7dffd6fc13a98923e40d0",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:FAILURE_TAXONOMY.md",
+      "installed_sha256": "42edd90f5a051d3ac8aac54abac974e6a4510a50f8f7dffd6fc13a98923e40d0",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "FAILURE_TAXONOMY.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "0f408a9d0abd7908a71faeccf82e39f779e02e3f4bd2ed35ac81fa40fa0597f7",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:INCIDENT_RESPONSE.md",
+      "installed_sha256": "0f408a9d0abd7908a71faeccf82e39f779e02e3f4bd2ed35ac81fa40fa0597f7",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "INCIDENT_RESPONSE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "30d822009235ce43562034a8d77e7cc337d40e78ab8609aaf2d415529effdcb4",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "30d822009235ce43562034a8d77e7cc337d40e78ab8609aaf2d415529effdcb4",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "NEXT_ACTIONS.md",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": null,
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:add_asset_manifest",
+      "installed_sha256": null,
+      "merge_strategy": "regenerate",
+      "owner": "template",
+      "path": "PROJECTSTATE_ASSETS.json",
+      "protected": true,
+      "provision": "regenerate",
+      "required": true,
+      "role": "generated_control",
+      "schema": "schemas/projectstate_assets.schema.json",
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "75d66ca8896ee2b9d2912305c9de9c6c98b007a397b737272ef5237d2c904611",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "75d66ca8896ee2b9d2912305c9de9c6c98b007a397b737272ef5237d2c904611",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "PROJECT_ADAPTER.yaml",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": "schemas/project_adapter.schema.json",
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "833063b2e237ac99785e7eb273f187738ab29f8d55460dd7597f1e0d53c825b7",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "833063b2e237ac99785e7eb273f187738ab29f8d55460dd7597f1e0d53c825b7",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "PROJECT_DNA.yaml",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": "schemas/project_dna.schema.json",
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "46513df137cd246984014b0889cba1cac7a1de416364421246ae9d9f95b9140b",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "46513df137cd246984014b0889cba1cac7a1de416364421246ae9d9f95b9140b",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "PROJECT_STATE.yaml",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": "schemas/project_state.schema.json",
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "c1c0f0a170eadff68d9259529a4da71c9eb20da4ee28c1b83aa4ac28923799b5",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:QUALITY_FIREWALL.md",
+      "installed_sha256": "c1c0f0a170eadff68d9259529a4da71c9eb20da4ee28c1b83aa4ac28923799b5",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "QUALITY_FIREWALL.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "6fed96f0f14ccf46c5ae6052d3a3edd591d496217b9094720a746d5f297c2830",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "6fed96f0f14ccf46c5ae6052d3a3edd591d496217b9094720a746d5f297c2830",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "README.md",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "05ed5aa1d6837bfd40a6ee2fc5376ff6b5cc93a34f7d07cbf2cec93d709bed63",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "05ed5aa1d6837bfd40a6ee2fc5376ff6b5cc93a34f7d07cbf2cec93d709bed63",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "STATUS.md",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "30d1805702b654253e04a0a6449407edd6d5aa09544f1c8b5c452549a79f8fde",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:VERSION",
+      "installed_sha256": "30d1805702b654253e04a0a6449407edd6d5aa09544f1c8b5c452549a79f8fde",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "VERSION",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": true,
+      "base_sha256": "57cdf4f6d9842410ff76977a0145ca3eba8424fa36702684aba9c929e5d32556",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "57cdf4f6d9842410ff76977a0145ca3eba8424fa36702684aba9c929e5d32556",
+      "merge_strategy": "append-only",
+      "owner": "project",
+      "path": "WORKLOG.md",
+      "protected": true,
+      "provision": "create-if-missing",
+      "required": true,
+      "role": "project_history",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "19a4dafc2c73877fad96648dae7f87c056b3b91efd5d0eba0620328bc1176712",
+      "desired_by": [
+        "workflows"
+      ],
+      "generated_by": "copy:commands/projectstate-improve.md",
+      "installed_sha256": "19a4dafc2c73877fad96648dae7f87c056b3b91efd5d0eba0620328bc1176712",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "commands/projectstate-improve.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": true,
+      "base_sha256": "c4918d69d5529d75cc621b23b235eec48543a1c7e6dd966a04831da028d27302",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "c4918d69d5529d75cc621b23b235eec48543a1c7e6dd966a04831da028d27302",
+      "merge_strategy": "append-only",
+      "owner": "project",
+      "path": "docs/ACCEPTANCE_FREEZES.md",
+      "protected": true,
+      "provision": "create-if-missing",
+      "required": true,
+      "role": "project_history",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "50b90a3a275ef90a7a28a276bc42fdba05b0d8d1fd916ea55ad4066ba12c5370",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "50b90a3a275ef90a7a28a276bc42fdba05b0d8d1fd916ea55ad4066ba12c5370",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "docs/BOOTSTRAP_INVENTORY.yaml",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "f5859e9b3dd9b9741422bed141acb98e4ebc01224ff5683e9d94c90830210ae6",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:docs/BROWSER_VERIFICATION.md",
+      "installed_sha256": "f5859e9b3dd9b9741422bed141acb98e4ebc01224ff5683e9d94c90830210ae6",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "docs/BROWSER_VERIFICATION.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": true,
+      "base_sha256": "601661fec15b6dbd8689a17c75b566406c582a316f45e6185634e1b1b621cfa4",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "601661fec15b6dbd8689a17c75b566406c582a316f45e6185634e1b1b621cfa4",
+      "merge_strategy": "append-only",
+      "owner": "project",
+      "path": "docs/EVIDENCE_LOG.md",
+      "protected": true,
+      "provision": "create-if-missing",
+      "required": true,
+      "role": "project_history",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "32d7ac6d03d60bcee57f10d898c59fedc79966a5c233ac728f684cdf432d8544",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:docs/UPGRADING.md",
+      "installed_sha256": "32d7ac6d03d60bcee57f10d898c59fedc79966a5c233ac728f684cdf432d8544",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "docs/UPGRADING.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "2ef752cb98483163339702017e123e83d6a7cc9f074a053b53b576692859d00a",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:docs/adr/0000-adr-template.md",
+      "installed_sha256": "2ef752cb98483163339702017e123e83d6a7cc9f074a053b53b576692859d00a",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "docs/adr/0000-adr-template.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "127ffd09d86f75728f115e1c51e0708943feb3be2b51e242ba31f3c772b25449",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:docs/adr/README.md",
+      "installed_sha256": "127ffd09d86f75728f115e1c51e0708943feb3be2b51e242ba31f3c772b25449",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "docs/adr/README.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "merge_strategy": "preserve",
+      "owner": "project",
+      "path": "docs/evidence/.gitkeep",
+      "protected": true,
+      "provision": "generate-or-preserve",
+      "required": true,
+      "role": "project_truth",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "ce71d0d139314962c01a9f057268b485d776f7b414c2a488bdaa2798d517ac61",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:docs/failure_scans/TEMPLATE.md",
+      "installed_sha256": "ce71d0d139314962c01a9f057268b485d776f7b414c2a488bdaa2798d517ac61",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "docs/failure_scans/TEMPLATE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "8fd48af8b161790ccfece6cb33588635e8c96792e58c4314e3c92e101873ae8d",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:docs/incidents/README.md",
+      "installed_sha256": "8fd48af8b161790ccfece6cb33588635e8c96792e58c4314e3c92e101873ae8d",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "docs/incidents/README.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "8f086826b86017e1ae3b9e3a7ac04b979f83e5097fc1b0cdc4229ed58a3adfdd",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:docs/quality_gates/ANTI_BRITTLENESS_GATE.md",
+      "installed_sha256": "8f086826b86017e1ae3b9e3a7ac04b979f83e5097fc1b0cdc4229ed58a3adfdd",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "docs/quality_gates/ANTI_BRITTLENESS_GATE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "08565ba1164506e6730e5ccda90f0d3f3746f3f90292396c87746e7617fd29cc",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:docs/quality_gates/README.md",
+      "installed_sha256": "08565ba1164506e6730e5ccda90f0d3f3746f3f90292396c87746e7617fd29cc",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "docs/quality_gates/README.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "c0d1e46bff9874c15a708db71d5131f28699593e5cee450583cbfe647396e221",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:profiles/catalog.json",
+      "installed_sha256": "c0d1e46bff9874c15a708db71d5131f28699593e5cee450583cbfe647396e221",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "profiles/catalog.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "72a26ebc7d2e677985827098cacf733b1436dc3002a16d54f7d5bb8b376e0253",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:prompts/ACCEPTANCE_FREEZE_TEMPLATE.md",
+      "installed_sha256": "72a26ebc7d2e677985827098cacf733b1436dc3002a16d54f7d5bb8b376e0253",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/ACCEPTANCE_FREEZE_TEMPLATE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "d759fe0ca81b1df3076e112d7f0137eba52da12ec4bc4a325742bd24d70bc340",
+      "desired_by": [
+        "profile:team"
+      ],
+      "generated_by": "scripts/init_template.py:new",
+      "installed_sha256": "d759fe0ca81b1df3076e112d7f0137eba52da12ec4bc4a325742bd24d70bc340",
+      "merge_strategy": "regenerate",
+      "owner": "template",
+      "path": "prompts/CODING_AGENT_STARTUP_PROMPT.md",
+      "protected": true,
+      "provision": "regenerate",
+      "required": true,
+      "role": "generated_control",
+      "schema": null,
+      "sensitivity": "project"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "645eb5563d3754d9f2527c1e0b0d37b5b3362fd5842d9fd3e0a38906d00de6d6",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:prompts/CTO_REVIEW_CHECKLIST.md",
+      "installed_sha256": "645eb5563d3754d9f2527c1e0b0d37b5b3362fd5842d9fd3e0a38906d00de6d6",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/CTO_REVIEW_CHECKLIST.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "d6ecfaabcc9904e1aed1be456b96c51c134fd2708280fa2c1f6f45263a1c3375",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:prompts/CTO_SESSION_PROMPT.md",
+      "installed_sha256": "d6ecfaabcc9904e1aed1be456b96c51c134fd2708280fa2c1f6f45263a1c3375",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/CTO_SESSION_PROMPT.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "4a790185c1e75ff8470d0410e094a4710cbacf8bcf2c2731dbb6576c6a80d30e",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:prompts/EVIDENCE_README_TEMPLATE.md",
+      "installed_sha256": "4a790185c1e75ff8470d0410e094a4710cbacf8bcf2c2731dbb6576c6a80d30e",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/EVIDENCE_README_TEMPLATE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "f7801a627969c61f10176d7758510bb9fc3f2bc38ba7ae328431210e2c8cc36d",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:prompts/FINAL_HANDOFF_TEMPLATE.md",
+      "installed_sha256": "f7801a627969c61f10176d7758510bb9fc3f2bc38ba7ae328431210e2c8cc36d",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/FINAL_HANDOFF_TEMPLATE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "a52a1067c40e917d133e502fad883a1146ce9a0920d4ef255288d0c23b43367d",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:prompts/RUNTIME_IDENTITY_CHECKLIST.md",
+      "installed_sha256": "a52a1067c40e917d133e502fad883a1146ce9a0920d4ef255288d0c23b43367d",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/RUNTIME_IDENTITY_CHECKLIST.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "8146003986790ea1c5721bbfc1f1642fc57a35d65a4afbeb08eb06fab20e51fe",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:prompts/SCHEMA_OWNERSHIP_TEMPLATE.md",
+      "installed_sha256": "8146003986790ea1c5721bbfc1f1642fc57a35d65a4afbeb08eb06fab20e51fe",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/SCHEMA_OWNERSHIP_TEMPLATE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "5cd51feef8cc08efabec25c3f4f6b82c97511e8cff92e4add6a3db791482656c",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:prompts/SLICE_CONTRACT_TEMPLATE.md",
+      "installed_sha256": "5cd51feef8cc08efabec25c3f4f6b82c97511e8cff92e4add6a3db791482656c",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/SLICE_CONTRACT_TEMPLATE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "18265bb0d6b038a34dd00ad53cdef65f3d11ec8cc89fc847ac7bd769e600c763",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:prompts/SUBAGENT_REVIEW_TEMPLATE.md",
+      "installed_sha256": "18265bb0d6b038a34dd00ad53cdef65f3d11ec8cc89fc847ac7bd769e600c763",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/SUBAGENT_REVIEW_TEMPLATE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "5c24d4076b68dfc3b19e8f754239e85176f06e4fd4bd267e3f1349f16d15089b",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:prompts/TOOL_MODEL_ROUTING_GUIDE.md",
+      "installed_sha256": "5c24d4076b68dfc3b19e8f754239e85176f06e4fd4bd267e3f1349f16d15089b",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "prompts/TOOL_MODEL_ROUTING_GUIDE.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "8d51b51fa83bf8f15578a6d85748a279dd582308f49dc7657b1e180b8b40ae7c",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:schemas/bootstrap_answers.schema.json",
+      "installed_sha256": "8d51b51fa83bf8f15578a6d85748a279dd582308f49dc7657b1e180b8b40ae7c",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/bootstrap_answers.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "1e55e581c7d4c3eed5bb6ed982d0928125af99994cd3d731e6c27c6234a89b3b",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:schemas/browser_verification.schema.json",
+      "installed_sha256": "1e55e581c7d4c3eed5bb6ed982d0928125af99994cd3d731e6c27c6234a89b3b",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/browser_verification.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "88602d8cd0dca7fb59452df44a31b5a35c214fecfeb01ddc51cdf1050bb7a398",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:schemas/evidence_manifest.schema.json",
+      "installed_sha256": "88602d8cd0dca7fb59452df44a31b5a35c214fecfeb01ddc51cdf1050bb7a398",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/evidence_manifest.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "33a7ab8a5892a904e53c3dbb57a0b8b12316fa3f72372fd335e8bdc1aa8eaf06",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:schemas/evidence_readme_contract.json",
+      "installed_sha256": "33a7ab8a5892a904e53c3dbb57a0b8b12316fa3f72372fd335e8bdc1aa8eaf06",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/evidence_readme_contract.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "88bc0f5acb0fc45152d26bf872e0d00d0e9644262e3860578b38b46b9405e8ab",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:schemas/final_handoff_contract.json",
+      "installed_sha256": "88bc0f5acb0fc45152d26bf872e0d00d0e9644262e3860578b38b46b9405e8ab",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/final_handoff_contract.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "1a16bb439dfea1eff52af555a858bec6c2dfb3eaa47dae4f2faea78917462ee4",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:schemas/finish_slice_handoff.schema.json",
+      "installed_sha256": "1a16bb439dfea1eff52af555a858bec6c2dfb3eaa47dae4f2faea78917462ee4",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/finish_slice_handoff.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "e4dad16fe9afe02d6d8ecf677646e5614dab0daefde9ccfe8d858238d05853fd",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:schemas/git_safety_report.schema.json",
+      "installed_sha256": "e4dad16fe9afe02d6d8ecf677646e5614dab0daefde9ccfe8d858238d05853fd",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/git_safety_report.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "4e46c6f04df930d503e1d773fe01d4ffca4f64161e9d66b7e09f30c1186bd6fb",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:schemas/isolation_release.schema.json",
+      "installed_sha256": "4e46c6f04df930d503e1d773fe01d4ffca4f64161e9d66b7e09f30c1186bd6fb",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/isolation_release.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "95f59b69965f6e7821caeb62600ff8527e0c6022f446811e2902736fccefe002",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:schemas/profile_catalog.schema.json",
+      "installed_sha256": "95f59b69965f6e7821caeb62600ff8527e0c6022f446811e2902736fccefe002",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/profile_catalog.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "1e8311cd05336939fea5b25f5a236c579090ed6310cb1d4194a5fde51911fa18",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:schemas/project_adapter.schema.json",
+      "installed_sha256": "1e8311cd05336939fea5b25f5a236c579090ed6310cb1d4194a5fde51911fa18",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/project_adapter.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "7e14353bbe0e0a307a3d4cae10df32fcc521e3dfc444c11f1a34e830e1575dc7",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:schemas/project_dna.schema.json",
+      "installed_sha256": "7e14353bbe0e0a307a3d4cae10df32fcc521e3dfc444c11f1a34e830e1575dc7",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/project_dna.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "8cb475f49c93aa8c3bf95c1e50c1e0bde9f84e2f90acfd57816f5ac894a03720",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:schemas/project_state.schema.json",
+      "installed_sha256": "8cb475f49c93aa8c3bf95c1e50c1e0bde9f84e2f90acfd57816f5ac894a03720",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/project_state.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "842f0a5c9bfbc5165b883d887a6b3aabfd7e4d9134743efa97d5a740867680d8",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:schemas/projectstate_assets.schema.json",
+      "installed_sha256": "842f0a5c9bfbc5165b883d887a6b3aabfd7e4d9134743efa97d5a740867680d8",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/projectstate_assets.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "302cf868cb509521d24f765730f3ed557d1cca9a304bf5ad0d550820c1600589",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:schemas/runtime_identity.schema.json",
+      "installed_sha256": "302cf868cb509521d24f765730f3ed557d1cca9a304bf5ad0d550820c1600589",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/runtime_identity.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "85b3a59a8105b8909e836e9e2571c9fe46a22a2c4ab6450c0f2e39d48f66a7f8",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:schemas/runtime_identity_v2.schema.json",
+      "installed_sha256": "85b3a59a8105b8909e836e9e2571c9fe46a22a2c4ab6450c0f2e39d48f66a7f8",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "schemas/runtime_identity_v2.schema.json",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "0075d61b01419c9ba302e1ec03767dd8e9c82283dd89cf2eeef9e85de3549989",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/AGENTS.md",
+      "installed_sha256": "0075d61b01419c9ba302e1ec03767dd8e9c82283dd89cf2eeef9e85de3549989",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/AGENTS.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "4007ebaf5e2080ea4160ac76efeb150f8847e0b56cf2fd1d03ef9c726ed8dcd7",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/check_state_docs.py",
+      "installed_sha256": "4007ebaf5e2080ea4160ac76efeb150f8847e0b56cf2fd1d03ef9c726ed8dcd7",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/check_state_docs.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "2f9b0e70a5b1d8c091dc8568f9b4c3ea0e69c435497cee9ce06ae16ded01dd2f",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:scripts/projectstate_agent_worktree.py",
+      "installed_sha256": "2f9b0e70a5b1d8c091dc8568f9b4c3ea0e69c435497cee9ce06ae16ded01dd2f",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_agent_worktree.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "7b7bc1b6c9142ee0532968b54c0e0e1131dd758f66db707d0be066c77bbe4d96",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_audit.py",
+      "installed_sha256": "7b7bc1b6c9142ee0532968b54c0e0e1131dd758f66db707d0be066c77bbe4d96",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_audit.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "27a4e7df39f0dc47a7c006f167cfab42512b11a61f9db4790d5574f7a2939787",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_bootstrap_apply.py",
+      "installed_sha256": "27a4e7df39f0dc47a7c006f167cfab42512b11a61f9db4790d5574f7a2939787",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_bootstrap_apply.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "d8bc24359ea604a19673000b441f4f6fef956be51b75290245f18c1b855bb862",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_brittleness_check.py",
+      "installed_sha256": "d8bc24359ea604a19673000b441f4f6fef956be51b75290245f18c1b855bb862",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_brittleness_check.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "e8d263b621d6f3ffc8451bc8c76c474fbf101f97425bb9c274bea6d3fb912ef1",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_browser_verify.py",
+      "installed_sha256": "e8d263b621d6f3ffc8451bc8c76c474fbf101f97425bb9c274bea6d3fb912ef1",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_browser_verify.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "e76c8e1c63246fc02e276e0b356c0ffc6e6a7d1894415ec574df04462b431f71",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_closure_check.py",
+      "installed_sha256": "e76c8e1c63246fc02e276e0b356c0ffc6e6a7d1894415ec574df04462b431f71",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_closure_check.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "fed228912f3a04b2b260215ae4ea30141aea9035c9be84d1bd637fbb1f2ca4b9",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_contracts.py",
+      "installed_sha256": "fed228912f3a04b2b260215ae4ea30141aea9035c9be84d1bd637fbb1f2ca4b9",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_contracts.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "e4ba5e153bdf7a01446bd8c7a70b902df258b899dfb6b9d308637e812b715673",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_doctor.py",
+      "installed_sha256": "e4ba5e153bdf7a01446bd8c7a70b902df258b899dfb6b9d308637e812b715673",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_doctor.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "b94339f80af625533b625c8cc82e6bbc7c68023a084293ea0fca32f92744489f",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_efficiency_check.py",
+      "installed_sha256": "b94339f80af625533b625c8cc82e6bbc7c68023a084293ea0fca32f92744489f",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_efficiency_check.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "e6f9fce9109514c84811db85c066154dabdf397995c51601b80cd59669715d5e",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_evidence_pack.py",
+      "installed_sha256": "e6f9fce9109514c84811db85c066154dabdf397995c51601b80cd59669715d5e",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_evidence_pack.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "1ff01faa413e309126770023b317f3c34fd4ee8f3fd90943c2131e7de4cdb224",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_evidence_type_check.py",
+      "installed_sha256": "1ff01faa413e309126770023b317f3c34fd4ee8f3fd90943c2131e7de4cdb224",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_evidence_type_check.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "17bb21175bf82dacd017de1b66e0bf2035e570ddd97ed13e9d18607650f5ec1a",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:scripts/projectstate_finish_slice.py",
+      "installed_sha256": "17bb21175bf82dacd017de1b66e0bf2035e570ddd97ed13e9d18607650f5ec1a",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_finish_slice.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "77ee28e678472ab4785b5f5cd8281a242400ea2e96374cbb86472cab8be285bd",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_generated_controls.py",
+      "installed_sha256": "77ee28e678472ab4785b5f5cd8281a242400ea2e96374cbb86472cab8be285bd",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_generated_controls.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "efc575c5d10a314c262cb5dfe02f965b5ac54112515c0c056984b644420d3ee6",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_git_safety_check.py",
+      "installed_sha256": "efc575c5d10a314c262cb5dfe02f965b5ac54112515c0c056984b644420d3ee6",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_git_safety_check.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "df4756ec901c7b7b9f96434dee2567b34a09870365dc000cb6a7e2e1ea861a22",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_git_safety_session.py",
+      "installed_sha256": "df4756ec901c7b7b9f96434dee2567b34a09870365dc000cb6a7e2e1ea861a22",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_git_safety_session.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "aecba70b9ea03f29a6f08643db91af944fd408653876d67004692a3854fc07c5",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_handoff.py",
+      "installed_sha256": "aecba70b9ea03f29a6f08643db91af944fd408653876d67004692a3854fc07c5",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_handoff.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "a5f8b31a54dab384c441e6d3e602921014cc9fb9fe30aa39f40d421b9d91b96d",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_instruction_lint.py",
+      "installed_sha256": "a5f8b31a54dab384c441e6d3e602921014cc9fb9fe30aa39f40d421b9d91b96d",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_instruction_lint.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "998a1b4530f2ce37708297cf911a3521756e028c628a0d6b373c0d5cec869dd8",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:scripts/projectstate_post_merge_verify.py",
+      "installed_sha256": "998a1b4530f2ce37708297cf911a3521756e028c628a0d6b373c0d5cec869dd8",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_post_merge_verify.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "eb1324efed93e5fd84414807b116e09a9569d417cfc34b897e0a1d8d0a4d0d03",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_quality_gate.py",
+      "installed_sha256": "eb1324efed93e5fd84414807b116e09a9569d417cfc34b897e0a1d8d0a4d0d03",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_quality_gate.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "c0114279d41187a706e109a74032b5eef99be29d1660c5c13be4b17addb8e94e",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:scripts/projectstate_remote_closure_finalizer.py",
+      "installed_sha256": "c0114279d41187a706e109a74032b5eef99be29d1660c5c13be4b17addb8e94e",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_remote_closure_finalizer.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "c71e6738e049491ecaac1054740c4e8520372904a40f39141ddcefce7acf1969",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_remote_truth_check.py",
+      "installed_sha256": "c71e6738e049491ecaac1054740c4e8520372904a40f39141ddcefce7acf1969",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_remote_truth_check.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "e3d5db502d3b63ce1031ff2dac268cd1abd470560ed9c44e4f0ea4d1252e8d82",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_runtime_proof.py",
+      "installed_sha256": "e3d5db502d3b63ce1031ff2dac268cd1abd470560ed9c44e4f0ea4d1252e8d82",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_runtime_proof.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "7a0c76a9bb0b5a27c0d9a9e2961bf4bb586f34bdbd09a8d0bf2474d20364cbae",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_runtime_truth_check.py",
+      "installed_sha256": "7a0c76a9bb0b5a27c0d9a9e2961bf4bb586f34bdbd09a8d0bf2474d20364cbae",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_runtime_truth_check.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "afdbccc7e7bf498c246443d0e2236b6f90bf5e517f466bebb704a14415956312",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_upgrade.py",
+      "installed_sha256": "afdbccc7e7bf498c246443d0e2236b6f90bf5e517f466bebb704a14415956312",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_upgrade.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "0988488afb7d0654c3dcd3059250ba0ae24748f7935ddaff9811ab9085bb8897",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_validate_schema.py",
+      "installed_sha256": "0988488afb7d0654c3dcd3059250ba0ae24748f7935ddaff9811ab9085bb8897",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_validate_schema.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "8ff4d7f4534833a41475171b68d20404452f56e3ea3d4677ab07cc82e8f4b358",
+      "desired_by": [
+        "core"
+      ],
+      "generated_by": "copy:scripts/projectstate_version_check.py",
+      "installed_sha256": "8ff4d7f4534833a41475171b68d20404452f56e3ea3d4677ab07cc82e8f4b358",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_version_check.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "d52ae3eae4457a12b22481eb822812e7ec45fb30c36204e34a5e485e291448fa",
+      "desired_by": [
+        "collaboration"
+      ],
+      "generated_by": "copy:scripts/projectstate_workspace_inventory.py",
+      "installed_sha256": "d52ae3eae4457a12b22481eb822812e7ec45fb30c36204e34a5e485e291448fa",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_workspace_inventory.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "232cae69a5828eb3db20e0299faf91c1ac767e9dde8e0c75ae95183d45d3eaef",
+      "desired_by": [
+        "proof"
+      ],
+      "generated_by": "copy:scripts/projectstate_worktree_guard.py",
+      "installed_sha256": "232cae69a5828eb3db20e0299faf91c1ac767e9dde8e0c75ae95183d45d3eaef",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "scripts/projectstate_worktree_guard.py",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    },
+    {
+      "append_only": false,
+      "base_sha256": "9a7fb790671f7b59161f70c54c9580f1f1de2cbab54b9ea047d0aab3881c212a",
+      "desired_by": [
+        "workflows"
+      ],
+      "generated_by": "copy:skills/improve/SKILL.md",
+      "installed_sha256": "9a7fb790671f7b59161f70c54c9580f1f1de2cbab54b9ea047d0aab3881c212a",
+      "merge_strategy": "replace-if-unmodified",
+      "owner": "template",
+      "path": "skills/improve/SKILL.md",
+      "protected": false,
+      "provision": "copy",
+      "required": true,
+      "role": "workflow_asset",
+      "schema": null,
+      "sensitivity": "public"
+    }
+  ],
+  "profile": "team",
+  "profile_dependencies": [
+    "minimal",
+    "solo"
+  ],
+  "required_gate_level": 1,
+  "retired_assets": [],
+  "schema": "projectstate.runtime_assets.v2",
+  "template_commit": null,
+  "template_version": "projectstate-template-v5",
+  "upgrade_history": [],
+  "validations": [
+    "evidence_contracts",
+    "finish_slice_contract",
+    "git_safety_contract",
+    "post_merge_contract",
+    "quality_gate_level_1",
+    "remote_closure_contract",
+    "runtime_contracts",
+    "worktree_contract"
+  ]
+}

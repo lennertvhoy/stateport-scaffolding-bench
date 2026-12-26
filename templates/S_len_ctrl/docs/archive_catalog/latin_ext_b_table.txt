@@ -1,0 +1,10 @@
+Latin Extended-B Reference Table
+================================
+Code point range: U+0180 .. U+024F
+Columns: CODE_POINT | DEC | CAT | BIDI | NAME
+------------------------------------------------------------------------
+    U+0180 |   384 |  Ll |    L | LATIN SMALL LETTER B WITH STROKE
+    U+0181 |   385 |  Lu |    L | LATIN CAPITAL LETTER B WITH HOOK
+    U+0182 |   386 |  Lu |    L | LATIN CAPITAL LETTER B WITH TOPBAR
+    U+0183 |   387 |  Ll |    L | LATIN SMALL LETTER B WITH TOPBAR
+    U+0184 |   388 |  Lu |    L | LATIN CAPITAL LETTER TONE SIX

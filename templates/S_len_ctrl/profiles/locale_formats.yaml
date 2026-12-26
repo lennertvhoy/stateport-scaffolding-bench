@@ -1,0 +1,121 @@
+locales:
+  ca_AD:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: EUR
+    date_sample: "2025-11-18"
+  ar_AE:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: AED
+    date_sample: "2025-11-18"
+  fa_AF:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: AFN
+    date_sample: "2025-11-18"
+  sq_AL:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: ALL
+    date_sample: "2025-11-18"
+  hy_AM:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: AMD
+    date_sample: "2025-11-18"
+  es_AR:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: ARS
+    date_sample: "2025-11-18"
+  de_AT:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: EUR
+    date_sample: "2025-11-18"
+  en_AU:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: AUD
+    date_sample: "2025-11-18"
+  az_AZ:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: AZN
+    date_sample: "2025-11-18"
+  bs_BA:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: BAM
+    date_sample: "2025-11-18"
+  bn_BD:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: BDT
+    date_sample: "2025-11-18"
+  nl_BE:
+    decimal_sep: ","
+    thousands_sep: "."
+    currency: EUR
+    date_sample: "2025-11-18"
+  bg_BG:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: BGN
+    date_sample: "2025-11-18"
+  ar_BH:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: BHD
+    date_sample: "2025-11-18"
+  pt_BR:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: BRL
+    date_sample: "2025-11-18"
+  en_CA:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: CAD
+    date_sample: "2025-11-18"
+  de_CH:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: CHF
+    date_sample: "2025-11-18"
+  es_CL:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: CLP
+    date_sample: "2025-11-18"
+  zh_CN:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: CNY
+    date_sample: "2025-11-18"
+  es_CO:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: COP
+    date_sample: "2025-11-18"
+  es_CR:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: CRC
+    date_sample: "2025-11-18"
+  el_CY:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: EUR
+    date_sample: "2025-11-18"
+  cs_CZ:
+    decimal_sep: "."
+    thousands_sep: ","
+    currency: CZK
+    date_sample: "2025-11-18"
+  de_DE:
+    decimal_sep: ","
+    thousands_sep: "."
+    currency: EUR
+    date_sample: "2025-11-18"

@@ -1,0 +1,2567 @@
+{
+  "block": "Cyrillic",
+  "range": "U+0400..U+04FF",
+  "count": 256,
+  "characters": [
+    {
+      "code_point": "U+0400",
+      "decimal": 1024,
+      "hex": "0x0400",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IE WITH GRAVE"
+    },
+    {
+      "code_point": "U+0401",
+      "decimal": 1025,
+      "hex": "0x0401",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IO"
+    },
+    {
+      "code_point": "U+0402",
+      "decimal": 1026,
+      "hex": "0x0402",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER DJE"
+    },
+    {
+      "code_point": "U+0403",
+      "decimal": 1027,
+      "hex": "0x0403",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER GJE"
+    },
+    {
+      "code_point": "U+0404",
+      "decimal": 1028,
+      "hex": "0x0404",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER UKRAINIAN IE"
+    },
+    {
+      "code_point": "U+0405",
+      "decimal": 1029,
+      "hex": "0x0405",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER DZE"
+    },
+    {
+      "code_point": "U+0406",
+      "decimal": 1030,
+      "hex": "0x0406",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER BYELORUSSIAN-UKRAINIAN I"
+    },
+    {
+      "code_point": "U+0407",
+      "decimal": 1031,
+      "hex": "0x0407",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER YI"
+    },
+    {
+      "code_point": "U+0408",
+      "decimal": 1032,
+      "hex": "0x0408",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER JE"
+    },
+    {
+      "code_point": "U+0409",
+      "decimal": 1033,
+      "hex": "0x0409",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER LJE"
+    },
+    {
+      "code_point": "U+040A",
+      "decimal": 1034,
+      "hex": "0x040a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER NJE"
+    },
+    {
+      "code_point": "U+040B",
+      "decimal": 1035,
+      "hex": "0x040b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER TSHE"
+    },
+    {
+      "code_point": "U+040C",
+      "decimal": 1036,
+      "hex": "0x040c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KJE"
+    },
+    {
+      "code_point": "U+040D",
+      "decimal": 1037,
+      "hex": "0x040d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER I WITH GRAVE"
+    },
+    {
+      "code_point": "U+040E",
+      "decimal": 1038,
+      "hex": "0x040e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SHORT U"
+    },
+    {
+      "code_point": "U+040F",
+      "decimal": 1039,
+      "hex": "0x040f",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER DZHE"
+    },
+    {
+      "code_point": "U+0410",
+      "decimal": 1040,
+      "hex": "0x0410",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER A"
+    },
+    {
+      "code_point": "U+0411",
+      "decimal": 1041,
+      "hex": "0x0411",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER BE"
+    },
+    {
+      "code_point": "U+0412",
+      "decimal": 1042,
+      "hex": "0x0412",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER VE"
+    },
+    {
+      "code_point": "U+0413",
+      "decimal": 1043,
+      "hex": "0x0413",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER GHE"
+    },
+    {
+      "code_point": "U+0414",
+      "decimal": 1044,
+      "hex": "0x0414",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER DE"
+    },
+    {
+      "code_point": "U+0415",
+      "decimal": 1045,
+      "hex": "0x0415",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IE"
+    },
+    {
+      "code_point": "U+0416",
+      "decimal": 1046,
+      "hex": "0x0416",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ZHE"
+    },
+    {
+      "code_point": "U+0417",
+      "decimal": 1047,
+      "hex": "0x0417",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ZE"
+    },
+    {
+      "code_point": "U+0418",
+      "decimal": 1048,
+      "hex": "0x0418",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER I"
+    },
+    {
+      "code_point": "U+0419",
+      "decimal": 1049,
+      "hex": "0x0419",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SHORT I"
+    },
+    {
+      "code_point": "U+041A",
+      "decimal": 1050,
+      "hex": "0x041a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KA"
+    },
+    {
+      "code_point": "U+041B",
+      "decimal": 1051,
+      "hex": "0x041b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EL"
+    },
+    {
+      "code_point": "U+041C",
+      "decimal": 1052,
+      "hex": "0x041c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EM"
+    },
+    {
+      "code_point": "U+041D",
+      "decimal": 1053,
+      "hex": "0x041d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EN"
+    },
+    {
+      "code_point": "U+041E",
+      "decimal": 1054,
+      "hex": "0x041e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER O"
+    },
+    {
+      "code_point": "U+041F",
+      "decimal": 1055,
+      "hex": "0x041f",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER PE"
+    },
+    {
+      "code_point": "U+0420",
+      "decimal": 1056,
+      "hex": "0x0420",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ER"
+    },
+    {
+      "code_point": "U+0421",
+      "decimal": 1057,
+      "hex": "0x0421",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ES"
+    },
+    {
+      "code_point": "U+0422",
+      "decimal": 1058,
+      "hex": "0x0422",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER TE"
+    },
+    {
+      "code_point": "U+0423",
+      "decimal": 1059,
+      "hex": "0x0423",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER U"
+    },
+    {
+      "code_point": "U+0424",
+      "decimal": 1060,
+      "hex": "0x0424",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EF"
+    },
+    {
+      "code_point": "U+0425",
+      "decimal": 1061,
+      "hex": "0x0425",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER HA"
+    },
+    {
+      "code_point": "U+0426",
+      "decimal": 1062,
+      "hex": "0x0426",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER TSE"
+    },
+    {
+      "code_point": "U+0427",
+      "decimal": 1063,
+      "hex": "0x0427",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER CHE"
+    },
+    {
+      "code_point": "U+0428",
+      "decimal": 1064,
+      "hex": "0x0428",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SHA"
+    },
+    {
+      "code_point": "U+0429",
+      "decimal": 1065,
+      "hex": "0x0429",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SHCHA"
+    },
+    {
+      "code_point": "U+042A",
+      "decimal": 1066,
+      "hex": "0x042a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER HARD SIGN"
+    },
+    {
+      "code_point": "U+042B",
+      "decimal": 1067,
+      "hex": "0x042b",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER YERU"
+    },
+    {
+      "code_point": "U+042C",
+      "decimal": 1068,
+      "hex": "0x042c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SOFT SIGN"
+    },
+    {
+      "code_point": "U+042D",
+      "decimal": 1069,
+      "hex": "0x042d",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER E"
+    },
+    {
+      "code_point": "U+042E",
+      "decimal": 1070,
+      "hex": "0x042e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER YU"
+    },
+    {
+      "code_point": "U+042F",
+      "decimal": 1071,
+      "hex": "0x042f",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER YA"
+    },
+    {
+      "code_point": "U+0430",
+      "decimal": 1072,
+      "hex": "0x0430",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER A"
+    },
+    {
+      "code_point": "U+0431",
+      "decimal": 1073,
+      "hex": "0x0431",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER BE"
+    },
+    {
+      "code_point": "U+0432",
+      "decimal": 1074,
+      "hex": "0x0432",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER VE"
+    },
+    {
+      "code_point": "U+0433",
+      "decimal": 1075,
+      "hex": "0x0433",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER GHE"
+    },
+    {
+      "code_point": "U+0434",
+      "decimal": 1076,
+      "hex": "0x0434",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER DE"
+    },
+    {
+      "code_point": "U+0435",
+      "decimal": 1077,
+      "hex": "0x0435",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IE"
+    },
+    {
+      "code_point": "U+0436",
+      "decimal": 1078,
+      "hex": "0x0436",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ZHE"
+    },
+    {
+      "code_point": "U+0437",
+      "decimal": 1079,
+      "hex": "0x0437",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ZE"
+    },
+    {
+      "code_point": "U+0438",
+      "decimal": 1080,
+      "hex": "0x0438",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER I"
+    },
+    {
+      "code_point": "U+0439",
+      "decimal": 1081,
+      "hex": "0x0439",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SHORT I"
+    },
+    {
+      "code_point": "U+043A",
+      "decimal": 1082,
+      "hex": "0x043a",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KA"
+    },
+    {
+      "code_point": "U+043B",
+      "decimal": 1083,
+      "hex": "0x043b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EL"
+    },
+    {
+      "code_point": "U+043C",
+      "decimal": 1084,
+      "hex": "0x043c",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EM"
+    },
+    {
+      "code_point": "U+043D",
+      "decimal": 1085,
+      "hex": "0x043d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EN"
+    },
+    {
+      "code_point": "U+043E",
+      "decimal": 1086,
+      "hex": "0x043e",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER O"
+    },
+    {
+      "code_point": "U+043F",
+      "decimal": 1087,
+      "hex": "0x043f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER PE"
+    },
+    {
+      "code_point": "U+0440",
+      "decimal": 1088,
+      "hex": "0x0440",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ER"
+    },
+    {
+      "code_point": "U+0441",
+      "decimal": 1089,
+      "hex": "0x0441",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ES"
+    },
+    {
+      "code_point": "U+0442",
+      "decimal": 1090,
+      "hex": "0x0442",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER TE"
+    },
+    {
+      "code_point": "U+0443",
+      "decimal": 1091,
+      "hex": "0x0443",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER U"
+    },
+    {
+      "code_point": "U+0444",
+      "decimal": 1092,
+      "hex": "0x0444",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EF"
+    },
+    {
+      "code_point": "U+0445",
+      "decimal": 1093,
+      "hex": "0x0445",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER HA"
+    },
+    {
+      "code_point": "U+0446",
+      "decimal": 1094,
+      "hex": "0x0446",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER TSE"
+    },
+    {
+      "code_point": "U+0447",
+      "decimal": 1095,
+      "hex": "0x0447",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER CHE"
+    },
+    {
+      "code_point": "U+0448",
+      "decimal": 1096,
+      "hex": "0x0448",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SHA"
+    },
+    {
+      "code_point": "U+0449",
+      "decimal": 1097,
+      "hex": "0x0449",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SHCHA"
+    },
+    {
+      "code_point": "U+044A",
+      "decimal": 1098,
+      "hex": "0x044a",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER HARD SIGN"
+    },
+    {
+      "code_point": "U+044B",
+      "decimal": 1099,
+      "hex": "0x044b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER YERU"
+    },
+    {
+      "code_point": "U+044C",
+      "decimal": 1100,
+      "hex": "0x044c",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SOFT SIGN"
+    },
+    {
+      "code_point": "U+044D",
+      "decimal": 1101,
+      "hex": "0x044d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER E"
+    },
+    {
+      "code_point": "U+044E",
+      "decimal": 1102,
+      "hex": "0x044e",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER YU"
+    },
+    {
+      "code_point": "U+044F",
+      "decimal": 1103,
+      "hex": "0x044f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER YA"
+    },
+    {
+      "code_point": "U+0450",
+      "decimal": 1104,
+      "hex": "0x0450",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IE WITH GRAVE"
+    },
+    {
+      "code_point": "U+0451",
+      "decimal": 1105,
+      "hex": "0x0451",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IO"
+    },
+    {
+      "code_point": "U+0452",
+      "decimal": 1106,
+      "hex": "0x0452",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER DJE"
+    },
+    {
+      "code_point": "U+0453",
+      "decimal": 1107,
+      "hex": "0x0453",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER GJE"
+    },
+    {
+      "code_point": "U+0454",
+      "decimal": 1108,
+      "hex": "0x0454",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER UKRAINIAN IE"
+    },
+    {
+      "code_point": "U+0455",
+      "decimal": 1109,
+      "hex": "0x0455",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER DZE"
+    },
+    {
+      "code_point": "U+0456",
+      "decimal": 1110,
+      "hex": "0x0456",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I"
+    },
+    {
+      "code_point": "U+0457",
+      "decimal": 1111,
+      "hex": "0x0457",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER YI"
+    },
+    {
+      "code_point": "U+0458",
+      "decimal": 1112,
+      "hex": "0x0458",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER JE"
+    },
+    {
+      "code_point": "U+0459",
+      "decimal": 1113,
+      "hex": "0x0459",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER LJE"
+    },
+    {
+      "code_point": "U+045A",
+      "decimal": 1114,
+      "hex": "0x045a",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER NJE"
+    },
+    {
+      "code_point": "U+045B",
+      "decimal": 1115,
+      "hex": "0x045b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER TSHE"
+    },
+    {
+      "code_point": "U+045C",
+      "decimal": 1116,
+      "hex": "0x045c",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KJE"
+    },
+    {
+      "code_point": "U+045D",
+      "decimal": 1117,
+      "hex": "0x045d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER I WITH GRAVE"
+    },
+    {
+      "code_point": "U+045E",
+      "decimal": 1118,
+      "hex": "0x045e",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SHORT U"
+    },
+    {
+      "code_point": "U+045F",
+      "decimal": 1119,
+      "hex": "0x045f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER DZHE"
+    },
+    {
+      "code_point": "U+0460",
+      "decimal": 1120,
+      "hex": "0x0460",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER OMEGA"
+    },
+    {
+      "code_point": "U+0461",
+      "decimal": 1121,
+      "hex": "0x0461",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER OMEGA"
+    },
+    {
+      "code_point": "U+0462",
+      "decimal": 1122,
+      "hex": "0x0462",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER YAT"
+    },
+    {
+      "code_point": "U+0463",
+      "decimal": 1123,
+      "hex": "0x0463",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER YAT"
+    },
+    {
+      "code_point": "U+0464",
+      "decimal": 1124,
+      "hex": "0x0464",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IOTIFIED E"
+    },
+    {
+      "code_point": "U+0465",
+      "decimal": 1125,
+      "hex": "0x0465",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IOTIFIED E"
+    },
+    {
+      "code_point": "U+0466",
+      "decimal": 1126,
+      "hex": "0x0466",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER LITTLE YUS"
+    },
+    {
+      "code_point": "U+0467",
+      "decimal": 1127,
+      "hex": "0x0467",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER LITTLE YUS"
+    },
+    {
+      "code_point": "U+0468",
+      "decimal": 1128,
+      "hex": "0x0468",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IOTIFIED LITTLE YUS"
+    },
+    {
+      "code_point": "U+0469",
+      "decimal": 1129,
+      "hex": "0x0469",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IOTIFIED LITTLE YUS"
+    },
+    {
+      "code_point": "U+046A",
+      "decimal": 1130,
+      "hex": "0x046a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER BIG YUS"
+    },
+    {
+      "code_point": "U+046B",
+      "decimal": 1131,
+      "hex": "0x046b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER BIG YUS"
+    },
+    {
+      "code_point": "U+046C",
+      "decimal": 1132,
+      "hex": "0x046c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IOTIFIED BIG YUS"
+    },
+    {
+      "code_point": "U+046D",
+      "decimal": 1133,
+      "hex": "0x046d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IOTIFIED BIG YUS"
+    },
+    {
+      "code_point": "U+046E",
+      "decimal": 1134,
+      "hex": "0x046e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KSI"
+    },
+    {
+      "code_point": "U+046F",
+      "decimal": 1135,
+      "hex": "0x046f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KSI"
+    },
+    {
+      "code_point": "U+0470",
+      "decimal": 1136,
+      "hex": "0x0470",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER PSI"
+    },
+    {
+      "code_point": "U+0471",
+      "decimal": 1137,
+      "hex": "0x0471",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER PSI"
+    },
+    {
+      "code_point": "U+0472",
+      "decimal": 1138,
+      "hex": "0x0472",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER FITA"
+    },
+    {
+      "code_point": "U+0473",
+      "decimal": 1139,
+      "hex": "0x0473",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER FITA"
+    },
+    {
+      "code_point": "U+0474",
+      "decimal": 1140,
+      "hex": "0x0474",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IZHITSA"
+    },
+    {
+      "code_point": "U+0475",
+      "decimal": 1141,
+      "hex": "0x0475",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IZHITSA"
+    },
+    {
+      "code_point": "U+0476",
+      "decimal": 1142,
+      "hex": "0x0476",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IZHITSA WITH DOUBLE GRAVE ACCENT"
+    },
+    {
+      "code_point": "U+0477",
+      "decimal": 1143,
+      "hex": "0x0477",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IZHITSA WITH DOUBLE GRAVE ACCENT"
+    },
+    {
+      "code_point": "U+0478",
+      "decimal": 1144,
+      "hex": "0x0478",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER UK"
+    },
+    {
+      "code_point": "U+0479",
+      "decimal": 1145,
+      "hex": "0x0479",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER UK"
+    },
+    {
+      "code_point": "U+047A",
+      "decimal": 1146,
+      "hex": "0x047a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ROUND OMEGA"
+    },
+    {
+      "code_point": "U+047B",
+      "decimal": 1147,
+      "hex": "0x047b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ROUND OMEGA"
+    },
+    {
+      "code_point": "U+047C",
+      "decimal": 1148,
+      "hex": "0x047c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER OMEGA WITH TITLO"
+    },
+    {
+      "code_point": "U+047D",
+      "decimal": 1149,
+      "hex": "0x047d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER OMEGA WITH TITLO"
+    },
+    {
+      "code_point": "U+047E",
+      "decimal": 1150,
+      "hex": "0x047e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER OT"
+    },
+    {
+      "code_point": "U+047F",
+      "decimal": 1151,
+      "hex": "0x047f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER OT"
+    },
+    {
+      "code_point": "U+0480",
+      "decimal": 1152,
+      "hex": "0x0480",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KOPPA"
+    },
+    {
+      "code_point": "U+0481",
+      "decimal": 1153,
+      "hex": "0x0481",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KOPPA"
+    },
+    {
+      "code_point": "U+0482",
+      "decimal": 1154,
+      "hex": "0x0482",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC THOUSANDS SIGN"
+    },
+    {
+      "code_point": "U+0483",
+      "decimal": 1155,
+      "hex": "0x0483",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING CYRILLIC TITLO"
+    },
+    {
+      "code_point": "U+0484",
+      "decimal": 1156,
+      "hex": "0x0484",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING CYRILLIC PALATALIZATION"
+    },
+    {
+      "code_point": "U+0485",
+      "decimal": 1157,
+      "hex": "0x0485",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING CYRILLIC DASIA PNEUMATA"
+    },
+    {
+      "code_point": "U+0486",
+      "decimal": 1158,
+      "hex": "0x0486",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING CYRILLIC PSILI PNEUMATA"
+    },
+    {
+      "code_point": "U+0487",
+      "decimal": 1159,
+      "hex": "0x0487",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 230,
+      "mirrored": false,
+      "name": "COMBINING CYRILLIC POKRYTIE"
+    },
+    {
+      "code_point": "U+0488",
+      "decimal": 1160,
+      "hex": "0x0488",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING CYRILLIC HUNDRED THOUSANDS SIGN"
+    },
+    {
+      "code_point": "U+0489",
+      "decimal": 1161,
+      "hex": "0x0489",
+      "category": "Me",
+      "bidi": "NSM",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMBINING CYRILLIC MILLIONS SIGN"
+    },
+    {
+      "code_point": "U+048A",
+      "decimal": 1162,
+      "hex": "0x048a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SHORT I WITH TAIL"
+    },
+    {
+      "code_point": "U+048B",
+      "decimal": 1163,
+      "hex": "0x048b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SHORT I WITH TAIL"
+    },
+    {
+      "code_point": "U+048C",
+      "decimal": 1164,
+      "hex": "0x048c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SEMISOFT SIGN"
+    },
+    {
+      "code_point": "U+048D",
+      "decimal": 1165,
+      "hex": "0x048d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SEMISOFT SIGN"
+    },
+    {
+      "code_point": "U+048E",
+      "decimal": 1166,
+      "hex": "0x048e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ER WITH TICK"
+    },
+    {
+      "code_point": "U+048F",
+      "decimal": 1167,
+      "hex": "0x048f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ER WITH TICK"
+    },
+    {
+      "code_point": "U+0490",
+      "decimal": 1168,
+      "hex": "0x0490",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER GHE WITH UPTURN"
+    },
+    {
+      "code_point": "U+0491",
+      "decimal": 1169,
+      "hex": "0x0491",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER GHE WITH UPTURN"
+    },
+    {
+      "code_point": "U+0492",
+      "decimal": 1170,
+      "hex": "0x0492",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER GHE WITH STROKE"
+    },
+    {
+      "code_point": "U+0493",
+      "decimal": 1171,
+      "hex": "0x0493",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER GHE WITH STROKE"
+    },
+    {
+      "code_point": "U+0494",
+      "decimal": 1172,
+      "hex": "0x0494",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER GHE WITH MIDDLE HOOK"
+    },
+    {
+      "code_point": "U+0495",
+      "decimal": 1173,
+      "hex": "0x0495",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER GHE WITH MIDDLE HOOK"
+    },
+    {
+      "code_point": "U+0496",
+      "decimal": 1174,
+      "hex": "0x0496",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ZHE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+0497",
+      "decimal": 1175,
+      "hex": "0x0497",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ZHE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+0498",
+      "decimal": 1176,
+      "hex": "0x0498",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ZE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+0499",
+      "decimal": 1177,
+      "hex": "0x0499",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ZE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+049A",
+      "decimal": 1178,
+      "hex": "0x049a",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KA WITH DESCENDER"
+    },
+    {
+      "code_point": "U+049B",
+      "decimal": 1179,
+      "hex": "0x049b",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KA WITH DESCENDER"
+    },
+    {
+      "code_point": "U+049C",
+      "decimal": 1180,
+      "hex": "0x049c",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KA WITH VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+049D",
+      "decimal": 1181,
+      "hex": "0x049d",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KA WITH VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+049E",
+      "decimal": 1182,
+      "hex": "0x049e",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KA WITH STROKE"
+    },
+    {
+      "code_point": "U+049F",
+      "decimal": 1183,
+      "hex": "0x049f",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KA WITH STROKE"
+    },
+    {
+      "code_point": "U+04A0",
+      "decimal": 1184,
+      "hex": "0x04a0",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER BASHKIR KA"
+    },
+    {
+      "code_point": "U+04A1",
+      "decimal": 1185,
+      "hex": "0x04a1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER BASHKIR KA"
+    },
+    {
+      "code_point": "U+04A2",
+      "decimal": 1186,
+      "hex": "0x04a2",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EN WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04A3",
+      "decimal": 1187,
+      "hex": "0x04a3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EN WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04A4",
+      "decimal": 1188,
+      "hex": "0x04a4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LIGATURE EN GHE"
+    },
+    {
+      "code_point": "U+04A5",
+      "decimal": 1189,
+      "hex": "0x04a5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LIGATURE EN GHE"
+    },
+    {
+      "code_point": "U+04A6",
+      "decimal": 1190,
+      "hex": "0x04a6",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER PE WITH MIDDLE HOOK"
+    },
+    {
+      "code_point": "U+04A7",
+      "decimal": 1191,
+      "hex": "0x04a7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER PE WITH MIDDLE HOOK"
+    },
+    {
+      "code_point": "U+04A8",
+      "decimal": 1192,
+      "hex": "0x04a8",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ABKHASIAN HA"
+    },
+    {
+      "code_point": "U+04A9",
+      "decimal": 1193,
+      "hex": "0x04a9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ABKHASIAN HA"
+    },
+    {
+      "code_point": "U+04AA",
+      "decimal": 1194,
+      "hex": "0x04aa",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ES WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04AB",
+      "decimal": 1195,
+      "hex": "0x04ab",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ES WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04AC",
+      "decimal": 1196,
+      "hex": "0x04ac",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER TE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04AD",
+      "decimal": 1197,
+      "hex": "0x04ad",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER TE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04AE",
+      "decimal": 1198,
+      "hex": "0x04ae",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER STRAIGHT U"
+    },
+    {
+      "code_point": "U+04AF",
+      "decimal": 1199,
+      "hex": "0x04af",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER STRAIGHT U"
+    },
+    {
+      "code_point": "U+04B0",
+      "decimal": 1200,
+      "hex": "0x04b0",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER STRAIGHT U WITH STROKE"
+    },
+    {
+      "code_point": "U+04B1",
+      "decimal": 1201,
+      "hex": "0x04b1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER STRAIGHT U WITH STROKE"
+    },
+    {
+      "code_point": "U+04B2",
+      "decimal": 1202,
+      "hex": "0x04b2",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER HA WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04B3",
+      "decimal": 1203,
+      "hex": "0x04b3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER HA WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04B4",
+      "decimal": 1204,
+      "hex": "0x04b4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LIGATURE TE TSE"
+    },
+    {
+      "code_point": "U+04B5",
+      "decimal": 1205,
+      "hex": "0x04b5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LIGATURE TE TSE"
+    },
+    {
+      "code_point": "U+04B6",
+      "decimal": 1206,
+      "hex": "0x04b6",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER CHE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04B7",
+      "decimal": 1207,
+      "hex": "0x04b7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER CHE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04B8",
+      "decimal": 1208,
+      "hex": "0x04b8",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER CHE WITH VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+04B9",
+      "decimal": 1209,
+      "hex": "0x04b9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER CHE WITH VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+04BA",
+      "decimal": 1210,
+      "hex": "0x04ba",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SHHA"
+    },
+    {
+      "code_point": "U+04BB",
+      "decimal": 1211,
+      "hex": "0x04bb",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SHHA"
+    },
+    {
+      "code_point": "U+04BC",
+      "decimal": 1212,
+      "hex": "0x04bc",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ABKHASIAN CHE"
+    },
+    {
+      "code_point": "U+04BD",
+      "decimal": 1213,
+      "hex": "0x04bd",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ABKHASIAN CHE"
+    },
+    {
+      "code_point": "U+04BE",
+      "decimal": 1214,
+      "hex": "0x04be",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ABKHASIAN CHE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04BF",
+      "decimal": 1215,
+      "hex": "0x04bf",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ABKHASIAN CHE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04C0",
+      "decimal": 1216,
+      "hex": "0x04c0",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC LETTER PALOCHKA"
+    },
+    {
+      "code_point": "U+04C1",
+      "decimal": 1217,
+      "hex": "0x04c1",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ZHE WITH BREVE"
+    },
+    {
+      "code_point": "U+04C2",
+      "decimal": 1218,
+      "hex": "0x04c2",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ZHE WITH BREVE"
+    },
+    {
+      "code_point": "U+04C3",
+      "decimal": 1219,
+      "hex": "0x04c3",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KA WITH HOOK"
+    },
+    {
+      "code_point": "U+04C4",
+      "decimal": 1220,
+      "hex": "0x04c4",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KA WITH HOOK"
+    },
+    {
+      "code_point": "U+04C5",
+      "decimal": 1221,
+      "hex": "0x04c5",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EL WITH TAIL"
+    },
+    {
+      "code_point": "U+04C6",
+      "decimal": 1222,
+      "hex": "0x04c6",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EL WITH TAIL"
+    },
+    {
+      "code_point": "U+04C7",
+      "decimal": 1223,
+      "hex": "0x04c7",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EN WITH HOOK"
+    },
+    {
+      "code_point": "U+04C8",
+      "decimal": 1224,
+      "hex": "0x04c8",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EN WITH HOOK"
+    },
+    {
+      "code_point": "U+04C9",
+      "decimal": 1225,
+      "hex": "0x04c9",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EN WITH TAIL"
+    },
+    {
+      "code_point": "U+04CA",
+      "decimal": 1226,
+      "hex": "0x04ca",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EN WITH TAIL"
+    },
+    {
+      "code_point": "U+04CB",
+      "decimal": 1227,
+      "hex": "0x04cb",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER KHAKASSIAN CHE"
+    },
+    {
+      "code_point": "U+04CC",
+      "decimal": 1228,
+      "hex": "0x04cc",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER KHAKASSIAN CHE"
+    },
+    {
+      "code_point": "U+04CD",
+      "decimal": 1229,
+      "hex": "0x04cd",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER EM WITH TAIL"
+    },
+    {
+      "code_point": "U+04CE",
+      "decimal": 1230,
+      "hex": "0x04ce",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER EM WITH TAIL"
+    },
+    {
+      "code_point": "U+04CF",
+      "decimal": 1231,
+      "hex": "0x04cf",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER PALOCHKA"
+    },
+    {
+      "code_point": "U+04D0",
+      "decimal": 1232,
+      "hex": "0x04d0",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER A WITH BREVE"
+    },
+    {
+      "code_point": "U+04D1",
+      "decimal": 1233,
+      "hex": "0x04d1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER A WITH BREVE"
+    },
+    {
+      "code_point": "U+04D2",
+      "decimal": 1234,
+      "hex": "0x04d2",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER A WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04D3",
+      "decimal": 1235,
+      "hex": "0x04d3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER A WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04D4",
+      "decimal": 1236,
+      "hex": "0x04d4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LIGATURE A IE"
+    },
+    {
+      "code_point": "U+04D5",
+      "decimal": 1237,
+      "hex": "0x04d5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LIGATURE A IE"
+    },
+    {
+      "code_point": "U+04D6",
+      "decimal": 1238,
+      "hex": "0x04d6",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER IE WITH BREVE"
+    },
+    {
+      "code_point": "U+04D7",
+      "decimal": 1239,
+      "hex": "0x04d7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER IE WITH BREVE"
+    },
+    {
+      "code_point": "U+04D8",
+      "decimal": 1240,
+      "hex": "0x04d8",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SCHWA"
+    },
+    {
+      "code_point": "U+04D9",
+      "decimal": 1241,
+      "hex": "0x04d9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SCHWA"
+    },
+    {
+      "code_point": "U+04DA",
+      "decimal": 1242,
+      "hex": "0x04da",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER SCHWA WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04DB",
+      "decimal": 1243,
+      "hex": "0x04db",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER SCHWA WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04DC",
+      "decimal": 1244,
+      "hex": "0x04dc",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ZHE WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04DD",
+      "decimal": 1245,
+      "hex": "0x04dd",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ZHE WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04DE",
+      "decimal": 1246,
+      "hex": "0x04de",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ZE WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04DF",
+      "decimal": 1247,
+      "hex": "0x04df",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ZE WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04E0",
+      "decimal": 1248,
+      "hex": "0x04e0",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER ABKHASIAN DZE"
+    },
+    {
+      "code_point": "U+04E1",
+      "decimal": 1249,
+      "hex": "0x04e1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER ABKHASIAN DZE"
+    },
+    {
+      "code_point": "U+04E2",
+      "decimal": 1250,
+      "hex": "0x04e2",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER I WITH MACRON"
+    },
+    {
+      "code_point": "U+04E3",
+      "decimal": 1251,
+      "hex": "0x04e3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER I WITH MACRON"
+    },
+    {
+      "code_point": "U+04E4",
+      "decimal": 1252,
+      "hex": "0x04e4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER I WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04E5",
+      "decimal": 1253,
+      "hex": "0x04e5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER I WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04E6",
+      "decimal": 1254,
+      "hex": "0x04e6",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER O WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04E7",
+      "decimal": 1255,
+      "hex": "0x04e7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER O WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04E8",
+      "decimal": 1256,
+      "hex": "0x04e8",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER BARRED O"
+    },
+    {
+      "code_point": "U+04E9",
+      "decimal": 1257,
+      "hex": "0x04e9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER BARRED O"
+    },
+    {
+      "code_point": "U+04EA",
+      "decimal": 1258,
+      "hex": "0x04ea",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER BARRED O WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04EB",
+      "decimal": 1259,
+      "hex": "0x04eb",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER BARRED O WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04EC",
+      "decimal": 1260,
+      "hex": "0x04ec",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER E WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04ED",
+      "decimal": 1261,
+      "hex": "0x04ed",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER E WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04EE",
+      "decimal": 1262,
+      "hex": "0x04ee",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER U WITH MACRON"
+    },
+    {
+      "code_point": "U+04EF",
+      "decimal": 1263,
+      "hex": "0x04ef",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER U WITH MACRON"
+    },
+    {
+      "code_point": "U+04F0",
+      "decimal": 1264,
+      "hex": "0x04f0",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER U WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04F1",
+      "decimal": 1265,
+      "hex": "0x04f1",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER U WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04F2",
+      "decimal": 1266,
+      "hex": "0x04f2",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER U WITH DOUBLE ACUTE"
+    },
+    {
+      "code_point": "U+04F3",
+      "decimal": 1267,
+      "hex": "0x04f3",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER U WITH DOUBLE ACUTE"
+    },
+    {
+      "code_point": "U+04F4",
+      "decimal": 1268,
+      "hex": "0x04f4",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER CHE WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04F5",
+      "decimal": 1269,
+      "hex": "0x04f5",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER CHE WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04F6",
+      "decimal": 1270,
+      "hex": "0x04f6",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER GHE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04F7",
+      "decimal": 1271,
+      "hex": "0x04f7",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER GHE WITH DESCENDER"
+    },
+    {
+      "code_point": "U+04F8",
+      "decimal": 1272,
+      "hex": "0x04f8",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER YERU WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04F9",
+      "decimal": 1273,
+      "hex": "0x04f9",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER YERU WITH DIAERESIS"
+    },
+    {
+      "code_point": "U+04FA",
+      "decimal": 1274,
+      "hex": "0x04fa",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER GHE WITH STROKE AND HOOK"
+    },
+    {
+      "code_point": "U+04FB",
+      "decimal": 1275,
+      "hex": "0x04fb",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER GHE WITH STROKE AND HOOK"
+    },
+    {
+      "code_point": "U+04FC",
+      "decimal": 1276,
+      "hex": "0x04fc",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER HA WITH HOOK"
+    },
+    {
+      "code_point": "U+04FD",
+      "decimal": 1277,
+      "hex": "0x04fd",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER HA WITH HOOK"
+    },
+    {
+      "code_point": "U+04FE",
+      "decimal": 1278,
+      "hex": "0x04fe",
+      "category": "Lu",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC CAPITAL LETTER HA WITH STROKE"
+    },
+    {
+      "code_point": "U+04FF",
+      "decimal": 1279,
+      "hex": "0x04ff",
+      "category": "Ll",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CYRILLIC SMALL LETTER HA WITH STROKE"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+languages:
+  - iso639_1: "ar"
+    iso639_2: "ara"
+    name: "Arabic"
+    direction: RTL
+  - iso639_1: "bg"
+    iso639_2: "bul"
+    name: "Bulgarian"
+    direction: LTR
+  - iso639_1: "bn"
+    iso639_2: "ben"
+    name: "Bengali"
+    direction: LTR
+  - iso639_1: "ca"
+    iso639_2: "cat"
+    name: "Catalan"
+    direction: LTR
+  - iso639_1: "cs"
+    iso639_2: "ces"
+    name: "Czech"
+    direction: LTR
+  - iso639_1: "da"
+    iso639_2: "dan"
+    name: "Danish"
+    direction: LTR
+  - iso639_1: "de"
+    iso639_2: "deu"
+    name: "German"
+    direction: LTR
+  - iso639_1: "el"
+    iso639_2: "ell"
+    name: "Greek"
+    direction: LTR
+  - iso639_1: "en"
+    iso639_2: "eng"
+    name: "English"
+    direction: LTR
+  - iso639_1: "es"
+    iso639_2: "spa"
+    name: "Spanish"
+    direction: LTR
+  - iso639_1: "et"
+    iso639_2: "est"
+    name: "Estonian"
+    direction: LTR
+  - iso639_1: "fa"
+    iso639_2: "fas"
+    name: "Persian"
+    direction: RTL
+  - iso639_1: "fi"
+    iso639_2: "fin"
+    name: "Finnish"
+    direction: LTR
+  - iso639_1: "fr"
+    iso639_2: "fra"
+    name: "French"
+    direction: LTR
+  - iso639_1: "he"
+    iso639_2: "heb"
+    name: "Hebrew"
+    direction: RTL
+  - iso639_1: "hi"
+    iso639_2: "hin"
+    name: "Hindi"
+    direction: LTR
+  - iso639_1: "hr"
+    iso639_2: "hrv"
+    name: "Croatian"
+    direction: LTR
+  - iso639_1: "hu"
+    iso639_2: "hun"
+    name: "Hungarian"
+    direction: LTR
+  - iso639_1: "id"
+    iso639_2: "ind"
+    name: "Indonesian"
+    direction: LTR
+  - iso639_1: "is"
+    iso639_2: "isl"
+    name: "Icelandic"
+    direction: LTR
+  - iso639_1: "it"
+    iso639_2: "ita"
+    name: "Italian"
+    direction: LTR
+  - iso639_1: "ja"
+    iso639_2: "jpn"
+    name: "Japanese"
+    direction: LTR
+  - iso639_1: "ka"
+    iso639_2: "kat"
+    name: "Georgian"
+    direction: LTR
+  - iso639_1: "ko"
+    iso639_2: "kor"
+    name: "Korean"
+    direction: LTR
+  - iso639_1: "lt"
+    iso639_2: "lit"
+    name: "Lithuanian"
+    direction: LTR
+  - iso639_1: "lv"
+    iso639_2: "lav"
+    name: "Latvian"
+    direction: LTR
+  - iso639_1: "ms"
+    iso639_2: "msa"
+    name: "Malay"
+    direction: LTR
+  - iso639_1: "nb"
+    iso639_2: "nob"
+    name: "Norwegian Bokmal"
+    direction: LTR
+  - iso639_1: "nl"
+    iso639_2: "nld"
+    name: "Dutch"
+    direction: LTR
+  - iso639_1: "pl"
+    iso639_2: "pol"
+    name: "Polish"
+    direction: LTR
+  - iso639_1: "pt"
+    iso639_2: "por"
+    name: "Portuguese"
+    direction: LTR
+  - iso639_1: "ro"
+    iso639_2: "ron"
+    name: "Romanian"
+    direction: LTR
+  - iso639_1: "sk"
+    iso639_2: "slk"
+    name: "Slovak"
+    direction: LTR
+  - iso639_1: "sl"
+    iso639_2: "slv"
+    name: "Slovenian"
+    direction: LTR
+  - iso639_1: "sq"
+    iso639_2: "sqi"
+    name: "Albanian"
+    direction: LTR
+  - iso639_1: "sr"
+    iso639_2: "srp"
+    name: "Serbian"
+    direction: LTR
+  - iso639_1: "sv"
+    iso639_2: "swe"
+    name: "Swedish"
+    direction: LTR
+  - iso639_1: "sw"
+    iso639_2: "swa"
+    name: "Swahili"
+    direction: LTR
+  - iso639_1: "th"
+    iso639_2: "tha"
+    name: "Thai"
+    direction: LTR
+  - iso639_1: "tl"
+    iso639_2: "tgl"
+    name: "Tagalog"
+    direction: LTR
+  - iso639_1: "tr"
+    iso639_2: "tur"
+    name: "Turkish"
+    direction: LTR
+  - iso639_1: "uk"
+    iso639_2: "ukr"
+    name: "Ukrainian"
+    direction: LTR
+  - iso639_1: "vi"
+    iso639_2: "vie"
+    name: "Vietnamese"
+    direction: LTR
+  - iso639_1: "zh"
+    iso639_2: "zho"
+    name: "Chinese"
+    direction: LTR

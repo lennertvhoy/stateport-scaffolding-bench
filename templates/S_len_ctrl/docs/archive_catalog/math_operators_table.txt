@@ -1,0 +1,10 @@
+Mathematical Operators Reference Table
+======================================
+Code point range: U+2200 .. U+22FF
+Columns: CODE_POINT | DEC | CAT | BIDI | NAME
+------------------------------------------------------------------------
+    U+2200 |  8704 |  Sm |   ON | FOR ALL
+    U+2201 |  8705 |  Sm |   ON | COMPLEMENT
+    U+2202 |  8706 |  Sm |   ON | PARTIAL DIFFERENTIAL
+    U+2203 |  8707 |  Sm |   ON | THERE EXISTS
+    U+2204 |  8708 |  Sm |   ON | THERE DOES NOT EXIST

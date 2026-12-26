@@ -1,0 +1,1577 @@
+{
+  "block": "CJK Symbols and Hiragana",
+  "range": "U+3000..U+309F",
+  "count": 157,
+  "characters": [
+    {
+      "code_point": "U+3000",
+      "decimal": 12288,
+      "hex": "0x3000",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC SPACE"
+    },
+    {
+      "code_point": "U+3001",
+      "decimal": 12289,
+      "hex": "0x3001",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC COMMA"
+    },
+    {
+      "code_point": "U+3002",
+      "decimal": 12290,
+      "hex": "0x3002",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC FULL STOP"
+    },
+    {
+      "code_point": "U+3003",
+      "decimal": 12291,
+      "hex": "0x3003",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DITTO MARK"
+    },
+    {
+      "code_point": "U+3004",
+      "decimal": 12292,
+      "hex": "0x3004",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "JAPANESE INDUSTRIAL STANDARD SYMBOL"
+    },
+    {
+      "code_point": "U+3005",
+      "decimal": 12293,
+      "hex": "0x3005",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC ITERATION MARK"
+    },
+    {
+      "code_point": "U+3006",
+      "decimal": 12294,
+      "hex": "0x3006",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC CLOSING MARK"
+    },
+    {
+      "code_point": "U+3007",
+      "decimal": 12295,
+      "hex": "0x3007",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC NUMBER ZERO"
+    },
+    {
+      "code_point": "U+3008",
+      "decimal": 12296,
+      "hex": "0x3008",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT ANGLE BRACKET"
+    },
+    {
+      "code_point": "U+3009",
+      "decimal": 12297,
+      "hex": "0x3009",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT ANGLE BRACKET"
+    },
+    {
+      "code_point": "U+300A",
+      "decimal": 12298,
+      "hex": "0x300a",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT DOUBLE ANGLE BRACKET"
+    },
+    {
+      "code_point": "U+300B",
+      "decimal": 12299,
+      "hex": "0x300b",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT DOUBLE ANGLE BRACKET"
+    },
+    {
+      "code_point": "U+300C",
+      "decimal": 12300,
+      "hex": "0x300c",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT CORNER BRACKET"
+    },
+    {
+      "code_point": "U+300D",
+      "decimal": 12301,
+      "hex": "0x300d",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT CORNER BRACKET"
+    },
+    {
+      "code_point": "U+300E",
+      "decimal": 12302,
+      "hex": "0x300e",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT WHITE CORNER BRACKET"
+    },
+    {
+      "code_point": "U+300F",
+      "decimal": 12303,
+      "hex": "0x300f",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT WHITE CORNER BRACKET"
+    },
+    {
+      "code_point": "U+3010",
+      "decimal": 12304,
+      "hex": "0x3010",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT BLACK LENTICULAR BRACKET"
+    },
+    {
+      "code_point": "U+3011",
+      "decimal": 12305,
+      "hex": "0x3011",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT BLACK LENTICULAR BRACKET"
+    },
+    {
+      "code_point": "U+3012",
+      "decimal": 12306,
+      "hex": "0x3012",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "POSTAL MARK"
+    },
+    {
+      "code_point": "U+3013",
+      "decimal": 12307,
+      "hex": "0x3013",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "GETA MARK"
+    },
+    {
+      "code_point": "U+3014",
+      "decimal": 12308,
+      "hex": "0x3014",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT TORTOISE SHELL BRACKET"
+    },
+    {
+      "code_point": "U+3015",
+      "decimal": 12309,
+      "hex": "0x3015",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT TORTOISE SHELL BRACKET"
+    },
+    {
+      "code_point": "U+3016",
+      "decimal": 12310,
+      "hex": "0x3016",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT WHITE LENTICULAR BRACKET"
+    },
+    {
+      "code_point": "U+3017",
+      "decimal": 12311,
+      "hex": "0x3017",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT WHITE LENTICULAR BRACKET"
+    },
+    {
+      "code_point": "U+3018",
+      "decimal": 12312,
+      "hex": "0x3018",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT WHITE TORTOISE SHELL BRACKET"
+    },
+    {
+      "code_point": "U+3019",
+      "decimal": 12313,
+      "hex": "0x3019",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT WHITE TORTOISE SHELL BRACKET"
+    },
+    {
+      "code_point": "U+301A",
+      "decimal": 12314,
+      "hex": "0x301a",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT WHITE SQUARE BRACKET"
+    },
+    {
+      "code_point": "U+301B",
+      "decimal": 12315,
+      "hex": "0x301b",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT WHITE SQUARE BRACKET"
+    },
+    {
+      "code_point": "U+301C",
+      "decimal": 12316,
+      "hex": "0x301c",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WAVE DASH"
+    },
+    {
+      "code_point": "U+301D",
+      "decimal": 12317,
+      "hex": "0x301d",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REVERSED DOUBLE PRIME QUOTATION MARK"
+    },
+    {
+      "code_point": "U+301E",
+      "decimal": 12318,
+      "hex": "0x301e",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE PRIME QUOTATION MARK"
+    },
+    {
+      "code_point": "U+301F",
+      "decimal": 12319,
+      "hex": "0x301f",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOW DOUBLE PRIME QUOTATION MARK"
+    },
+    {
+      "code_point": "U+3020",
+      "decimal": 12320,
+      "hex": "0x3020",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "POSTAL MARK FACE"
+    },
+    {
+      "code_point": "U+3021",
+      "decimal": 12321,
+      "hex": "0x3021",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL ONE"
+    },
+    {
+      "code_point": "U+3022",
+      "decimal": 12322,
+      "hex": "0x3022",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL TWO"
+    },
+    {
+      "code_point": "U+3023",
+      "decimal": 12323,
+      "hex": "0x3023",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL THREE"
+    },
+    {
+      "code_point": "U+3024",
+      "decimal": 12324,
+      "hex": "0x3024",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL FOUR"
+    },
+    {
+      "code_point": "U+3025",
+      "decimal": 12325,
+      "hex": "0x3025",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL FIVE"
+    },
+    {
+      "code_point": "U+3026",
+      "decimal": 12326,
+      "hex": "0x3026",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL SIX"
+    },
+    {
+      "code_point": "U+3027",
+      "decimal": 12327,
+      "hex": "0x3027",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL SEVEN"
+    },
+    {
+      "code_point": "U+3028",
+      "decimal": 12328,
+      "hex": "0x3028",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL EIGHT"
+    },
+    {
+      "code_point": "U+3029",
+      "decimal": 12329,
+      "hex": "0x3029",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL NINE"
+    },
+    {
+      "code_point": "U+302A",
+      "decimal": 12330,
+      "hex": "0x302a",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 218,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC LEVEL TONE MARK"
+    },
+    {
+      "code_point": "U+302B",
+      "decimal": 12331,
+      "hex": "0x302b",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 228,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC RISING TONE MARK"
+    },
+    {
+      "code_point": "U+302C",
+      "decimal": 12332,
+      "hex": "0x302c",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 232,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC DEPARTING TONE MARK"
+    },
+    {
+      "code_point": "U+302D",
+      "decimal": 12333,
+      "hex": "0x302d",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 222,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC ENTERING TONE MARK"
+    },
+    {
+      "code_point": "U+302E",
+      "decimal": 12334,
+      "hex": "0x302e",
+      "category": "Mc",
+      "bidi": "L",
+      "combining": 224,
+      "mirrored": false,
+      "name": "HANGUL SINGLE DOT TONE MARK"
+    },
+    {
+      "code_point": "U+302F",
+      "decimal": 12335,
+      "hex": "0x302f",
+      "category": "Mc",
+      "bidi": "L",
+      "combining": 224,
+      "mirrored": false,
+      "name": "HANGUL DOUBLE DOT TONE MARK"
+    },
+    {
+      "code_point": "U+3030",
+      "decimal": 12336,
+      "hex": "0x3030",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WAVY DASH"
+    },
+    {
+      "code_point": "U+3031",
+      "decimal": 12337,
+      "hex": "0x3031",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL KANA REPEAT MARK"
+    },
+    {
+      "code_point": "U+3032",
+      "decimal": 12338,
+      "hex": "0x3032",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL KANA REPEAT WITH VOICED SOUND MARK"
+    },
+    {
+      "code_point": "U+3033",
+      "decimal": 12339,
+      "hex": "0x3033",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL KANA REPEAT MARK UPPER HALF"
+    },
+    {
+      "code_point": "U+3034",
+      "decimal": 12340,
+      "hex": "0x3034",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL KANA REPEAT WITH VOICED SOUND MARK UPPER HALF"
+    },
+    {
+      "code_point": "U+3035",
+      "decimal": 12341,
+      "hex": "0x3035",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL KANA REPEAT MARK LOWER HALF"
+    },
+    {
+      "code_point": "U+3036",
+      "decimal": 12342,
+      "hex": "0x3036",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLED POSTAL MARK"
+    },
+    {
+      "code_point": "U+3037",
+      "decimal": 12343,
+      "hex": "0x3037",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC TELEGRAPH LINE FEED SEPARATOR SYMBOL"
+    },
+    {
+      "code_point": "U+3038",
+      "decimal": 12344,
+      "hex": "0x3038",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL TEN"
+    },
+    {
+      "code_point": "U+3039",
+      "decimal": 12345,
+      "hex": "0x3039",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL TWENTY"
+    },
+    {
+      "code_point": "U+303A",
+      "decimal": 12346,
+      "hex": "0x303a",
+      "category": "Nl",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HANGZHOU NUMERAL THIRTY"
+    },
+    {
+      "code_point": "U+303B",
+      "decimal": 12347,
+      "hex": "0x303b",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL IDEOGRAPHIC ITERATION MARK"
+    },
+    {
+      "code_point": "U+303C",
+      "decimal": 12348,
+      "hex": "0x303c",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MASU MARK"
+    },
+    {
+      "code_point": "U+303D",
+      "decimal": 12349,
+      "hex": "0x303d",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PART ALTERNATION MARK"
+    },
+    {
+      "code_point": "U+303E",
+      "decimal": 12350,
+      "hex": "0x303e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC VARIATION INDICATOR"
+    },
+    {
+      "code_point": "U+303F",
+      "decimal": 12351,
+      "hex": "0x303f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "IDEOGRAPHIC HALF FILL SPACE"
+    },
+    {
+      "code_point": "U+3041",
+      "decimal": 12353,
+      "hex": "0x3041",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL A"
+    },
+    {
+      "code_point": "U+3042",
+      "decimal": 12354,
+      "hex": "0x3042",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER A"
+    },
+    {
+      "code_point": "U+3043",
+      "decimal": 12355,
+      "hex": "0x3043",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL I"
+    },
+    {
+      "code_point": "U+3044",
+      "decimal": 12356,
+      "hex": "0x3044",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER I"
+    },
+    {
+      "code_point": "U+3045",
+      "decimal": 12357,
+      "hex": "0x3045",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL U"
+    },
+    {
+      "code_point": "U+3046",
+      "decimal": 12358,
+      "hex": "0x3046",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER U"
+    },
+    {
+      "code_point": "U+3047",
+      "decimal": 12359,
+      "hex": "0x3047",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL E"
+    },
+    {
+      "code_point": "U+3048",
+      "decimal": 12360,
+      "hex": "0x3048",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER E"
+    },
+    {
+      "code_point": "U+3049",
+      "decimal": 12361,
+      "hex": "0x3049",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL O"
+    },
+    {
+      "code_point": "U+304A",
+      "decimal": 12362,
+      "hex": "0x304a",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER O"
+    },
+    {
+      "code_point": "U+304B",
+      "decimal": 12363,
+      "hex": "0x304b",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER KA"
+    },
+    {
+      "code_point": "U+304C",
+      "decimal": 12364,
+      "hex": "0x304c",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER GA"
+    },
+    {
+      "code_point": "U+304D",
+      "decimal": 12365,
+      "hex": "0x304d",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER KI"
+    },
+    {
+      "code_point": "U+304E",
+      "decimal": 12366,
+      "hex": "0x304e",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER GI"
+    },
+    {
+      "code_point": "U+304F",
+      "decimal": 12367,
+      "hex": "0x304f",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER KU"
+    },
+    {
+      "code_point": "U+3050",
+      "decimal": 12368,
+      "hex": "0x3050",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER GU"
+    },
+    {
+      "code_point": "U+3051",
+      "decimal": 12369,
+      "hex": "0x3051",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER KE"
+    },
+    {
+      "code_point": "U+3052",
+      "decimal": 12370,
+      "hex": "0x3052",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER GE"
+    },
+    {
+      "code_point": "U+3053",
+      "decimal": 12371,
+      "hex": "0x3053",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER KO"
+    },
+    {
+      "code_point": "U+3054",
+      "decimal": 12372,
+      "hex": "0x3054",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER GO"
+    },
+    {
+      "code_point": "U+3055",
+      "decimal": 12373,
+      "hex": "0x3055",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SA"
+    },
+    {
+      "code_point": "U+3056",
+      "decimal": 12374,
+      "hex": "0x3056",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER ZA"
+    },
+    {
+      "code_point": "U+3057",
+      "decimal": 12375,
+      "hex": "0x3057",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SI"
+    },
+    {
+      "code_point": "U+3058",
+      "decimal": 12376,
+      "hex": "0x3058",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER ZI"
+    },
+    {
+      "code_point": "U+3059",
+      "decimal": 12377,
+      "hex": "0x3059",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SU"
+    },
+    {
+      "code_point": "U+305A",
+      "decimal": 12378,
+      "hex": "0x305a",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER ZU"
+    },
+    {
+      "code_point": "U+305B",
+      "decimal": 12379,
+      "hex": "0x305b",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SE"
+    },
+    {
+      "code_point": "U+305C",
+      "decimal": 12380,
+      "hex": "0x305c",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER ZE"
+    },
+    {
+      "code_point": "U+305D",
+      "decimal": 12381,
+      "hex": "0x305d",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SO"
+    },
+    {
+      "code_point": "U+305E",
+      "decimal": 12382,
+      "hex": "0x305e",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER ZO"
+    },
+    {
+      "code_point": "U+305F",
+      "decimal": 12383,
+      "hex": "0x305f",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER TA"
+    },
+    {
+      "code_point": "U+3060",
+      "decimal": 12384,
+      "hex": "0x3060",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER DA"
+    },
+    {
+      "code_point": "U+3061",
+      "decimal": 12385,
+      "hex": "0x3061",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER TI"
+    },
+    {
+      "code_point": "U+3062",
+      "decimal": 12386,
+      "hex": "0x3062",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER DI"
+    },
+    {
+      "code_point": "U+3063",
+      "decimal": 12387,
+      "hex": "0x3063",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL TU"
+    },
+    {
+      "code_point": "U+3064",
+      "decimal": 12388,
+      "hex": "0x3064",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER TU"
+    },
+    {
+      "code_point": "U+3065",
+      "decimal": 12389,
+      "hex": "0x3065",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER DU"
+    },
+    {
+      "code_point": "U+3066",
+      "decimal": 12390,
+      "hex": "0x3066",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER TE"
+    },
+    {
+      "code_point": "U+3067",
+      "decimal": 12391,
+      "hex": "0x3067",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER DE"
+    },
+    {
+      "code_point": "U+3068",
+      "decimal": 12392,
+      "hex": "0x3068",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER TO"
+    },
+    {
+      "code_point": "U+3069",
+      "decimal": 12393,
+      "hex": "0x3069",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER DO"
+    },
+    {
+      "code_point": "U+306A",
+      "decimal": 12394,
+      "hex": "0x306a",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER NA"
+    },
+    {
+      "code_point": "U+306B",
+      "decimal": 12395,
+      "hex": "0x306b",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER NI"
+    },
+    {
+      "code_point": "U+306C",
+      "decimal": 12396,
+      "hex": "0x306c",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER NU"
+    },
+    {
+      "code_point": "U+306D",
+      "decimal": 12397,
+      "hex": "0x306d",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER NE"
+    },
+    {
+      "code_point": "U+306E",
+      "decimal": 12398,
+      "hex": "0x306e",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER NO"
+    },
+    {
+      "code_point": "U+306F",
+      "decimal": 12399,
+      "hex": "0x306f",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER HA"
+    },
+    {
+      "code_point": "U+3070",
+      "decimal": 12400,
+      "hex": "0x3070",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER BA"
+    },
+    {
+      "code_point": "U+3071",
+      "decimal": 12401,
+      "hex": "0x3071",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER PA"
+    },
+    {
+      "code_point": "U+3072",
+      "decimal": 12402,
+      "hex": "0x3072",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER HI"
+    },
+    {
+      "code_point": "U+3073",
+      "decimal": 12403,
+      "hex": "0x3073",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER BI"
+    },
+    {
+      "code_point": "U+3074",
+      "decimal": 12404,
+      "hex": "0x3074",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER PI"
+    },
+    {
+      "code_point": "U+3075",
+      "decimal": 12405,
+      "hex": "0x3075",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER HU"
+    },
+    {
+      "code_point": "U+3076",
+      "decimal": 12406,
+      "hex": "0x3076",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER BU"
+    },
+    {
+      "code_point": "U+3077",
+      "decimal": 12407,
+      "hex": "0x3077",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER PU"
+    },
+    {
+      "code_point": "U+3078",
+      "decimal": 12408,
+      "hex": "0x3078",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER HE"
+    },
+    {
+      "code_point": "U+3079",
+      "decimal": 12409,
+      "hex": "0x3079",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER BE"
+    },
+    {
+      "code_point": "U+307A",
+      "decimal": 12410,
+      "hex": "0x307a",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER PE"
+    },
+    {
+      "code_point": "U+307B",
+      "decimal": 12411,
+      "hex": "0x307b",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER HO"
+    },
+    {
+      "code_point": "U+307C",
+      "decimal": 12412,
+      "hex": "0x307c",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER BO"
+    },
+    {
+      "code_point": "U+307D",
+      "decimal": 12413,
+      "hex": "0x307d",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER PO"
+    },
+    {
+      "code_point": "U+307E",
+      "decimal": 12414,
+      "hex": "0x307e",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER MA"
+    },
+    {
+      "code_point": "U+307F",
+      "decimal": 12415,
+      "hex": "0x307f",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER MI"
+    },
+    {
+      "code_point": "U+3080",
+      "decimal": 12416,
+      "hex": "0x3080",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER MU"
+    },
+    {
+      "code_point": "U+3081",
+      "decimal": 12417,
+      "hex": "0x3081",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER ME"
+    },
+    {
+      "code_point": "U+3082",
+      "decimal": 12418,
+      "hex": "0x3082",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER MO"
+    },
+    {
+      "code_point": "U+3083",
+      "decimal": 12419,
+      "hex": "0x3083",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL YA"
+    },
+    {
+      "code_point": "U+3084",
+      "decimal": 12420,
+      "hex": "0x3084",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER YA"
+    },
+    {
+      "code_point": "U+3085",
+      "decimal": 12421,
+      "hex": "0x3085",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL YU"
+    },
+    {
+      "code_point": "U+3086",
+      "decimal": 12422,
+      "hex": "0x3086",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER YU"
+    },
+    {
+      "code_point": "U+3087",
+      "decimal": 12423,
+      "hex": "0x3087",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL YO"
+    },
+    {
+      "code_point": "U+3088",
+      "decimal": 12424,
+      "hex": "0x3088",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER YO"
+    },
+    {
+      "code_point": "U+3089",
+      "decimal": 12425,
+      "hex": "0x3089",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER RA"
+    },
+    {
+      "code_point": "U+308A",
+      "decimal": 12426,
+      "hex": "0x308a",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER RI"
+    },
+    {
+      "code_point": "U+308B",
+      "decimal": 12427,
+      "hex": "0x308b",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER RU"
+    },
+    {
+      "code_point": "U+308C",
+      "decimal": 12428,
+      "hex": "0x308c",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER RE"
+    },
+    {
+      "code_point": "U+308D",
+      "decimal": 12429,
+      "hex": "0x308d",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER RO"
+    },
+    {
+      "code_point": "U+308E",
+      "decimal": 12430,
+      "hex": "0x308e",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL WA"
+    },
+    {
+      "code_point": "U+308F",
+      "decimal": 12431,
+      "hex": "0x308f",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER WA"
+    },
+    {
+      "code_point": "U+3090",
+      "decimal": 12432,
+      "hex": "0x3090",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER WI"
+    },
+    {
+      "code_point": "U+3091",
+      "decimal": 12433,
+      "hex": "0x3091",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER WE"
+    },
+    {
+      "code_point": "U+3092",
+      "decimal": 12434,
+      "hex": "0x3092",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER WO"
+    },
+    {
+      "code_point": "U+3093",
+      "decimal": 12435,
+      "hex": "0x3093",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER N"
+    },
+    {
+      "code_point": "U+3094",
+      "decimal": 12436,
+      "hex": "0x3094",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER VU"
+    },
+    {
+      "code_point": "U+3095",
+      "decimal": 12437,
+      "hex": "0x3095",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL KA"
+    },
+    {
+      "code_point": "U+3096",
+      "decimal": 12438,
+      "hex": "0x3096",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA LETTER SMALL KE"
+    },
+    {
+      "code_point": "U+3099",
+      "decimal": 12441,
+      "hex": "0x3099",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 8,
+      "mirrored": false,
+      "name": "COMBINING KATAKANA-HIRAGANA VOICED SOUND MARK"
+    },
+    {
+      "code_point": "U+309A",
+      "decimal": 12442,
+      "hex": "0x309a",
+      "category": "Mn",
+      "bidi": "NSM",
+      "combining": 8,
+      "mirrored": false,
+      "name": "COMBINING KATAKANA-HIRAGANA SEMI-VOICED SOUND MARK"
+    },
+    {
+      "code_point": "U+309B",
+      "decimal": 12443,
+      "hex": "0x309b",
+      "category": "Sk",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA-HIRAGANA VOICED SOUND MARK"
+    },
+    {
+      "code_point": "U+309C",
+      "decimal": 12444,
+      "hex": "0x309c",
+      "category": "Sk",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA-HIRAGANA SEMI-VOICED SOUND MARK"
+    },
+    {
+      "code_point": "U+309D",
+      "decimal": 12445,
+      "hex": "0x309d",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA ITERATION MARK"
+    },
+    {
+      "code_point": "U+309E",
+      "decimal": 12446,
+      "hex": "0x309e",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA VOICED ITERATION MARK"
+    },
+    {
+      "code_point": "U+309F",
+      "decimal": 12447,
+      "hex": "0x309f",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HIRAGANA DIGRAPH YORI"
+    }
+  ]
+}

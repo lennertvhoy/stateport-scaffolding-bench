@@ -1,0 +1,23 @@
+# PEP Historical Timeline (2011–2019)
+
+- **PEP 393 (2011):** Introduced flexible internal string representation for Unicode efficiency.
+- **PEP 405 (2011):** Added built-in virtual environment support via the venv module.
+- **PEP 420 (2012):** Supported implicit namespace packages without __init__ files.
+- **PEP 428 (2012):** Added object-oriented filesystem paths in the pathlib module.
+- **PEP 440 (2013):** Standardized version identification and dependency specifier strings.
+- **PEP 450 (2013):** Added the statistics module covering mean, median, and variance.
+- **PEP 465 (2014):** Added the @ binary operator for matrix multiplication expressions.
+- **PEP 484 (2014):** Introduced standard syntax and terminology for gradual type hints.
+- **PEP 492 (2015):** Added native async and await syntax for coroutine definitions.
+- **PEP 498 (2015):** Introduced literal string interpolation commonly called f-strings.
+- **PEP 506 (2015):** Added the secrets module for cryptographic random token helpers.
+- **PEP 517 (2015):** Defined build-backend interface decoupled from setup scripts.
+- **PEP 518 (2016):** Introduced pyproject.toml for declarative build-system metadata.
+- **PEP 557 (2017):** Added the dataclasses decorator to reduce boilerplate record classes.
+- **PEP 563 (2017):** Added postponed evaluation of annotations as optional future import.
+- **PEP 570 (2019):** Added positional-only parameter marker syntax using a slash.
+- **PEP 572 (2018):** Introduced assignment expressions using the := syntax.
+- **PEP 584 (2019):** Added union operators | and |= for dictionary instances.
+- **PEP 585 (2019):** Enabled built-in collection types in generic type annotations.
+- **PEP 593 (2019):** Added Annotated metadata wrapper in the typing module.
+- **PEP 604 (2019):** Allowed writing union type annotations using the | operator.

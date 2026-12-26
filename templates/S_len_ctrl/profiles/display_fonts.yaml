@@ -1,0 +1,16 @@
+font_stacks:
+  sans_serif:
+    primary: "Inter"
+    fallbacks: ["Liberation Sans", "Noto Sans", "DejaVu Sans"]
+  serif:
+    primary: "Source Serif 4"
+    fallbacks: ["Liberation Serif", "Noto Serif", "Georgia"]
+  monospace:
+    primary: "JetBrains Mono"
+    fallbacks: ["Fira Code", "Liberation Mono", "DejaVu Sans Mono"]
+sizes_pt:
+  caption: 9
+  body: 11
+  heading_3: 14
+  heading_2: 18
+  heading_1: 24

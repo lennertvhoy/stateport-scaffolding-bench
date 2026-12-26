@@ -1,0 +1,444 @@
+Miscellaneous Symbols Reference Table
+=====================================
+Code point range: U+2600 .. U+26FF
+Columns: CODE_POINT | DEC | CAT | BIDI | NAME
+------------------------------------------------------------------------
+    U+2600 |  9728 |  So |   ON | BLACK SUN WITH RAYS
+    U+2601 |  9729 |  So |   ON | CLOUD
+    U+2602 |  9730 |  So |   ON | UMBRELLA
+    U+2603 |  9731 |  So |   ON | SNOWMAN
+    U+2604 |  9732 |  So |   ON | COMET
+    U+2605 |  9733 |  So |   ON | BLACK STAR
+    U+2606 |  9734 |  So |   ON | WHITE STAR
+    U+2607 |  9735 |  So |   ON | LIGHTNING
+    U+2608 |  9736 |  So |   ON | THUNDERSTORM
+    U+2609 |  9737 |  So |   ON | SUN
+    U+260A |  9738 |  So |   ON | ASCENDING NODE
+    U+260B |  9739 |  So |   ON | DESCENDING NODE
+    U+260C |  9740 |  So |   ON | CONJUNCTION
+    U+260D |  9741 |  So |   ON | OPPOSITION
+    U+260E |  9742 |  So |   ON | BLACK TELEPHONE
+    U+260F |  9743 |  So |   ON | WHITE TELEPHONE
+    U+2610 |  9744 |  So |   ON | BALLOT BOX
+    U+2611 |  9745 |  So |   ON | BALLOT BOX WITH CHECK
+    U+2612 |  9746 |  So |   ON | BALLOT BOX WITH X
+    U+2613 |  9747 |  So |   ON | SALTIRE
+    U+2614 |  9748 |  So |   ON | UMBRELLA WITH RAIN DROPS
+    U+2615 |  9749 |  So |   ON | HOT BEVERAGE
+    U+2616 |  9750 |  So |   ON | WHITE SHOGI PIECE
+    U+2617 |  9751 |  So |   ON | BLACK SHOGI PIECE
+    U+2618 |  9752 |  So |   ON | SHAMROCK
+    U+2619 |  9753 |  So |   ON | REVERSED ROTATED FLORAL HEART BULLET
+    U+261A |  9754 |  So |   ON | BLACK LEFT POINTING INDEX
+    U+261B |  9755 |  So |   ON | BLACK RIGHT POINTING INDEX
+    U+261C |  9756 |  So |   ON | WHITE LEFT POINTING INDEX
+    U+261D |  9757 |  So |   ON | WHITE UP POINTING INDEX
+    U+261E |  9758 |  So |   ON | WHITE RIGHT POINTING INDEX
+    U+261F |  9759 |  So |   ON | WHITE DOWN POINTING INDEX
+    U+2620 |  9760 |  So |   ON | SKULL AND CROSSBONES
+    U+2621 |  9761 |  So |   ON | CAUTION SIGN
+    U+2622 |  9762 |  So |   ON | RADIOACTIVE SIGN
+    U+2623 |  9763 |  So |   ON | BIOHAZARD SIGN
+    U+2624 |  9764 |  So |   ON | CADUCEUS
+    U+2625 |  9765 |  So |   ON | ANKH
+    U+2626 |  9766 |  So |   ON | ORTHODOX CROSS
+    U+2627 |  9767 |  So |   ON | CHI RHO
+    U+2628 |  9768 |  So |   ON | CROSS OF LORRAINE
+    U+2629 |  9769 |  So |   ON | CROSS OF JERUSALEM
+    U+262A |  9770 |  So |   ON | STAR AND CRESCENT
+    U+262B |  9771 |  So |   ON | FARSI SYMBOL
+    U+262C |  9772 |  So |   ON | ADI SHAKTI
+    U+262D |  9773 |  So |   ON | HAMMER AND SICKLE
+    U+262E |  9774 |  So |   ON | PEACE SYMBOL
+    U+262F |  9775 |  So |   ON | YIN YANG
+    U+2630 |  9776 |  So |   ON | TRIGRAM FOR HEAVEN
+    U+2631 |  9777 |  So |   ON | TRIGRAM FOR LAKE
+    U+2632 |  9778 |  So |   ON | TRIGRAM FOR FIRE
+    U+2633 |  9779 |  So |   ON | TRIGRAM FOR THUNDER
+    U+2634 |  9780 |  So |   ON | TRIGRAM FOR WIND
+    U+2635 |  9781 |  So |   ON | TRIGRAM FOR WATER
+    U+2636 |  9782 |  So |   ON | TRIGRAM FOR MOUNTAIN
+    U+2637 |  9783 |  So |   ON | TRIGRAM FOR EARTH
+    U+2638 |  9784 |  So |   ON | WHEEL OF DHARMA
+    U+2639 |  9785 |  So |   ON | WHITE FROWNING FACE
+    U+263A |  9786 |  So |   ON | WHITE SMILING FACE
+    U+263B |  9787 |  So |   ON | BLACK SMILING FACE
+    U+263C |  9788 |  So |   ON | WHITE SUN WITH RAYS
+    U+263D |  9789 |  So |   ON | FIRST QUARTER MOON
+    U+263E |  9790 |  So |   ON | LAST QUARTER MOON
+    U+263F |  9791 |  So |   ON | MERCURY
+    U+2640 |  9792 |  So |   ON | FEMALE SIGN
+    U+2641 |  9793 |  So |   ON | EARTH
+    U+2642 |  9794 |  So |   ON | MALE SIGN
+    U+2643 |  9795 |  So |   ON | JUPITER
+    U+2644 |  9796 |  So |   ON | SATURN
+    U+2645 |  9797 |  So |   ON | URANUS
+    U+2646 |  9798 |  So |   ON | NEPTUNE
+    U+2647 |  9799 |  So |   ON | PLUTO
+    U+2648 |  9800 |  So |   ON | ARIES
+    U+2649 |  9801 |  So |   ON | TAURUS
+    U+264A |  9802 |  So |   ON | GEMINI
+    U+264B |  9803 |  So |   ON | CANCER
+    U+264C |  9804 |  So |   ON | LEO
+    U+264D |  9805 |  So |   ON | VIRGO
+    U+264E |  9806 |  So |   ON | LIBRA
+    U+264F |  9807 |  So |   ON | SCORPIUS
+    U+2650 |  9808 |  So |   ON | SAGITTARIUS
+    U+2651 |  9809 |  So |   ON | CAPRICORN
+    U+2652 |  9810 |  So |   ON | AQUARIUS
+    U+2653 |  9811 |  So |   ON | PISCES
+    U+2654 |  9812 |  So |   ON | WHITE CHESS KING
+    U+2655 |  9813 |  So |   ON | WHITE CHESS QUEEN
+    U+2656 |  9814 |  So |   ON | WHITE CHESS ROOK
+    U+2657 |  9815 |  So |   ON | WHITE CHESS BISHOP
+    U+2658 |  9816 |  So |   ON | WHITE CHESS KNIGHT
+    U+2659 |  9817 |  So |   ON | WHITE CHESS PAWN
+    U+265A |  9818 |  So |   ON | BLACK CHESS KING
+    U+265B |  9819 |  So |   ON | BLACK CHESS QUEEN
+    U+265C |  9820 |  So |   ON | BLACK CHESS ROOK
+    U+265D |  9821 |  So |   ON | BLACK CHESS BISHOP
+    U+265E |  9822 |  So |   ON | BLACK CHESS KNIGHT
+    U+265F |  9823 |  So |   ON | BLACK CHESS PAWN
+    U+2660 |  9824 |  So |   ON | BLACK SPADE SUIT
+    U+2661 |  9825 |  So |   ON | WHITE HEART SUIT
+    U+2662 |  9826 |  So |   ON | WHITE DIAMOND SUIT
+    U+2663 |  9827 |  So |   ON | BLACK CLUB SUIT
+    U+2664 |  9828 |  So |   ON | WHITE SPADE SUIT
+    U+2665 |  9829 |  So |   ON | BLACK HEART SUIT
+    U+2666 |  9830 |  So |   ON | BLACK DIAMOND SUIT
+    U+2667 |  9831 |  So |   ON | WHITE CLUB SUIT
+    U+2668 |  9832 |  So |   ON | HOT SPRINGS
+    U+2669 |  9833 |  So |   ON | QUARTER NOTE
+    U+266A |  9834 |  So |   ON | EIGHTH NOTE
+    U+266B |  9835 |  So |   ON | BEAMED EIGHTH NOTES
+    U+266C |  9836 |  So |   ON | BEAMED SIXTEENTH NOTES
+    U+266D |  9837 |  So |   ON | MUSIC FLAT SIGN
+    U+266E |  9838 |  So |   ON | MUSIC NATURAL SIGN
+    U+266F |  9839 |  Sm |   ON | MUSIC SHARP SIGN
+    U+2670 |  9840 |  So |   ON | WEST SYRIAC CROSS
+    U+2671 |  9841 |  So |   ON | EAST SYRIAC CROSS
+    U+2672 |  9842 |  So |   ON | UNIVERSAL RECYCLING SYMBOL
+    U+2673 |  9843 |  So |   ON | RECYCLING SYMBOL FOR TYPE-1 PLASTICS
+    U+2674 |  9844 |  So |   ON | RECYCLING SYMBOL FOR TYPE-2 PLASTICS
+    U+2675 |  9845 |  So |   ON | RECYCLING SYMBOL FOR TYPE-3 PLASTICS
+    U+2676 |  9846 |  So |   ON | RECYCLING SYMBOL FOR TYPE-4 PLASTICS
+    U+2677 |  9847 |  So |   ON | RECYCLING SYMBOL FOR TYPE-5 PLASTICS
+    U+2678 |  9848 |  So |   ON | RECYCLING SYMBOL FOR TYPE-6 PLASTICS
+    U+2679 |  9849 |  So |   ON | RECYCLING SYMBOL FOR TYPE-7 PLASTICS
+    U+267A |  9850 |  So |   ON | RECYCLING SYMBOL FOR GENERIC MATERIALS
+    U+267B |  9851 |  So |   ON | BLACK UNIVERSAL RECYCLING SYMBOL
+    U+267C |  9852 |  So |   ON | RECYCLED PAPER SYMBOL
+    U+267D |  9853 |  So |   ON | PARTIALLY-RECYCLED PAPER SYMBOL
+    U+267E |  9854 |  So |   ON | PERMANENT PAPER SIGN
+    U+267F |  9855 |  So |   ON | WHEELCHAIR SYMBOL
+    U+2680 |  9856 |  So |   ON | DIE FACE-1
+    U+2681 |  9857 |  So |   ON | DIE FACE-2
+    U+2682 |  9858 |  So |   ON | DIE FACE-3
+    U+2683 |  9859 |  So |   ON | DIE FACE-4
+    U+2684 |  9860 |  So |   ON | DIE FACE-5
+    U+2685 |  9861 |  So |   ON | DIE FACE-6
+    U+2686 |  9862 |  So |   ON | WHITE CIRCLE WITH DOT RIGHT
+    U+2687 |  9863 |  So |   ON | WHITE CIRCLE WITH TWO DOTS
+    U+2688 |  9864 |  So |   ON | BLACK CIRCLE WITH WHITE DOT RIGHT
+    U+2689 |  9865 |  So |   ON | BLACK CIRCLE WITH TWO WHITE DOTS
+    U+268A |  9866 |  So |   ON | MONOGRAM FOR YANG
+    U+268B |  9867 |  So |   ON | MONOGRAM FOR YIN
+    U+268C |  9868 |  So |   ON | DIGRAM FOR GREATER YANG
+    U+268D |  9869 |  So |   ON | DIGRAM FOR LESSER YIN
+    U+268E |  9870 |  So |   ON | DIGRAM FOR LESSER YANG
+    U+268F |  9871 |  So |   ON | DIGRAM FOR GREATER YIN
+    U+2690 |  9872 |  So |   ON | WHITE FLAG
+    U+2691 |  9873 |  So |   ON | BLACK FLAG
+    U+2692 |  9874 |  So |   ON | HAMMER AND PICK
+    U+2693 |  9875 |  So |   ON | ANCHOR
+    U+2694 |  9876 |  So |   ON | CROSSED SWORDS
+    U+2695 |  9877 |  So |   ON | STAFF OF AESCULAPIUS
+    U+2696 |  9878 |  So |   ON | SCALES
+    U+2697 |  9879 |  So |   ON | ALEMBIC
+    U+2698 |  9880 |  So |   ON | FLOWER
+    U+2699 |  9881 |  So |   ON | GEAR
+    U+269A |  9882 |  So |   ON | STAFF OF HERMES
+    U+269B |  9883 |  So |   ON | ATOM SYMBOL
+    U+269C |  9884 |  So |   ON | FLEUR-DE-LIS
+    U+269D |  9885 |  So |   ON | OUTLINED WHITE STAR
+    U+269E |  9886 |  So |   ON | THREE LINES CONVERGING RIGHT
+    U+269F |  9887 |  So |   ON | THREE LINES CONVERGING LEFT
+    U+26A0 |  9888 |  So |   ON | WARNING SIGN
+    U+26A1 |  9889 |  So |   ON | HIGH VOLTAGE SIGN
+    U+26A2 |  9890 |  So |   ON | DOUBLED FEMALE SIGN
+    U+26A3 |  9891 |  So |   ON | DOUBLED MALE SIGN
+    U+26A4 |  9892 |  So |   ON | INTERLOCKED FEMALE AND MALE SIGN
+    U+26A5 |  9893 |  So |   ON | MALE AND FEMALE SIGN
+    U+26A6 |  9894 |  So |   ON | MALE WITH STROKE SIGN
+    U+26A7 |  9895 |  So |   ON | MALE WITH STROKE AND MALE AND FEMALE SIGN
+    U+26A8 |  9896 |  So |   ON | VERTICAL MALE WITH STROKE SIGN
+    U+26A9 |  9897 |  So |   ON | HORIZONTAL MALE WITH STROKE SIGN
+    U+26AA |  9898 |  So |   ON | MEDIUM WHITE CIRCLE
+    U+26AB |  9899 |  So |   ON | MEDIUM BLACK CIRCLE
+    U+26AC |  9900 |  So |    L | MEDIUM SMALL WHITE CIRCLE
+    U+26AD |  9901 |  So |   ON | MARRIAGE SYMBOL
+    U+26AE |  9902 |  So |   ON | DIVORCE SYMBOL
+    U+26AF |  9903 |  So |   ON | UNMARRIED PARTNERSHIP SYMBOL
+    U+26B0 |  9904 |  So |   ON | COFFIN
+    U+26B1 |  9905 |  So |   ON | FUNERAL URN
+    U+26B2 |  9906 |  So |   ON | NEUTER
+    U+26B3 |  9907 |  So |   ON | CERES
+    U+26B4 |  9908 |  So |   ON | PALLAS
+    U+26B5 |  9909 |  So |   ON | JUNO
+    U+26B6 |  9910 |  So |   ON | VESTA
+    U+26B7 |  9911 |  So |   ON | CHIRON
+    U+26B8 |  9912 |  So |   ON | BLACK MOON LILITH
+    U+26B9 |  9913 |  So |   ON | SEXTILE
+    U+26BA |  9914 |  So |   ON | SEMISEXTILE
+    U+26BB |  9915 |  So |   ON | QUINCUNX
+    U+26BC |  9916 |  So |   ON | SESQUIQUADRATE
+    U+26BD |  9917 |  So |   ON | SOCCER BALL
+    U+26BE |  9918 |  So |   ON | BASEBALL
+    U+26BF |  9919 |  So |   ON | SQUARED KEY
+    U+26C0 |  9920 |  So |   ON | WHITE DRAUGHTS MAN
+    U+26C1 |  9921 |  So |   ON | WHITE DRAUGHTS KING
+    U+26C2 |  9922 |  So |   ON | BLACK DRAUGHTS MAN
+    U+26C3 |  9923 |  So |   ON | BLACK DRAUGHTS KING
+    U+26C4 |  9924 |  So |   ON | SNOWMAN WITHOUT SNOW
+    U+26C5 |  9925 |  So |   ON | SUN BEHIND CLOUD
+    U+26C6 |  9926 |  So |   ON | RAIN
+    U+26C7 |  9927 |  So |   ON | BLACK SNOWMAN
+    U+26C8 |  9928 |  So |   ON | THUNDER CLOUD AND RAIN
+    U+26C9 |  9929 |  So |   ON | TURNED WHITE SHOGI PIECE
+    U+26CA |  9930 |  So |   ON | TURNED BLACK SHOGI PIECE
+    U+26CB |  9931 |  So |   ON | WHITE DIAMOND IN SQUARE
+    U+26CC |  9932 |  So |   ON | CROSSING LANES
+    U+26CD |  9933 |  So |   ON | DISABLED CAR
+    U+26CE |  9934 |  So |   ON | OPHIUCHUS
+    U+26CF |  9935 |  So |   ON | PICK
+    U+26D0 |  9936 |  So |   ON | CAR SLIDING
+    U+26D1 |  9937 |  So |   ON | HELMET WITH WHITE CROSS
+    U+26D2 |  9938 |  So |   ON | CIRCLED CROSSING LANES
+    U+26D3 |  9939 |  So |   ON | CHAINS
+    U+26D4 |  9940 |  So |   ON | NO ENTRY
+    U+26D5 |  9941 |  So |   ON | ALTERNATE ONE-WAY LEFT WAY TRAFFIC
+    U+26D6 |  9942 |  So |   ON | BLACK TWO-WAY LEFT WAY TRAFFIC
+    U+26D7 |  9943 |  So |   ON | WHITE TWO-WAY LEFT WAY TRAFFIC
+    U+26D8 |  9944 |  So |   ON | BLACK LEFT LANE MERGE
+    U+26D9 |  9945 |  So |   ON | WHITE LEFT LANE MERGE
+    U+26DA |  9946 |  So |   ON | DRIVE SLOW SIGN
+    U+26DB |  9947 |  So |   ON | HEAVY WHITE DOWN-POINTING TRIANGLE
+    U+26DC |  9948 |  So |   ON | LEFT CLOSED ENTRY
+    U+26DD |  9949 |  So |   ON | SQUARED SALTIRE
+    U+26DE |  9950 |  So |   ON | FALLING DIAGONAL IN WHITE CIRCLE IN BLACK SQUARE
+    U+26DF |  9951 |  So |   ON | BLACK TRUCK
+    U+26E0 |  9952 |  So |   ON | RESTRICTED LEFT ENTRY-1
+    U+26E1 |  9953 |  So |   ON | RESTRICTED LEFT ENTRY-2
+    U+26E2 |  9954 |  So |   ON | ASTRONOMICAL SYMBOL FOR URANUS
+    U+26E3 |  9955 |  So |   ON | HEAVY CIRCLE WITH STROKE AND TWO DOTS ABOVE
+    U+26E4 |  9956 |  So |   ON | PENTAGRAM
+    U+26E5 |  9957 |  So |   ON | RIGHT-HANDED INTERLACED PENTAGRAM
+    U+26E6 |  9958 |  So |   ON | LEFT-HANDED INTERLACED PENTAGRAM
+    U+26E7 |  9959 |  So |   ON | INVERTED PENTAGRAM
+    U+26E8 |  9960 |  So |   ON | BLACK CROSS ON SHIELD
+    U+26E9 |  9961 |  So |   ON | SHINTO SHRINE
+    U+26EA |  9962 |  So |   ON | CHURCH
+    U+26EB |  9963 |  So |   ON | CASTLE
+    U+26EC |  9964 |  So |   ON | HISTORIC SITE
+    U+26ED |  9965 |  So |   ON | GEAR WITHOUT HUB
+    U+26EE |  9966 |  So |   ON | GEAR WITH HANDLES
+    U+26EF |  9967 |  So |   ON | MAP SYMBOL FOR LIGHTHOUSE
+    U+26F0 |  9968 |  So |   ON | MOUNTAIN
+    U+26F1 |  9969 |  So |   ON | UMBRELLA ON GROUND
+    U+26F2 |  9970 |  So |   ON | FOUNTAIN
+    U+26F3 |  9971 |  So |   ON | FLAG IN HOLE
+    U+26F4 |  9972 |  So |   ON | FERRY
+    U+26F5 |  9973 |  So |   ON | SAILBOAT
+    U+26F6 |  9974 |  So |   ON | SQUARE FOUR CORNERS
+    U+26F7 |  9975 |  So |   ON | SKIER
+    U+26F8 |  9976 |  So |   ON | ICE SKATE
+    U+26F9 |  9977 |  So |   ON | PERSON WITH BALL
+    U+26FA |  9978 |  So |   ON | TENT
+    U+26FB |  9979 |  So |   ON | JAPANESE BANK SYMBOL
+    U+26FC |  9980 |  So |   ON | HEADSTONE GRAVEYARD SYMBOL
+    U+26FD |  9981 |  So |   ON | FUEL PUMP
+    U+26FE |  9982 |  So |   ON | CUP ON BLACK SQUARE
+    U+26FF |  9983 |  So |   ON | WHITE FLAG WITH HORIZONTAL MIDDLE BLACK STRIPE
+
+Encoding byte lengths (UTF-8 / UTF-16LE / UTF-32LE)
+------------------------------------------------------------------------
+    U+2600 | utf8=3 utf16=2 utf32=4 | BLACK SUN WITH RAYS
+    U+2601 | utf8=3 utf16=2 utf32=4 | CLOUD
+    U+2602 | utf8=3 utf16=2 utf32=4 | UMBRELLA
+    U+2603 | utf8=3 utf16=2 utf32=4 | SNOWMAN
+    U+2604 | utf8=3 utf16=2 utf32=4 | COMET
+    U+2605 | utf8=3 utf16=2 utf32=4 | BLACK STAR
+    U+2606 | utf8=3 utf16=2 utf32=4 | WHITE STAR
+    U+2607 | utf8=3 utf16=2 utf32=4 | LIGHTNING
+    U+2608 | utf8=3 utf16=2 utf32=4 | THUNDERSTORM
+    U+2609 | utf8=3 utf16=2 utf32=4 | SUN
+    U+260A | utf8=3 utf16=2 utf32=4 | ASCENDING NODE
+    U+260B | utf8=3 utf16=2 utf32=4 | DESCENDING NODE
+    U+260C | utf8=3 utf16=2 utf32=4 | CONJUNCTION
+    U+260D | utf8=3 utf16=2 utf32=4 | OPPOSITION
+    U+260E | utf8=3 utf16=2 utf32=4 | BLACK TELEPHONE
+    U+260F | utf8=3 utf16=2 utf32=4 | WHITE TELEPHONE
+    U+2610 | utf8=3 utf16=2 utf32=4 | BALLOT BOX
+    U+2611 | utf8=3 utf16=2 utf32=4 | BALLOT BOX WITH CHECK
+    U+2612 | utf8=3 utf16=2 utf32=4 | BALLOT BOX WITH X
+    U+2613 | utf8=3 utf16=2 utf32=4 | SALTIRE
+    U+2614 | utf8=3 utf16=2 utf32=4 | UMBRELLA WITH RAIN DROPS
+    U+2615 | utf8=3 utf16=2 utf32=4 | HOT BEVERAGE
+    U+2616 | utf8=3 utf16=2 utf32=4 | WHITE SHOGI PIECE
+    U+2617 | utf8=3 utf16=2 utf32=4 | BLACK SHOGI PIECE
+    U+2618 | utf8=3 utf16=2 utf32=4 | SHAMROCK
+    U+2619 | utf8=3 utf16=2 utf32=4 | REVERSED ROTATED FLORAL HEART BULLET
+    U+261A | utf8=3 utf16=2 utf32=4 | BLACK LEFT POINTING INDEX
+    U+261B | utf8=3 utf16=2 utf32=4 | BLACK RIGHT POINTING INDEX
+    U+261C | utf8=3 utf16=2 utf32=4 | WHITE LEFT POINTING INDEX
+    U+261D | utf8=3 utf16=2 utf32=4 | WHITE UP POINTING INDEX
+    U+261E | utf8=3 utf16=2 utf32=4 | WHITE RIGHT POINTING INDEX
+    U+261F | utf8=3 utf16=2 utf32=4 | WHITE DOWN POINTING INDEX
+    U+2620 | utf8=3 utf16=2 utf32=4 | SKULL AND CROSSBONES
+    U+2621 | utf8=3 utf16=2 utf32=4 | CAUTION SIGN
+    U+2622 | utf8=3 utf16=2 utf32=4 | RADIOACTIVE SIGN
+    U+2623 | utf8=3 utf16=2 utf32=4 | BIOHAZARD SIGN
+    U+2624 | utf8=3 utf16=2 utf32=4 | CADUCEUS
+    U+2625 | utf8=3 utf16=2 utf32=4 | ANKH
+    U+2626 | utf8=3 utf16=2 utf32=4 | ORTHODOX CROSS
+    U+2627 | utf8=3 utf16=2 utf32=4 | CHI RHO
+    U+2628 | utf8=3 utf16=2 utf32=4 | CROSS OF LORRAINE
+    U+2629 | utf8=3 utf16=2 utf32=4 | CROSS OF JERUSALEM
+    U+262A | utf8=3 utf16=2 utf32=4 | STAR AND CRESCENT
+    U+262B | utf8=3 utf16=2 utf32=4 | FARSI SYMBOL
+    U+262C | utf8=3 utf16=2 utf32=4 | ADI SHAKTI
+    U+262D | utf8=3 utf16=2 utf32=4 | HAMMER AND SICKLE
+    U+262E | utf8=3 utf16=2 utf32=4 | PEACE SYMBOL
+    U+262F | utf8=3 utf16=2 utf32=4 | YIN YANG
+    U+2630 | utf8=3 utf16=2 utf32=4 | TRIGRAM FOR HEAVEN
+    U+2631 | utf8=3 utf16=2 utf32=4 | TRIGRAM FOR LAKE
+    U+2632 | utf8=3 utf16=2 utf32=4 | TRIGRAM FOR FIRE
+    U+2633 | utf8=3 utf16=2 utf32=4 | TRIGRAM FOR THUNDER
+    U+2634 | utf8=3 utf16=2 utf32=4 | TRIGRAM FOR WIND
+    U+2635 | utf8=3 utf16=2 utf32=4 | TRIGRAM FOR WATER
+    U+2636 | utf8=3 utf16=2 utf32=4 | TRIGRAM FOR MOUNTAIN
+    U+2637 | utf8=3 utf16=2 utf32=4 | TRIGRAM FOR EARTH
+    U+2638 | utf8=3 utf16=2 utf32=4 | WHEEL OF DHARMA
+    U+2639 | utf8=3 utf16=2 utf32=4 | WHITE FROWNING FACE
+    U+263A | utf8=3 utf16=2 utf32=4 | WHITE SMILING FACE
+    U+263B | utf8=3 utf16=2 utf32=4 | BLACK SMILING FACE
+    U+263C | utf8=3 utf16=2 utf32=4 | WHITE SUN WITH RAYS
+    U+263D | utf8=3 utf16=2 utf32=4 | FIRST QUARTER MOON
+    U+263E | utf8=3 utf16=2 utf32=4 | LAST QUARTER MOON
+    U+263F | utf8=3 utf16=2 utf32=4 | MERCURY
+    U+2640 | utf8=3 utf16=2 utf32=4 | FEMALE SIGN
+    U+2641 | utf8=3 utf16=2 utf32=4 | EARTH
+    U+2642 | utf8=3 utf16=2 utf32=4 | MALE SIGN
+    U+2643 | utf8=3 utf16=2 utf32=4 | JUPITER
+    U+2644 | utf8=3 utf16=2 utf32=4 | SATURN
+    U+2645 | utf8=3 utf16=2 utf32=4 | URANUS
+    U+2646 | utf8=3 utf16=2 utf32=4 | NEPTUNE
+    U+2647 | utf8=3 utf16=2 utf32=4 | PLUTO
+    U+2648 | utf8=3 utf16=2 utf32=4 | ARIES
+    U+2649 | utf8=3 utf16=2 utf32=4 | TAURUS
+    U+264A | utf8=3 utf16=2 utf32=4 | GEMINI
+    U+264B | utf8=3 utf16=2 utf32=4 | CANCER
+    U+264C | utf8=3 utf16=2 utf32=4 | LEO
+    U+264D | utf8=3 utf16=2 utf32=4 | VIRGO
+    U+264E | utf8=3 utf16=2 utf32=4 | LIBRA
+    U+264F | utf8=3 utf16=2 utf32=4 | SCORPIUS
+    U+2650 | utf8=3 utf16=2 utf32=4 | SAGITTARIUS
+    U+2651 | utf8=3 utf16=2 utf32=4 | CAPRICORN
+    U+2652 | utf8=3 utf16=2 utf32=4 | AQUARIUS
+    U+2653 | utf8=3 utf16=2 utf32=4 | PISCES
+    U+2654 | utf8=3 utf16=2 utf32=4 | WHITE CHESS KING
+    U+2655 | utf8=3 utf16=2 utf32=4 | WHITE CHESS QUEEN
+    U+2656 | utf8=3 utf16=2 utf32=4 | WHITE CHESS ROOK
+    U+2657 | utf8=3 utf16=2 utf32=4 | WHITE CHESS BISHOP
+    U+2658 | utf8=3 utf16=2 utf32=4 | WHITE CHESS KNIGHT
+    U+2659 | utf8=3 utf16=2 utf32=4 | WHITE CHESS PAWN
+    U+265A | utf8=3 utf16=2 utf32=4 | BLACK CHESS KING
+    U+265B | utf8=3 utf16=2 utf32=4 | BLACK CHESS QUEEN
+    U+265C | utf8=3 utf16=2 utf32=4 | BLACK CHESS ROOK
+    U+265D | utf8=3 utf16=2 utf32=4 | BLACK CHESS BISHOP
+    U+265E | utf8=3 utf16=2 utf32=4 | BLACK CHESS KNIGHT
+    U+265F | utf8=3 utf16=2 utf32=4 | BLACK CHESS PAWN
+    U+2660 | utf8=3 utf16=2 utf32=4 | BLACK SPADE SUIT
+    U+2661 | utf8=3 utf16=2 utf32=4 | WHITE HEART SUIT
+    U+2662 | utf8=3 utf16=2 utf32=4 | WHITE DIAMOND SUIT
+    U+2663 | utf8=3 utf16=2 utf32=4 | BLACK CLUB SUIT
+    U+2664 | utf8=3 utf16=2 utf32=4 | WHITE SPADE SUIT
+    U+2665 | utf8=3 utf16=2 utf32=4 | BLACK HEART SUIT
+    U+2666 | utf8=3 utf16=2 utf32=4 | BLACK DIAMOND SUIT
+    U+2667 | utf8=3 utf16=2 utf32=4 | WHITE CLUB SUIT
+    U+2668 | utf8=3 utf16=2 utf32=4 | HOT SPRINGS
+    U+2669 | utf8=3 utf16=2 utf32=4 | QUARTER NOTE
+    U+266A | utf8=3 utf16=2 utf32=4 | EIGHTH NOTE
+    U+266B | utf8=3 utf16=2 utf32=4 | BEAMED EIGHTH NOTES
+    U+266C | utf8=3 utf16=2 utf32=4 | BEAMED SIXTEENTH NOTES
+    U+266D | utf8=3 utf16=2 utf32=4 | MUSIC FLAT SIGN
+    U+266E | utf8=3 utf16=2 utf32=4 | MUSIC NATURAL SIGN
+    U+266F | utf8=3 utf16=2 utf32=4 | MUSIC SHARP SIGN
+    U+2670 | utf8=3 utf16=2 utf32=4 | WEST SYRIAC CROSS
+    U+2671 | utf8=3 utf16=2 utf32=4 | EAST SYRIAC CROSS
+    U+2672 | utf8=3 utf16=2 utf32=4 | UNIVERSAL RECYCLING SYMBOL
+    U+2673 | utf8=3 utf16=2 utf32=4 | RECYCLING SYMBOL FOR TYPE-1 PLASTICS
+    U+2674 | utf8=3 utf16=2 utf32=4 | RECYCLING SYMBOL FOR TYPE-2 PLASTICS
+    U+2675 | utf8=3 utf16=2 utf32=4 | RECYCLING SYMBOL FOR TYPE-3 PLASTICS
+    U+2676 | utf8=3 utf16=2 utf32=4 | RECYCLING SYMBOL FOR TYPE-4 PLASTICS
+    U+2677 | utf8=3 utf16=2 utf32=4 | RECYCLING SYMBOL FOR TYPE-5 PLASTICS
+    U+2678 | utf8=3 utf16=2 utf32=4 | RECYCLING SYMBOL FOR TYPE-6 PLASTICS
+    U+2679 | utf8=3 utf16=2 utf32=4 | RECYCLING SYMBOL FOR TYPE-7 PLASTICS
+    U+267A | utf8=3 utf16=2 utf32=4 | RECYCLING SYMBOL FOR GENERIC MATERIALS
+    U+267B | utf8=3 utf16=2 utf32=4 | BLACK UNIVERSAL RECYCLING SYMBOL
+    U+267C | utf8=3 utf16=2 utf32=4 | RECYCLED PAPER SYMBOL
+    U+267D | utf8=3 utf16=2 utf32=4 | PARTIALLY-RECYCLED PAPER SYMBOL
+    U+267E | utf8=3 utf16=2 utf32=4 | PERMANENT PAPER SIGN
+    U+267F | utf8=3 utf16=2 utf32=4 | WHEELCHAIR SYMBOL
+    U+2680 | utf8=3 utf16=2 utf32=4 | DIE FACE-1
+    U+2681 | utf8=3 utf16=2 utf32=4 | DIE FACE-2
+    U+2682 | utf8=3 utf16=2 utf32=4 | DIE FACE-3
+    U+2683 | utf8=3 utf16=2 utf32=4 | DIE FACE-4
+    U+2684 | utf8=3 utf16=2 utf32=4 | DIE FACE-5
+    U+2685 | utf8=3 utf16=2 utf32=4 | DIE FACE-6
+    U+2686 | utf8=3 utf16=2 utf32=4 | WHITE CIRCLE WITH DOT RIGHT
+    U+2687 | utf8=3 utf16=2 utf32=4 | WHITE CIRCLE WITH TWO DOTS
+    U+2688 | utf8=3 utf16=2 utf32=4 | BLACK CIRCLE WITH WHITE DOT RIGHT
+    U+2689 | utf8=3 utf16=2 utf32=4 | BLACK CIRCLE WITH TWO WHITE DOTS
+    U+268A | utf8=3 utf16=2 utf32=4 | MONOGRAM FOR YANG
+    U+268B | utf8=3 utf16=2 utf32=4 | MONOGRAM FOR YIN
+    U+268C | utf8=3 utf16=2 utf32=4 | DIGRAM FOR GREATER YANG
+    U+268D | utf8=3 utf16=2 utf32=4 | DIGRAM FOR LESSER YIN
+    U+268E | utf8=3 utf16=2 utf32=4 | DIGRAM FOR LESSER YANG
+    U+268F | utf8=3 utf16=2 utf32=4 | DIGRAM FOR GREATER YIN
+    U+2690 | utf8=3 utf16=2 utf32=4 | WHITE FLAG
+    U+2691 | utf8=3 utf16=2 utf32=4 | BLACK FLAG
+    U+2692 | utf8=3 utf16=2 utf32=4 | HAMMER AND PICK
+    U+2693 | utf8=3 utf16=2 utf32=4 | ANCHOR
+    U+2694 | utf8=3 utf16=2 utf32=4 | CROSSED SWORDS
+    U+2695 | utf8=3 utf16=2 utf32=4 | STAFF OF AESCULAPIUS
+    U+2696 | utf8=3 utf16=2 utf32=4 | SCALES
+    U+2697 | utf8=3 utf16=2 utf32=4 | ALEMBIC
+    U+2698 | utf8=3 utf16=2 utf32=4 | FLOWER
+    U+2699 | utf8=3 utf16=2 utf32=4 | GEAR
+    U+269A | utf8=3 utf16=2 utf32=4 | STAFF OF HERMES
+    U+269B | utf8=3 utf16=2 utf32=4 | ATOM SYMBOL
+    U+269C | utf8=3 utf16=2 utf32=4 | FLEUR-DE-LIS
+    U+269D | utf8=3 utf16=2 utf32=4 | OUTLINED WHITE STAR
+    U+269E | utf8=3 utf16=2 utf32=4 | THREE LINES CONVERGING RIGHT
+    U+269F | utf8=3 utf16=2 utf32=4 | THREE LINES CONVERGING LEFT
+    U+26A0 | utf8=3 utf16=2 utf32=4 | WARNING SIGN
+    U+26A1 | utf8=3 utf16=2 utf32=4 | HIGH VOLTAGE SIGN
+    U+26A2 | utf8=3 utf16=2 utf32=4 | DOUBLED FEMALE SIGN
+    U+26A3 | utf8=3 utf16=2 utf32=4 | DOUBLED MALE SIGN
+    U+26A4 | utf8=3 utf16=2 utf32=4 | INTERLOCKED FEMALE AND MALE SIGN
+    U+26A5 | utf8=3 utf16=2 utf32=4 | MALE AND FEMALE SIGN
+    U+26A6 | utf8=3 utf16=2 utf32=4 | MALE WITH STROKE SIGN
+    U+26A7 | utf8=3 utf16=2 utf32=4 | MALE WITH STROKE AND MALE AND FEMALE SIGN
+    U+26A8 | utf8=3 utf16=2 utf32=4 | VERTICAL MALE WITH STROKE SIGN
+    U+26A9 | utf8=3 utf16=2 utf32=4 | HORIZONTAL MALE WITH STROKE SIGN
+    U+26AA | utf8=3 utf16=2 utf32=4 | MEDIUM WHITE CIRCLE
+    U+26AB | utf8=3 utf16=2 utf32=4 | MEDIUM BLACK CIRCLE
+    U+26AC | utf8=3 utf16=2 utf32=4 | MEDIUM SMALL WHITE CIRCLE
+    U+26AD | utf8=3 utf16=2 utf32=4 | MARRIAGE SYMBOL
+    U+26AE | utf8=3 utf16=2 utf32=4 | DIVORCE SYMBOL
+    U+26AF | utf8=3 utf16=2 utf32=4 | UNMARRIED PARTNERSHIP SYMBOL
+    U+26B0 | utf8=3 utf16=2 utf32=4 | COFFIN
+    U+26B1 | utf8=3 utf16=2 utf32=4 | FUNERAL URN
+    U+26B2 | utf8=3 utf16=2 utf32=4 | NEUTER
+                                      

@@ -1,0 +1,132 @@
+{
+  "entries": [
+    {
+      "name": "A0",
+      "width_mm": 841,
+      "height_mm": 1189,
+      "area_cm2": 9999.5,
+      "aspect_ratio": 1.4138,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "A1",
+      "width_mm": 594,
+      "height_mm": 841,
+      "area_cm2": 4995.5,
+      "aspect_ratio": 1.4158,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "A2",
+      "width_mm": 420,
+      "height_mm": 594,
+      "area_cm2": 2494.8,
+      "aspect_ratio": 1.4143,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "A3",
+      "width_mm": 297,
+      "height_mm": 420,
+      "area_cm2": 1247.4,
+      "aspect_ratio": 1.4141,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "A4",
+      "width_mm": 210,
+      "height_mm": 297,
+      "area_cm2": 623.7,
+      "aspect_ratio": 1.4143,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "A5",
+      "width_mm": 148,
+      "height_mm": 210,
+      "area_cm2": 310.8,
+      "aspect_ratio": 1.4189,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "A6",
+      "width_mm": 105,
+      "height_mm": 148,
+      "area_cm2": 155.4,
+      "aspect_ratio": 1.4095,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "A7",
+      "width_mm": 74,
+      "height_mm": 105,
+      "area_cm2": 77.7,
+      "aspect_ratio": 1.4189,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "B4",
+      "width_mm": 250,
+      "height_mm": 353,
+      "area_cm2": 882.5,
+      "aspect_ratio": 1.412,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "B5",
+      "width_mm": 176,
+      "height_mm": 250,
+      "area_cm2": 440.0,
+      "aspect_ratio": 1.4205,
+      "standard": "ISO 216"
+    },
+    {
+      "name": "C4",
+      "width_mm": 229,
+      "height_mm": 324,
+      "area_cm2": 742.0,
+      "aspect_ratio": 1.4148,
+      "standard": "ISO 269"
+    },
+    {
+      "name": "C5",
+      "width_mm": 162,
+      "height_mm": 229,
+      "area_cm2": 371.0,
+      "aspect_ratio": 1.4136,
+      "standard": "ISO 269"
+    },
+    {
+      "name": "DL",
+      "width_mm": 110,
+      "height_mm": 220,
+      "area_cm2": 242.0,
+      "aspect_ratio": 2.0,
+      "standard": "ISO 269"
+    },
+    {
+      "name": "Letter",
+      "width_mm": 216,
+      "height_mm": 279,
+      "area_cm2": 602.6,
+      "aspect_ratio": 1.2917,
+      "standard": "ANSI/ASME"
+    },
+    {
+      "name": "Legal",
+      "width_mm": 216,
+      "height_mm": 356,
+      "area_cm2": 769.0,
+      "aspect_ratio": 1.6481,
+      "standard": "ANSI/ASME"
+    },
+    {
+      "name": "Tabloid",
+      "width_mm": 279,
+      "height_mm": 432,
+      "area_cm2": 1205.3,
+      "aspect_ratio": 1.5484,
+      "standard": "ANSI/ASME"
+    }
+  ]
+}

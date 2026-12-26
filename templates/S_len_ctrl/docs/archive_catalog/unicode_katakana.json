@@ -1,0 +1,967 @@
+{
+  "block": "Katakana",
+  "range": "U+30A0..U+30FF",
+  "count": 96,
+  "characters": [
+    {
+      "code_point": "U+30A0",
+      "decimal": 12448,
+      "hex": "0x30a0",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA-HIRAGANA DOUBLE HYPHEN"
+    },
+    {
+      "code_point": "U+30A1",
+      "decimal": 12449,
+      "hex": "0x30a1",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL A"
+    },
+    {
+      "code_point": "U+30A2",
+      "decimal": 12450,
+      "hex": "0x30a2",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER A"
+    },
+    {
+      "code_point": "U+30A3",
+      "decimal": 12451,
+      "hex": "0x30a3",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL I"
+    },
+    {
+      "code_point": "U+30A4",
+      "decimal": 12452,
+      "hex": "0x30a4",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER I"
+    },
+    {
+      "code_point": "U+30A5",
+      "decimal": 12453,
+      "hex": "0x30a5",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL U"
+    },
+    {
+      "code_point": "U+30A6",
+      "decimal": 12454,
+      "hex": "0x30a6",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER U"
+    },
+    {
+      "code_point": "U+30A7",
+      "decimal": 12455,
+      "hex": "0x30a7",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL E"
+    },
+    {
+      "code_point": "U+30A8",
+      "decimal": 12456,
+      "hex": "0x30a8",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER E"
+    },
+    {
+      "code_point": "U+30A9",
+      "decimal": 12457,
+      "hex": "0x30a9",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL O"
+    },
+    {
+      "code_point": "U+30AA",
+      "decimal": 12458,
+      "hex": "0x30aa",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER O"
+    },
+    {
+      "code_point": "U+30AB",
+      "decimal": 12459,
+      "hex": "0x30ab",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER KA"
+    },
+    {
+      "code_point": "U+30AC",
+      "decimal": 12460,
+      "hex": "0x30ac",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER GA"
+    },
+    {
+      "code_point": "U+30AD",
+      "decimal": 12461,
+      "hex": "0x30ad",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER KI"
+    },
+    {
+      "code_point": "U+30AE",
+      "decimal": 12462,
+      "hex": "0x30ae",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER GI"
+    },
+    {
+      "code_point": "U+30AF",
+      "decimal": 12463,
+      "hex": "0x30af",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER KU"
+    },
+    {
+      "code_point": "U+30B0",
+      "decimal": 12464,
+      "hex": "0x30b0",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER GU"
+    },
+    {
+      "code_point": "U+30B1",
+      "decimal": 12465,
+      "hex": "0x30b1",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER KE"
+    },
+    {
+      "code_point": "U+30B2",
+      "decimal": 12466,
+      "hex": "0x30b2",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER GE"
+    },
+    {
+      "code_point": "U+30B3",
+      "decimal": 12467,
+      "hex": "0x30b3",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER KO"
+    },
+    {
+      "code_point": "U+30B4",
+      "decimal": 12468,
+      "hex": "0x30b4",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER GO"
+    },
+    {
+      "code_point": "U+30B5",
+      "decimal": 12469,
+      "hex": "0x30b5",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SA"
+    },
+    {
+      "code_point": "U+30B6",
+      "decimal": 12470,
+      "hex": "0x30b6",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER ZA"
+    },
+    {
+      "code_point": "U+30B7",
+      "decimal": 12471,
+      "hex": "0x30b7",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SI"
+    },
+    {
+      "code_point": "U+30B8",
+      "decimal": 12472,
+      "hex": "0x30b8",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER ZI"
+    },
+    {
+      "code_point": "U+30B9",
+      "decimal": 12473,
+      "hex": "0x30b9",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SU"
+    },
+    {
+      "code_point": "U+30BA",
+      "decimal": 12474,
+      "hex": "0x30ba",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER ZU"
+    },
+    {
+      "code_point": "U+30BB",
+      "decimal": 12475,
+      "hex": "0x30bb",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SE"
+    },
+    {
+      "code_point": "U+30BC",
+      "decimal": 12476,
+      "hex": "0x30bc",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER ZE"
+    },
+    {
+      "code_point": "U+30BD",
+      "decimal": 12477,
+      "hex": "0x30bd",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SO"
+    },
+    {
+      "code_point": "U+30BE",
+      "decimal": 12478,
+      "hex": "0x30be",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER ZO"
+    },
+    {
+      "code_point": "U+30BF",
+      "decimal": 12479,
+      "hex": "0x30bf",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER TA"
+    },
+    {
+      "code_point": "U+30C0",
+      "decimal": 12480,
+      "hex": "0x30c0",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER DA"
+    },
+    {
+      "code_point": "U+30C1",
+      "decimal": 12481,
+      "hex": "0x30c1",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER TI"
+    },
+    {
+      "code_point": "U+30C2",
+      "decimal": 12482,
+      "hex": "0x30c2",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER DI"
+    },
+    {
+      "code_point": "U+30C3",
+      "decimal": 12483,
+      "hex": "0x30c3",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL TU"
+    },
+    {
+      "code_point": "U+30C4",
+      "decimal": 12484,
+      "hex": "0x30c4",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER TU"
+    },
+    {
+      "code_point": "U+30C5",
+      "decimal": 12485,
+      "hex": "0x30c5",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER DU"
+    },
+    {
+      "code_point": "U+30C6",
+      "decimal": 12486,
+      "hex": "0x30c6",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER TE"
+    },
+    {
+      "code_point": "U+30C7",
+      "decimal": 12487,
+      "hex": "0x30c7",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER DE"
+    },
+    {
+      "code_point": "U+30C8",
+      "decimal": 12488,
+      "hex": "0x30c8",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER TO"
+    },
+    {
+      "code_point": "U+30C9",
+      "decimal": 12489,
+      "hex": "0x30c9",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER DO"
+    },
+    {
+      "code_point": "U+30CA",
+      "decimal": 12490,
+      "hex": "0x30ca",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER NA"
+    },
+    {
+      "code_point": "U+30CB",
+      "decimal": 12491,
+      "hex": "0x30cb",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER NI"
+    },
+    {
+      "code_point": "U+30CC",
+      "decimal": 12492,
+      "hex": "0x30cc",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER NU"
+    },
+    {
+      "code_point": "U+30CD",
+      "decimal": 12493,
+      "hex": "0x30cd",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER NE"
+    },
+    {
+      "code_point": "U+30CE",
+      "decimal": 12494,
+      "hex": "0x30ce",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER NO"
+    },
+    {
+      "code_point": "U+30CF",
+      "decimal": 12495,
+      "hex": "0x30cf",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER HA"
+    },
+    {
+      "code_point": "U+30D0",
+      "decimal": 12496,
+      "hex": "0x30d0",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER BA"
+    },
+    {
+      "code_point": "U+30D1",
+      "decimal": 12497,
+      "hex": "0x30d1",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER PA"
+    },
+    {
+      "code_point": "U+30D2",
+      "decimal": 12498,
+      "hex": "0x30d2",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER HI"
+    },
+    {
+      "code_point": "U+30D3",
+      "decimal": 12499,
+      "hex": "0x30d3",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER BI"
+    },
+    {
+      "code_point": "U+30D4",
+      "decimal": 12500,
+      "hex": "0x30d4",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER PI"
+    },
+    {
+      "code_point": "U+30D5",
+      "decimal": 12501,
+      "hex": "0x30d5",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER HU"
+    },
+    {
+      "code_point": "U+30D6",
+      "decimal": 12502,
+      "hex": "0x30d6",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER BU"
+    },
+    {
+      "code_point": "U+30D7",
+      "decimal": 12503,
+      "hex": "0x30d7",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER PU"
+    },
+    {
+      "code_point": "U+30D8",
+      "decimal": 12504,
+      "hex": "0x30d8",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER HE"
+    },
+    {
+      "code_point": "U+30D9",
+      "decimal": 12505,
+      "hex": "0x30d9",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER BE"
+    },
+    {
+      "code_point": "U+30DA",
+      "decimal": 12506,
+      "hex": "0x30da",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER PE"
+    },
+    {
+      "code_point": "U+30DB",
+      "decimal": 12507,
+      "hex": "0x30db",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER HO"
+    },
+    {
+      "code_point": "U+30DC",
+      "decimal": 12508,
+      "hex": "0x30dc",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER BO"
+    },
+    {
+      "code_point": "U+30DD",
+      "decimal": 12509,
+      "hex": "0x30dd",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER PO"
+    },
+    {
+      "code_point": "U+30DE",
+      "decimal": 12510,
+      "hex": "0x30de",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER MA"
+    },
+    {
+      "code_point": "U+30DF",
+      "decimal": 12511,
+      "hex": "0x30df",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER MI"
+    },
+    {
+      "code_point": "U+30E0",
+      "decimal": 12512,
+      "hex": "0x30e0",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER MU"
+    },
+    {
+      "code_point": "U+30E1",
+      "decimal": 12513,
+      "hex": "0x30e1",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER ME"
+    },
+    {
+      "code_point": "U+30E2",
+      "decimal": 12514,
+      "hex": "0x30e2",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER MO"
+    },
+    {
+      "code_point": "U+30E3",
+      "decimal": 12515,
+      "hex": "0x30e3",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL YA"
+    },
+    {
+      "code_point": "U+30E4",
+      "decimal": 12516,
+      "hex": "0x30e4",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER YA"
+    },
+    {
+      "code_point": "U+30E5",
+      "decimal": 12517,
+      "hex": "0x30e5",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL YU"
+    },
+    {
+      "code_point": "U+30E6",
+      "decimal": 12518,
+      "hex": "0x30e6",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER YU"
+    },
+    {
+      "code_point": "U+30E7",
+      "decimal": 12519,
+      "hex": "0x30e7",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL YO"
+    },
+    {
+      "code_point": "U+30E8",
+      "decimal": 12520,
+      "hex": "0x30e8",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER YO"
+    },
+    {
+      "code_point": "U+30E9",
+      "decimal": 12521,
+      "hex": "0x30e9",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER RA"
+    },
+    {
+      "code_point": "U+30EA",
+      "decimal": 12522,
+      "hex": "0x30ea",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER RI"
+    },
+    {
+      "code_point": "U+30EB",
+      "decimal": 12523,
+      "hex": "0x30eb",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER RU"
+    },
+    {
+      "code_point": "U+30EC",
+      "decimal": 12524,
+      "hex": "0x30ec",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER RE"
+    },
+    {
+      "code_point": "U+30ED",
+      "decimal": 12525,
+      "hex": "0x30ed",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER RO"
+    },
+    {
+      "code_point": "U+30EE",
+      "decimal": 12526,
+      "hex": "0x30ee",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL WA"
+    },
+    {
+      "code_point": "U+30EF",
+      "decimal": 12527,
+      "hex": "0x30ef",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER WA"
+    },
+    {
+      "code_point": "U+30F0",
+      "decimal": 12528,
+      "hex": "0x30f0",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER WI"
+    },
+    {
+      "code_point": "U+30F1",
+      "decimal": 12529,
+      "hex": "0x30f1",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER WE"
+    },
+    {
+      "code_point": "U+30F2",
+      "decimal": 12530,
+      "hex": "0x30f2",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER WO"
+    },
+    {
+      "code_point": "U+30F3",
+      "decimal": 12531,
+      "hex": "0x30f3",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER N"
+    },
+    {
+      "code_point": "U+30F4",
+      "decimal": 12532,
+      "hex": "0x30f4",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER VU"
+    },
+    {
+      "code_point": "U+30F5",
+      "decimal": 12533,
+      "hex": "0x30f5",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL KA"
+    },
+    {
+      "code_point": "U+30F6",
+      "decimal": 12534,
+      "hex": "0x30f6",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER SMALL KE"
+    },
+    {
+      "code_point": "U+30F7",
+      "decimal": 12535,
+      "hex": "0x30f7",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER VA"
+    },
+    {
+      "code_point": "U+30F8",
+      "decimal": 12536,
+      "hex": "0x30f8",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER VI"
+    },
+    {
+      "code_point": "U+30F9",
+      "decimal": 12537,
+      "hex": "0x30f9",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER VE"
+    },
+    {
+      "code_point": "U+30FA",
+      "decimal": 12538,
+      "hex": "0x30fa",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA LETTER VO"
+    },
+    {
+      "code_point": "U+30FB",
+      "decimal": 12539,
+      "hex": "0x30fb",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA MIDDLE DOT"
+    },
+    {
+      "code_point": "U+30FC",
+      "decimal": 12540,
+      "hex": "0x30fc",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA-HIRAGANA PROLONGED SOUND MARK"
+    },
+    {
+      "code_point": "U+30FD",
+      "decimal": 12541,
+      "hex": "0x30fd",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA ITERATION MARK"
+    },
+    {
+      "code_point": "U+30FE",
+      "decimal": 12542,
+      "hex": "0x30fe",
+      "category": "Lm",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA VOICED ITERATION MARK"
+    },
+    {
+      "code_point": "U+30FF",
+      "decimal": 12543,
+      "hex": "0x30ff",
+      "category": "Lo",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "KATAKANA DIGRAPH KOTO"
+    }
+  ]
+}

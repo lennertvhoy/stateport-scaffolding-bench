@@ -1,0 +1,120 @@
+Unicode Block Reference: latin_supplement (sheet 062)
+======================================================
+U+00A1  Po   INVERTED EXCLAMATION MARK
+U+00A2  Sc   CENT SIGN
+U+00A3  Sc   POUND SIGN
+U+00A4  Sc   CURRENCY SIGN
+U+00A5  Sc   YEN SIGN
+U+00A6  So   BROKEN BAR
+U+00A7  Po   SECTION SIGN
+U+00A8  Sk   DIAERESIS
+U+00A9  So   COPYRIGHT SIGN
+U+00AA  Lo   FEMININE ORDINAL INDICATOR
+U+00AB  Pi   LEFT-POINTING DOUBLE ANGLE QUOTATION MARK
+U+00AC  Sm   NOT SIGN
+U+00AD  Cf   SOFT HYPHEN
+U+00AE  So   REGISTERED SIGN
+U+00AF  Sk   MACRON
+U+00B0  So   DEGREE SIGN
+U+00B1  Sm   PLUS-MINUS SIGN
+U+00B2  No   SUPERSCRIPT TWO
+U+00B3  No   SUPERSCRIPT THREE
+U+00B4  Sk   ACUTE ACCENT
+U+00B5  Ll   MICRO SIGN
+U+00B6  Po   PILCROW SIGN
+U+00B7  Po   MIDDLE DOT
+U+00B8  Sk   CEDILLA
+U+00B9  No   SUPERSCRIPT ONE
+U+00BA  Lo   MASCULINE ORDINAL INDICATOR
+U+00BB  Pf   RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK
+U+00BC  No   VULGAR FRACTION ONE QUARTER
+U+00BD  No   VULGAR FRACTION ONE HALF
+U+00BE  No   VULGAR FRACTION THREE QUARTERS
+U+00BF  Po   INVERTED QUESTION MARK
+U+00C0  Lu   LATIN CAPITAL LETTER A WITH GRAVE
+U+00C1  Lu   LATIN CAPITAL LETTER A WITH ACUTE
+U+00C2  Lu   LATIN CAPITAL LETTER A WITH CIRCUMFLEX
+U+00C3  Lu   LATIN CAPITAL LETTER A WITH TILDE
+U+00C4  Lu   LATIN CAPITAL LETTER A WITH DIAERESIS
+U+00C5  Lu   LATIN CAPITAL LETTER A WITH RING ABOVE
+U+00C6  Lu   LATIN CAPITAL LETTER AE
+U+00C7  Lu   LATIN CAPITAL LETTER C WITH CEDILLA
+U+00C8  Lu   LATIN CAPITAL LETTER E WITH GRAVE
+U+00C9  Lu   LATIN CAPITAL LETTER E WITH ACUTE
+U+00CA  Lu   LATIN CAPITAL LETTER E WITH CIRCUMFLEX
+U+00CB  Lu   LATIN CAPITAL LETTER E WITH DIAERESIS
+U+00CC  Lu   LATIN CAPITAL LETTER I WITH GRAVE
+U+00CD  Lu   LATIN CAPITAL LETTER I WITH ACUTE
+U+00CE  Lu   LATIN CAPITAL LETTER I WITH CIRCUMFLEX
+U+00CF  Lu   LATIN CAPITAL LETTER I WITH DIAERESIS
+U+00D0  Lu   LATIN CAPITAL LETTER ETH
+U+00D1  Lu   LATIN CAPITAL LETTER N WITH TILDE
+U+00D2  Lu   LATIN CAPITAL LETTER O WITH GRAVE
+U+00D3  Lu   LATIN CAPITAL LETTER O WITH ACUTE
+U+00D4  Lu   LATIN CAPITAL LETTER O WITH CIRCUMFLEX
+U+00D5  Lu   LATIN CAPITAL LETTER O WITH TILDE
+U+00D6  Lu   LATIN CAPITAL LETTER O WITH DIAERESIS
+U+00D7  Sm   MULTIPLICATION SIGN
+U+00D8  Lu   LATIN CAPITAL LETTER O WITH STROKE
+U+00D9  Lu   LATIN CAPITAL LETTER U WITH GRAVE
+U+00DA  Lu   LATIN CAPITAL LETTER U WITH ACUTE
+U+00DB  Lu   LATIN CAPITAL LETTER U WITH CIRCUMFLEX
+U+00DC  Lu   LATIN CAPITAL LETTER U WITH DIAERESIS
+U+00DD  Lu   LATIN CAPITAL LETTER Y WITH ACUTE
+U+00DE  Lu   LATIN CAPITAL LETTER THORN
+U+00DF  Ll   LATIN SMALL LETTER SHARP S
+U+00E0  Ll   LATIN SMALL LETTER A WITH GRAVE
+U+00E1  Ll   LATIN SMALL LETTER A WITH ACUTE
+U+00E2  Ll   LATIN SMALL LETTER A WITH CIRCUMFLEX
+U+00E3  Ll   LATIN SMALL LETTER A WITH TILDE
+U+00E4  Ll   LATIN SMALL LETTER A WITH DIAERESIS
+U+00E5  Ll   LATIN SMALL LETTER A WITH RING ABOVE
+U+00E6  Ll   LATIN SMALL LETTER AE
+U+00E7  Ll   LATIN SMALL LETTER C WITH CEDILLA
+U+00E8  Ll   LATIN SMALL LETTER E WITH GRAVE
+U+00E9  Ll   LATIN SMALL LETTER E WITH ACUTE
+U+00EA  Ll   LATIN SMALL LETTER E WITH CIRCUMFLEX
+U+00EB  Ll   LATIN SMALL LETTER E WITH DIAERESIS
+U+00EC  Ll   LATIN SMALL LETTER I WITH GRAVE
+U+00ED  Ll   LATIN SMALL LETTER I WITH ACUTE
+U+00EE  Ll   LATIN SMALL LETTER I WITH CIRCUMFLEX
+U+00EF  Ll   LATIN SMALL LETTER I WITH DIAERESIS
+U+00F0  Ll   LATIN SMALL LETTER ETH
+U+00F1  Ll   LATIN SMALL LETTER N WITH TILDE
+U+00F2  Ll   LATIN SMALL LETTER O WITH GRAVE
+U+00F3  Ll   LATIN SMALL LETTER O WITH ACUTE
+U+00F4  Ll   LATIN SMALL LETTER O WITH CIRCUMFLEX
+U+00F5  Ll   LATIN SMALL LETTER O WITH TILDE
+U+00F6  Ll   LATIN SMALL LETTER O WITH DIAERESIS
+U+00F7  Sm   DIVISION SIGN
+U+00F8  Ll   LATIN SMALL LETTER O WITH STROKE
+U+00F9  Ll   LATIN SMALL LETTER U WITH GRAVE
+U+00FA  Ll   LATIN SMALL LETTER U WITH ACUTE
+U+00FB  Ll   LATIN SMALL LETTER U WITH CIRCUMFLEX
+U+00FC  Ll   LATIN SMALL LETTER U WITH DIAERESIS
+U+00FD  Ll   LATIN SMALL LETTER Y WITH ACUTE
+U+00FE  Ll   LATIN SMALL LETTER THORN
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal symmetry classes, and streak colors for common rocks.
+Metric distance conversions express meters, kilometers, millimeters, and centimeters using base-ten scaling factors.
+Standard ISO 216 paper formats derive successive sheet sizes by halving the longer edge while keeping aspect ratios constant.
+Gregorian calendar tables align seven-day weeks, twelve named months, and leap-year February adjustments across centuries.
+Geographic latitude and longitude coordinates locate coastal weather stations along meridians and parallels worldwide.
+Botanical field catalogs organize deciduous woodland species by leaf venation, bark texture, and autumn foliage pigments.
+Typographic measurement systems relate typographical points, picas, em squares, and baseline grid intervals cleanly.
+Acoustic pitch tables map twelve-tone equal-temperament frequencies from middle A at 440 hertz across adjacent octaves.
+Mineralogy handbooks summarize Mohs scratch hardness values, crystal   

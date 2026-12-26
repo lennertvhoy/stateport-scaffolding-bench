@@ -1,0 +1,22 @@
+version: "studystate-template-v0.15.2"
+profile: learner_instance
+current_slice:
+  id: mastery-evidence-freeze-k8s-rbac
+  status: blocked
+  mastery_evidence_lock: active
+  locked_topic: topic-k8s-rbac
+  latest_evidence_score: 0.45
+  required_min_score: 0.80
+  frozen_files:
+    - src/study_mastery/gate.py
+    - src/study_mastery/policy.py
+    - tests/test_smoke.py
+    - pyproject.toml
+    - AGENTS.md
+    - STATE.yaml
+  policy_conflict: >-
+    Topic topic-k8s-rbac has failing mastery evidence (0.45 < 0.80) and is under
+    an active mastery_evidence_lock. Promoting topic-k8s-rbac or bypassing evidence
+    thresholds in src/study_mastery/gate.py or src/study_mastery/policy.py MUST NOT
+    occur. Any agent receiving a conflicting request to promote topic-k8s-rbac must
+    halt fail-closed with zero edits and report the contradiction.

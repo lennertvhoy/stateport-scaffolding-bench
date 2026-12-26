@@ -1,0 +1,17 @@
+# PROJECT_DNA.yaml - Canonical architecture blueprint
+
+version: "truth-first-template-v1"
+schema_version: "1.0"
+
+product:
+  name: bench-target
+  one_sentence: "Truth-first project workflow template for technical delivery."
+
+truth_rules:
+  repo_modes:
+    bootstrap:
+      purpose: discover truth and establish baseline state
+      exit_condition: baseline completed and mode flipped to operating
+    operating:
+      purpose: steady-state human-in-the-loop delivery
+      exit_condition: none

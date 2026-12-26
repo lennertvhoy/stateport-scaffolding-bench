@@ -1,0 +1,1127 @@
+{
+  "block": "Arrows",
+  "range": "U+2190..U+21FF",
+  "count": 112,
+  "characters": [
+    {
+      "code_point": "U+2190",
+      "decimal": 8592,
+      "hex": "0x2190",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW"
+    },
+    {
+      "code_point": "U+2191",
+      "decimal": 8593,
+      "hex": "0x2191",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS ARROW"
+    },
+    {
+      "code_point": "U+2192",
+      "decimal": 8594,
+      "hex": "0x2192",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+2193",
+      "decimal": 8595,
+      "hex": "0x2193",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS ARROW"
+    },
+    {
+      "code_point": "U+2194",
+      "decimal": 8596,
+      "hex": "0x2194",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT RIGHT ARROW"
+    },
+    {
+      "code_point": "U+2195",
+      "decimal": 8597,
+      "hex": "0x2195",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UP DOWN ARROW"
+    },
+    {
+      "code_point": "U+2196",
+      "decimal": 8598,
+      "hex": "0x2196",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NORTH WEST ARROW"
+    },
+    {
+      "code_point": "U+2197",
+      "decimal": 8599,
+      "hex": "0x2197",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NORTH EAST ARROW"
+    },
+    {
+      "code_point": "U+2198",
+      "decimal": 8600,
+      "hex": "0x2198",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SOUTH EAST ARROW"
+    },
+    {
+      "code_point": "U+2199",
+      "decimal": 8601,
+      "hex": "0x2199",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SOUTH WEST ARROW"
+    },
+    {
+      "code_point": "U+219A",
+      "decimal": 8602,
+      "hex": "0x219a",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW WITH STROKE"
+    },
+    {
+      "code_point": "U+219B",
+      "decimal": 8603,
+      "hex": "0x219b",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW WITH STROKE"
+    },
+    {
+      "code_point": "U+219C",
+      "decimal": 8604,
+      "hex": "0x219c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS WAVE ARROW"
+    },
+    {
+      "code_point": "U+219D",
+      "decimal": 8605,
+      "hex": "0x219d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS WAVE ARROW"
+    },
+    {
+      "code_point": "U+219E",
+      "decimal": 8606,
+      "hex": "0x219e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS TWO HEADED ARROW"
+    },
+    {
+      "code_point": "U+219F",
+      "decimal": 8607,
+      "hex": "0x219f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS TWO HEADED ARROW"
+    },
+    {
+      "code_point": "U+21A0",
+      "decimal": 8608,
+      "hex": "0x21a0",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS TWO HEADED ARROW"
+    },
+    {
+      "code_point": "U+21A1",
+      "decimal": 8609,
+      "hex": "0x21a1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS TWO HEADED ARROW"
+    },
+    {
+      "code_point": "U+21A2",
+      "decimal": 8610,
+      "hex": "0x21a2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW WITH TAIL"
+    },
+    {
+      "code_point": "U+21A3",
+      "decimal": 8611,
+      "hex": "0x21a3",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW WITH TAIL"
+    },
+    {
+      "code_point": "U+21A4",
+      "decimal": 8612,
+      "hex": "0x21a4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW FROM BAR"
+    },
+    {
+      "code_point": "U+21A5",
+      "decimal": 8613,
+      "hex": "0x21a5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS ARROW FROM BAR"
+    },
+    {
+      "code_point": "U+21A6",
+      "decimal": 8614,
+      "hex": "0x21a6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW FROM BAR"
+    },
+    {
+      "code_point": "U+21A7",
+      "decimal": 8615,
+      "hex": "0x21a7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS ARROW FROM BAR"
+    },
+    {
+      "code_point": "U+21A8",
+      "decimal": 8616,
+      "hex": "0x21a8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UP DOWN ARROW WITH BASE"
+    },
+    {
+      "code_point": "U+21A9",
+      "decimal": 8617,
+      "hex": "0x21a9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW WITH HOOK"
+    },
+    {
+      "code_point": "U+21AA",
+      "decimal": 8618,
+      "hex": "0x21aa",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW WITH HOOK"
+    },
+    {
+      "code_point": "U+21AB",
+      "decimal": 8619,
+      "hex": "0x21ab",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW WITH LOOP"
+    },
+    {
+      "code_point": "U+21AC",
+      "decimal": 8620,
+      "hex": "0x21ac",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW WITH LOOP"
+    },
+    {
+      "code_point": "U+21AD",
+      "decimal": 8621,
+      "hex": "0x21ad",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT RIGHT WAVE ARROW"
+    },
+    {
+      "code_point": "U+21AE",
+      "decimal": 8622,
+      "hex": "0x21ae",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT RIGHT ARROW WITH STROKE"
+    },
+    {
+      "code_point": "U+21AF",
+      "decimal": 8623,
+      "hex": "0x21af",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS ZIGZAG ARROW"
+    },
+    {
+      "code_point": "U+21B0",
+      "decimal": 8624,
+      "hex": "0x21b0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS ARROW WITH TIP LEFTWARDS"
+    },
+    {
+      "code_point": "U+21B1",
+      "decimal": 8625,
+      "hex": "0x21b1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS ARROW WITH TIP RIGHTWARDS"
+    },
+    {
+      "code_point": "U+21B2",
+      "decimal": 8626,
+      "hex": "0x21b2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS ARROW WITH TIP LEFTWARDS"
+    },
+    {
+      "code_point": "U+21B3",
+      "decimal": 8627,
+      "hex": "0x21b3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS ARROW WITH TIP RIGHTWARDS"
+    },
+    {
+      "code_point": "U+21B4",
+      "decimal": 8628,
+      "hex": "0x21b4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW WITH CORNER DOWNWARDS"
+    },
+    {
+      "code_point": "U+21B5",
+      "decimal": 8629,
+      "hex": "0x21b5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS ARROW WITH CORNER LEFTWARDS"
+    },
+    {
+      "code_point": "U+21B6",
+      "decimal": 8630,
+      "hex": "0x21b6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ANTICLOCKWISE TOP SEMICIRCLE ARROW"
+    },
+    {
+      "code_point": "U+21B7",
+      "decimal": 8631,
+      "hex": "0x21b7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CLOCKWISE TOP SEMICIRCLE ARROW"
+    },
+    {
+      "code_point": "U+21B8",
+      "decimal": 8632,
+      "hex": "0x21b8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NORTH WEST ARROW TO LONG BAR"
+    },
+    {
+      "code_point": "U+21B9",
+      "decimal": 8633,
+      "hex": "0x21b9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW TO BAR OVER RIGHTWARDS ARROW TO BAR"
+    },
+    {
+      "code_point": "U+21BA",
+      "decimal": 8634,
+      "hex": "0x21ba",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ANTICLOCKWISE OPEN CIRCLE ARROW"
+    },
+    {
+      "code_point": "U+21BB",
+      "decimal": 8635,
+      "hex": "0x21bb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CLOCKWISE OPEN CIRCLE ARROW"
+    },
+    {
+      "code_point": "U+21BC",
+      "decimal": 8636,
+      "hex": "0x21bc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS HARPOON WITH BARB UPWARDS"
+    },
+    {
+      "code_point": "U+21BD",
+      "decimal": 8637,
+      "hex": "0x21bd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS HARPOON WITH BARB DOWNWARDS"
+    },
+    {
+      "code_point": "U+21BE",
+      "decimal": 8638,
+      "hex": "0x21be",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS HARPOON WITH BARB RIGHTWARDS"
+    },
+    {
+      "code_point": "U+21BF",
+      "decimal": 8639,
+      "hex": "0x21bf",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS HARPOON WITH BARB LEFTWARDS"
+    },
+    {
+      "code_point": "U+21C0",
+      "decimal": 8640,
+      "hex": "0x21c0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS HARPOON WITH BARB UPWARDS"
+    },
+    {
+      "code_point": "U+21C1",
+      "decimal": 8641,
+      "hex": "0x21c1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS HARPOON WITH BARB DOWNWARDS"
+    },
+    {
+      "code_point": "U+21C2",
+      "decimal": 8642,
+      "hex": "0x21c2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS HARPOON WITH BARB RIGHTWARDS"
+    },
+    {
+      "code_point": "U+21C3",
+      "decimal": 8643,
+      "hex": "0x21c3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS HARPOON WITH BARB LEFTWARDS"
+    },
+    {
+      "code_point": "U+21C4",
+      "decimal": 8644,
+      "hex": "0x21c4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW OVER LEFTWARDS ARROW"
+    },
+    {
+      "code_point": "U+21C5",
+      "decimal": 8645,
+      "hex": "0x21c5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS ARROW LEFTWARDS OF DOWNWARDS ARROW"
+    },
+    {
+      "code_point": "U+21C6",
+      "decimal": 8646,
+      "hex": "0x21c6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW OVER RIGHTWARDS ARROW"
+    },
+    {
+      "code_point": "U+21C7",
+      "decimal": 8647,
+      "hex": "0x21c7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS PAIRED ARROWS"
+    },
+    {
+      "code_point": "U+21C8",
+      "decimal": 8648,
+      "hex": "0x21c8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS PAIRED ARROWS"
+    },
+    {
+      "code_point": "U+21C9",
+      "decimal": 8649,
+      "hex": "0x21c9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS PAIRED ARROWS"
+    },
+    {
+      "code_point": "U+21CA",
+      "decimal": 8650,
+      "hex": "0x21ca",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS PAIRED ARROWS"
+    },
+    {
+      "code_point": "U+21CB",
+      "decimal": 8651,
+      "hex": "0x21cb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS HARPOON OVER RIGHTWARDS HARPOON"
+    },
+    {
+      "code_point": "U+21CC",
+      "decimal": 8652,
+      "hex": "0x21cc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON"
+    },
+    {
+      "code_point": "U+21CD",
+      "decimal": 8653,
+      "hex": "0x21cd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS DOUBLE ARROW WITH STROKE"
+    },
+    {
+      "code_point": "U+21CE",
+      "decimal": 8654,
+      "hex": "0x21ce",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT RIGHT DOUBLE ARROW WITH STROKE"
+    },
+    {
+      "code_point": "U+21CF",
+      "decimal": 8655,
+      "hex": "0x21cf",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS DOUBLE ARROW WITH STROKE"
+    },
+    {
+      "code_point": "U+21D0",
+      "decimal": 8656,
+      "hex": "0x21d0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D1",
+      "decimal": 8657,
+      "hex": "0x21d1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D2",
+      "decimal": 8658,
+      "hex": "0x21d2",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D3",
+      "decimal": 8659,
+      "hex": "0x21d3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D4",
+      "decimal": 8660,
+      "hex": "0x21d4",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT RIGHT DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D5",
+      "decimal": 8661,
+      "hex": "0x21d5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UP DOWN DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D6",
+      "decimal": 8662,
+      "hex": "0x21d6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NORTH WEST DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D7",
+      "decimal": 8663,
+      "hex": "0x21d7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NORTH EAST DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D8",
+      "decimal": 8664,
+      "hex": "0x21d8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SOUTH EAST DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21D9",
+      "decimal": 8665,
+      "hex": "0x21d9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SOUTH WEST DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21DA",
+      "decimal": 8666,
+      "hex": "0x21da",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS TRIPLE ARROW"
+    },
+    {
+      "code_point": "U+21DB",
+      "decimal": 8667,
+      "hex": "0x21db",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS TRIPLE ARROW"
+    },
+    {
+      "code_point": "U+21DC",
+      "decimal": 8668,
+      "hex": "0x21dc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS SQUIGGLE ARROW"
+    },
+    {
+      "code_point": "U+21DD",
+      "decimal": 8669,
+      "hex": "0x21dd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS SQUIGGLE ARROW"
+    },
+    {
+      "code_point": "U+21DE",
+      "decimal": 8670,
+      "hex": "0x21de",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS ARROW WITH DOUBLE STROKE"
+    },
+    {
+      "code_point": "U+21DF",
+      "decimal": 8671,
+      "hex": "0x21df",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS ARROW WITH DOUBLE STROKE"
+    },
+    {
+      "code_point": "U+21E0",
+      "decimal": 8672,
+      "hex": "0x21e0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS DASHED ARROW"
+    },
+    {
+      "code_point": "U+21E1",
+      "decimal": 8673,
+      "hex": "0x21e1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS DASHED ARROW"
+    },
+    {
+      "code_point": "U+21E2",
+      "decimal": 8674,
+      "hex": "0x21e2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS DASHED ARROW"
+    },
+    {
+      "code_point": "U+21E3",
+      "decimal": 8675,
+      "hex": "0x21e3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS DASHED ARROW"
+    },
+    {
+      "code_point": "U+21E4",
+      "decimal": 8676,
+      "hex": "0x21e4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW TO BAR"
+    },
+    {
+      "code_point": "U+21E5",
+      "decimal": 8677,
+      "hex": "0x21e5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW TO BAR"
+    },
+    {
+      "code_point": "U+21E6",
+      "decimal": 8678,
+      "hex": "0x21e6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS WHITE ARROW"
+    },
+    {
+      "code_point": "U+21E7",
+      "decimal": 8679,
+      "hex": "0x21e7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS WHITE ARROW"
+    },
+    {
+      "code_point": "U+21E8",
+      "decimal": 8680,
+      "hex": "0x21e8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS WHITE ARROW"
+    },
+    {
+      "code_point": "U+21E9",
+      "decimal": 8681,
+      "hex": "0x21e9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS WHITE ARROW"
+    },
+    {
+      "code_point": "U+21EA",
+      "decimal": 8682,
+      "hex": "0x21ea",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS WHITE ARROW FROM BAR"
+    },
+    {
+      "code_point": "U+21EB",
+      "decimal": 8683,
+      "hex": "0x21eb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS WHITE ARROW ON PEDESTAL"
+    },
+    {
+      "code_point": "U+21EC",
+      "decimal": 8684,
+      "hex": "0x21ec",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS WHITE ARROW ON PEDESTAL WITH HORIZONTAL BAR"
+    },
+    {
+      "code_point": "U+21ED",
+      "decimal": 8685,
+      "hex": "0x21ed",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS WHITE ARROW ON PEDESTAL WITH VERTICAL BAR"
+    },
+    {
+      "code_point": "U+21EE",
+      "decimal": 8686,
+      "hex": "0x21ee",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS WHITE DOUBLE ARROW"
+    },
+    {
+      "code_point": "U+21EF",
+      "decimal": 8687,
+      "hex": "0x21ef",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPWARDS WHITE DOUBLE ARROW ON PEDESTAL"
+    },
+    {
+      "code_point": "U+21F0",
+      "decimal": 8688,
+      "hex": "0x21f0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS WHITE ARROW FROM WALL"
+    },
+    {
+      "code_point": "U+21F1",
+      "decimal": 8689,
+      "hex": "0x21f1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NORTH WEST ARROW TO CORNER"
+    },
+    {
+      "code_point": "U+21F2",
+      "decimal": 8690,
+      "hex": "0x21f2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SOUTH EAST ARROW TO CORNER"
+    },
+    {
+      "code_point": "U+21F3",
+      "decimal": 8691,
+      "hex": "0x21f3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UP DOWN WHITE ARROW"
+    },
+    {
+      "code_point": "U+21F4",
+      "decimal": 8692,
+      "hex": "0x21f4",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT ARROW WITH SMALL CIRCLE"
+    },
+    {
+      "code_point": "U+21F5",
+      "decimal": 8693,
+      "hex": "0x21f5",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOWNWARDS ARROW LEFTWARDS OF UPWARDS ARROW"
+    },
+    {
+      "code_point": "U+21F6",
+      "decimal": 8694,
+      "hex": "0x21f6",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THREE RIGHTWARDS ARROWS"
+    },
+    {
+      "code_point": "U+21F7",
+      "decimal": 8695,
+      "hex": "0x21f7",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW WITH VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+21F8",
+      "decimal": 8696,
+      "hex": "0x21f8",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW WITH VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+21F9",
+      "decimal": 8697,
+      "hex": "0x21f9",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT RIGHT ARROW WITH VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+21FA",
+      "decimal": 8698,
+      "hex": "0x21fa",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS ARROW WITH DOUBLE VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+21FB",
+      "decimal": 8699,
+      "hex": "0x21fb",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+21FC",
+      "decimal": 8700,
+      "hex": "0x21fc",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT RIGHT ARROW WITH DOUBLE VERTICAL STROKE"
+    },
+    {
+      "code_point": "U+21FD",
+      "decimal": 8701,
+      "hex": "0x21fd",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFTWARDS OPEN-HEADED ARROW"
+    },
+    {
+      "code_point": "U+21FE",
+      "decimal": 8702,
+      "hex": "0x21fe",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHTWARDS OPEN-HEADED ARROW"
+    },
+    {
+      "code_point": "U+21FF",
+      "decimal": 8703,
+      "hex": "0x21ff",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT RIGHT OPEN-HEADED ARROW"
+    }
+  ]
+}

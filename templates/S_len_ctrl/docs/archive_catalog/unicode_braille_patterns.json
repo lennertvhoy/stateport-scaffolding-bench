@@ -1,0 +1,2567 @@
+{
+  "block": "Braille Patterns",
+  "range": "U+2800..U+28FF",
+  "count": 256,
+  "characters": [
+    {
+      "code_point": "U+2800",
+      "decimal": 10240,
+      "hex": "0x2800",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN BLANK"
+    },
+    {
+      "code_point": "U+2801",
+      "decimal": 10241,
+      "hex": "0x2801",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1"
+    },
+    {
+      "code_point": "U+2802",
+      "decimal": 10242,
+      "hex": "0x2802",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2"
+    },
+    {
+      "code_point": "U+2803",
+      "decimal": 10243,
+      "hex": "0x2803",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12"
+    },
+    {
+      "code_point": "U+2804",
+      "decimal": 10244,
+      "hex": "0x2804",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3"
+    },
+    {
+      "code_point": "U+2805",
+      "decimal": 10245,
+      "hex": "0x2805",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13"
+    },
+    {
+      "code_point": "U+2806",
+      "decimal": 10246,
+      "hex": "0x2806",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23"
+    },
+    {
+      "code_point": "U+2807",
+      "decimal": 10247,
+      "hex": "0x2807",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123"
+    },
+    {
+      "code_point": "U+2808",
+      "decimal": 10248,
+      "hex": "0x2808",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-4"
+    },
+    {
+      "code_point": "U+2809",
+      "decimal": 10249,
+      "hex": "0x2809",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-14"
+    },
+    {
+      "code_point": "U+280A",
+      "decimal": 10250,
+      "hex": "0x280a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-24"
+    },
+    {
+      "code_point": "U+280B",
+      "decimal": 10251,
+      "hex": "0x280b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-124"
+    },
+    {
+      "code_point": "U+280C",
+      "decimal": 10252,
+      "hex": "0x280c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-34"
+    },
+    {
+      "code_point": "U+280D",
+      "decimal": 10253,
+      "hex": "0x280d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-134"
+    },
+    {
+      "code_point": "U+280E",
+      "decimal": 10254,
+      "hex": "0x280e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-234"
+    },
+    {
+      "code_point": "U+280F",
+      "decimal": 10255,
+      "hex": "0x280f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1234"
+    },
+    {
+      "code_point": "U+2810",
+      "decimal": 10256,
+      "hex": "0x2810",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-5"
+    },
+    {
+      "code_point": "U+2811",
+      "decimal": 10257,
+      "hex": "0x2811",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-15"
+    },
+    {
+      "code_point": "U+2812",
+      "decimal": 10258,
+      "hex": "0x2812",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-25"
+    },
+    {
+      "code_point": "U+2813",
+      "decimal": 10259,
+      "hex": "0x2813",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-125"
+    },
+    {
+      "code_point": "U+2814",
+      "decimal": 10260,
+      "hex": "0x2814",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-35"
+    },
+    {
+      "code_point": "U+2815",
+      "decimal": 10261,
+      "hex": "0x2815",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-135"
+    },
+    {
+      "code_point": "U+2816",
+      "decimal": 10262,
+      "hex": "0x2816",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-235"
+    },
+    {
+      "code_point": "U+2817",
+      "decimal": 10263,
+      "hex": "0x2817",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1235"
+    },
+    {
+      "code_point": "U+2818",
+      "decimal": 10264,
+      "hex": "0x2818",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-45"
+    },
+    {
+      "code_point": "U+2819",
+      "decimal": 10265,
+      "hex": "0x2819",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-145"
+    },
+    {
+      "code_point": "U+281A",
+      "decimal": 10266,
+      "hex": "0x281a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-245"
+    },
+    {
+      "code_point": "U+281B",
+      "decimal": 10267,
+      "hex": "0x281b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1245"
+    },
+    {
+      "code_point": "U+281C",
+      "decimal": 10268,
+      "hex": "0x281c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-345"
+    },
+    {
+      "code_point": "U+281D",
+      "decimal": 10269,
+      "hex": "0x281d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1345"
+    },
+    {
+      "code_point": "U+281E",
+      "decimal": 10270,
+      "hex": "0x281e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2345"
+    },
+    {
+      "code_point": "U+281F",
+      "decimal": 10271,
+      "hex": "0x281f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12345"
+    },
+    {
+      "code_point": "U+2820",
+      "decimal": 10272,
+      "hex": "0x2820",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-6"
+    },
+    {
+      "code_point": "U+2821",
+      "decimal": 10273,
+      "hex": "0x2821",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-16"
+    },
+    {
+      "code_point": "U+2822",
+      "decimal": 10274,
+      "hex": "0x2822",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-26"
+    },
+    {
+      "code_point": "U+2823",
+      "decimal": 10275,
+      "hex": "0x2823",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-126"
+    },
+    {
+      "code_point": "U+2824",
+      "decimal": 10276,
+      "hex": "0x2824",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-36"
+    },
+    {
+      "code_point": "U+2825",
+      "decimal": 10277,
+      "hex": "0x2825",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-136"
+    },
+    {
+      "code_point": "U+2826",
+      "decimal": 10278,
+      "hex": "0x2826",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-236"
+    },
+    {
+      "code_point": "U+2827",
+      "decimal": 10279,
+      "hex": "0x2827",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1236"
+    },
+    {
+      "code_point": "U+2828",
+      "decimal": 10280,
+      "hex": "0x2828",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-46"
+    },
+    {
+      "code_point": "U+2829",
+      "decimal": 10281,
+      "hex": "0x2829",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-146"
+    },
+    {
+      "code_point": "U+282A",
+      "decimal": 10282,
+      "hex": "0x282a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-246"
+    },
+    {
+      "code_point": "U+282B",
+      "decimal": 10283,
+      "hex": "0x282b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1246"
+    },
+    {
+      "code_point": "U+282C",
+      "decimal": 10284,
+      "hex": "0x282c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-346"
+    },
+    {
+      "code_point": "U+282D",
+      "decimal": 10285,
+      "hex": "0x282d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1346"
+    },
+    {
+      "code_point": "U+282E",
+      "decimal": 10286,
+      "hex": "0x282e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2346"
+    },
+    {
+      "code_point": "U+282F",
+      "decimal": 10287,
+      "hex": "0x282f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12346"
+    },
+    {
+      "code_point": "U+2830",
+      "decimal": 10288,
+      "hex": "0x2830",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-56"
+    },
+    {
+      "code_point": "U+2831",
+      "decimal": 10289,
+      "hex": "0x2831",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-156"
+    },
+    {
+      "code_point": "U+2832",
+      "decimal": 10290,
+      "hex": "0x2832",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-256"
+    },
+    {
+      "code_point": "U+2833",
+      "decimal": 10291,
+      "hex": "0x2833",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1256"
+    },
+    {
+      "code_point": "U+2834",
+      "decimal": 10292,
+      "hex": "0x2834",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-356"
+    },
+    {
+      "code_point": "U+2835",
+      "decimal": 10293,
+      "hex": "0x2835",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1356"
+    },
+    {
+      "code_point": "U+2836",
+      "decimal": 10294,
+      "hex": "0x2836",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2356"
+    },
+    {
+      "code_point": "U+2837",
+      "decimal": 10295,
+      "hex": "0x2837",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12356"
+    },
+    {
+      "code_point": "U+2838",
+      "decimal": 10296,
+      "hex": "0x2838",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-456"
+    },
+    {
+      "code_point": "U+2839",
+      "decimal": 10297,
+      "hex": "0x2839",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1456"
+    },
+    {
+      "code_point": "U+283A",
+      "decimal": 10298,
+      "hex": "0x283a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2456"
+    },
+    {
+      "code_point": "U+283B",
+      "decimal": 10299,
+      "hex": "0x283b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12456"
+    },
+    {
+      "code_point": "U+283C",
+      "decimal": 10300,
+      "hex": "0x283c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3456"
+    },
+    {
+      "code_point": "U+283D",
+      "decimal": 10301,
+      "hex": "0x283d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13456"
+    },
+    {
+      "code_point": "U+283E",
+      "decimal": 10302,
+      "hex": "0x283e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23456"
+    },
+    {
+      "code_point": "U+283F",
+      "decimal": 10303,
+      "hex": "0x283f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123456"
+    },
+    {
+      "code_point": "U+2840",
+      "decimal": 10304,
+      "hex": "0x2840",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-7"
+    },
+    {
+      "code_point": "U+2841",
+      "decimal": 10305,
+      "hex": "0x2841",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-17"
+    },
+    {
+      "code_point": "U+2842",
+      "decimal": 10306,
+      "hex": "0x2842",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-27"
+    },
+    {
+      "code_point": "U+2843",
+      "decimal": 10307,
+      "hex": "0x2843",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-127"
+    },
+    {
+      "code_point": "U+2844",
+      "decimal": 10308,
+      "hex": "0x2844",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-37"
+    },
+    {
+      "code_point": "U+2845",
+      "decimal": 10309,
+      "hex": "0x2845",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-137"
+    },
+    {
+      "code_point": "U+2846",
+      "decimal": 10310,
+      "hex": "0x2846",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-237"
+    },
+    {
+      "code_point": "U+2847",
+      "decimal": 10311,
+      "hex": "0x2847",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1237"
+    },
+    {
+      "code_point": "U+2848",
+      "decimal": 10312,
+      "hex": "0x2848",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-47"
+    },
+    {
+      "code_point": "U+2849",
+      "decimal": 10313,
+      "hex": "0x2849",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-147"
+    },
+    {
+      "code_point": "U+284A",
+      "decimal": 10314,
+      "hex": "0x284a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-247"
+    },
+    {
+      "code_point": "U+284B",
+      "decimal": 10315,
+      "hex": "0x284b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1247"
+    },
+    {
+      "code_point": "U+284C",
+      "decimal": 10316,
+      "hex": "0x284c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-347"
+    },
+    {
+      "code_point": "U+284D",
+      "decimal": 10317,
+      "hex": "0x284d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1347"
+    },
+    {
+      "code_point": "U+284E",
+      "decimal": 10318,
+      "hex": "0x284e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2347"
+    },
+    {
+      "code_point": "U+284F",
+      "decimal": 10319,
+      "hex": "0x284f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12347"
+    },
+    {
+      "code_point": "U+2850",
+      "decimal": 10320,
+      "hex": "0x2850",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-57"
+    },
+    {
+      "code_point": "U+2851",
+      "decimal": 10321,
+      "hex": "0x2851",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-157"
+    },
+    {
+      "code_point": "U+2852",
+      "decimal": 10322,
+      "hex": "0x2852",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-257"
+    },
+    {
+      "code_point": "U+2853",
+      "decimal": 10323,
+      "hex": "0x2853",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1257"
+    },
+    {
+      "code_point": "U+2854",
+      "decimal": 10324,
+      "hex": "0x2854",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-357"
+    },
+    {
+      "code_point": "U+2855",
+      "decimal": 10325,
+      "hex": "0x2855",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1357"
+    },
+    {
+      "code_point": "U+2856",
+      "decimal": 10326,
+      "hex": "0x2856",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2357"
+    },
+    {
+      "code_point": "U+2857",
+      "decimal": 10327,
+      "hex": "0x2857",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12357"
+    },
+    {
+      "code_point": "U+2858",
+      "decimal": 10328,
+      "hex": "0x2858",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-457"
+    },
+    {
+      "code_point": "U+2859",
+      "decimal": 10329,
+      "hex": "0x2859",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1457"
+    },
+    {
+      "code_point": "U+285A",
+      "decimal": 10330,
+      "hex": "0x285a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2457"
+    },
+    {
+      "code_point": "U+285B",
+      "decimal": 10331,
+      "hex": "0x285b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12457"
+    },
+    {
+      "code_point": "U+285C",
+      "decimal": 10332,
+      "hex": "0x285c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3457"
+    },
+    {
+      "code_point": "U+285D",
+      "decimal": 10333,
+      "hex": "0x285d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13457"
+    },
+    {
+      "code_point": "U+285E",
+      "decimal": 10334,
+      "hex": "0x285e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23457"
+    },
+    {
+      "code_point": "U+285F",
+      "decimal": 10335,
+      "hex": "0x285f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123457"
+    },
+    {
+      "code_point": "U+2860",
+      "decimal": 10336,
+      "hex": "0x2860",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-67"
+    },
+    {
+      "code_point": "U+2861",
+      "decimal": 10337,
+      "hex": "0x2861",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-167"
+    },
+    {
+      "code_point": "U+2862",
+      "decimal": 10338,
+      "hex": "0x2862",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-267"
+    },
+    {
+      "code_point": "U+2863",
+      "decimal": 10339,
+      "hex": "0x2863",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1267"
+    },
+    {
+      "code_point": "U+2864",
+      "decimal": 10340,
+      "hex": "0x2864",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-367"
+    },
+    {
+      "code_point": "U+2865",
+      "decimal": 10341,
+      "hex": "0x2865",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1367"
+    },
+    {
+      "code_point": "U+2866",
+      "decimal": 10342,
+      "hex": "0x2866",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2367"
+    },
+    {
+      "code_point": "U+2867",
+      "decimal": 10343,
+      "hex": "0x2867",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12367"
+    },
+    {
+      "code_point": "U+2868",
+      "decimal": 10344,
+      "hex": "0x2868",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-467"
+    },
+    {
+      "code_point": "U+2869",
+      "decimal": 10345,
+      "hex": "0x2869",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1467"
+    },
+    {
+      "code_point": "U+286A",
+      "decimal": 10346,
+      "hex": "0x286a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2467"
+    },
+    {
+      "code_point": "U+286B",
+      "decimal": 10347,
+      "hex": "0x286b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12467"
+    },
+    {
+      "code_point": "U+286C",
+      "decimal": 10348,
+      "hex": "0x286c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3467"
+    },
+    {
+      "code_point": "U+286D",
+      "decimal": 10349,
+      "hex": "0x286d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13467"
+    },
+    {
+      "code_point": "U+286E",
+      "decimal": 10350,
+      "hex": "0x286e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23467"
+    },
+    {
+      "code_point": "U+286F",
+      "decimal": 10351,
+      "hex": "0x286f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123467"
+    },
+    {
+      "code_point": "U+2870",
+      "decimal": 10352,
+      "hex": "0x2870",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-567"
+    },
+    {
+      "code_point": "U+2871",
+      "decimal": 10353,
+      "hex": "0x2871",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1567"
+    },
+    {
+      "code_point": "U+2872",
+      "decimal": 10354,
+      "hex": "0x2872",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2567"
+    },
+    {
+      "code_point": "U+2873",
+      "decimal": 10355,
+      "hex": "0x2873",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12567"
+    },
+    {
+      "code_point": "U+2874",
+      "decimal": 10356,
+      "hex": "0x2874",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3567"
+    },
+    {
+      "code_point": "U+2875",
+      "decimal": 10357,
+      "hex": "0x2875",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13567"
+    },
+    {
+      "code_point": "U+2876",
+      "decimal": 10358,
+      "hex": "0x2876",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23567"
+    },
+    {
+      "code_point": "U+2877",
+      "decimal": 10359,
+      "hex": "0x2877",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123567"
+    },
+    {
+      "code_point": "U+2878",
+      "decimal": 10360,
+      "hex": "0x2878",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-4567"
+    },
+    {
+      "code_point": "U+2879",
+      "decimal": 10361,
+      "hex": "0x2879",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-14567"
+    },
+    {
+      "code_point": "U+287A",
+      "decimal": 10362,
+      "hex": "0x287a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-24567"
+    },
+    {
+      "code_point": "U+287B",
+      "decimal": 10363,
+      "hex": "0x287b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-124567"
+    },
+    {
+      "code_point": "U+287C",
+      "decimal": 10364,
+      "hex": "0x287c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-34567"
+    },
+    {
+      "code_point": "U+287D",
+      "decimal": 10365,
+      "hex": "0x287d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-134567"
+    },
+    {
+      "code_point": "U+287E",
+      "decimal": 10366,
+      "hex": "0x287e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-234567"
+    },
+    {
+      "code_point": "U+287F",
+      "decimal": 10367,
+      "hex": "0x287f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1234567"
+    },
+    {
+      "code_point": "U+2880",
+      "decimal": 10368,
+      "hex": "0x2880",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-8"
+    },
+    {
+      "code_point": "U+2881",
+      "decimal": 10369,
+      "hex": "0x2881",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-18"
+    },
+    {
+      "code_point": "U+2882",
+      "decimal": 10370,
+      "hex": "0x2882",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-28"
+    },
+    {
+      "code_point": "U+2883",
+      "decimal": 10371,
+      "hex": "0x2883",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-128"
+    },
+    {
+      "code_point": "U+2884",
+      "decimal": 10372,
+      "hex": "0x2884",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-38"
+    },
+    {
+      "code_point": "U+2885",
+      "decimal": 10373,
+      "hex": "0x2885",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-138"
+    },
+    {
+      "code_point": "U+2886",
+      "decimal": 10374,
+      "hex": "0x2886",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-238"
+    },
+    {
+      "code_point": "U+2887",
+      "decimal": 10375,
+      "hex": "0x2887",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1238"
+    },
+    {
+      "code_point": "U+2888",
+      "decimal": 10376,
+      "hex": "0x2888",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-48"
+    },
+    {
+      "code_point": "U+2889",
+      "decimal": 10377,
+      "hex": "0x2889",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-148"
+    },
+    {
+      "code_point": "U+288A",
+      "decimal": 10378,
+      "hex": "0x288a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-248"
+    },
+    {
+      "code_point": "U+288B",
+      "decimal": 10379,
+      "hex": "0x288b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1248"
+    },
+    {
+      "code_point": "U+288C",
+      "decimal": 10380,
+      "hex": "0x288c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-348"
+    },
+    {
+      "code_point": "U+288D",
+      "decimal": 10381,
+      "hex": "0x288d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1348"
+    },
+    {
+      "code_point": "U+288E",
+      "decimal": 10382,
+      "hex": "0x288e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2348"
+    },
+    {
+      "code_point": "U+288F",
+      "decimal": 10383,
+      "hex": "0x288f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12348"
+    },
+    {
+      "code_point": "U+2890",
+      "decimal": 10384,
+      "hex": "0x2890",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-58"
+    },
+    {
+      "code_point": "U+2891",
+      "decimal": 10385,
+      "hex": "0x2891",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-158"
+    },
+    {
+      "code_point": "U+2892",
+      "decimal": 10386,
+      "hex": "0x2892",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-258"
+    },
+    {
+      "code_point": "U+2893",
+      "decimal": 10387,
+      "hex": "0x2893",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1258"
+    },
+    {
+      "code_point": "U+2894",
+      "decimal": 10388,
+      "hex": "0x2894",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-358"
+    },
+    {
+      "code_point": "U+2895",
+      "decimal": 10389,
+      "hex": "0x2895",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1358"
+    },
+    {
+      "code_point": "U+2896",
+      "decimal": 10390,
+      "hex": "0x2896",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2358"
+    },
+    {
+      "code_point": "U+2897",
+      "decimal": 10391,
+      "hex": "0x2897",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12358"
+    },
+    {
+      "code_point": "U+2898",
+      "decimal": 10392,
+      "hex": "0x2898",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-458"
+    },
+    {
+      "code_point": "U+2899",
+      "decimal": 10393,
+      "hex": "0x2899",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1458"
+    },
+    {
+      "code_point": "U+289A",
+      "decimal": 10394,
+      "hex": "0x289a",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2458"
+    },
+    {
+      "code_point": "U+289B",
+      "decimal": 10395,
+      "hex": "0x289b",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12458"
+    },
+    {
+      "code_point": "U+289C",
+      "decimal": 10396,
+      "hex": "0x289c",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3458"
+    },
+    {
+      "code_point": "U+289D",
+      "decimal": 10397,
+      "hex": "0x289d",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13458"
+    },
+    {
+      "code_point": "U+289E",
+      "decimal": 10398,
+      "hex": "0x289e",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23458"
+    },
+    {
+      "code_point": "U+289F",
+      "decimal": 10399,
+      "hex": "0x289f",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123458"
+    },
+    {
+      "code_point": "U+28A0",
+      "decimal": 10400,
+      "hex": "0x28a0",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-68"
+    },
+    {
+      "code_point": "U+28A1",
+      "decimal": 10401,
+      "hex": "0x28a1",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-168"
+    },
+    {
+      "code_point": "U+28A2",
+      "decimal": 10402,
+      "hex": "0x28a2",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-268"
+    },
+    {
+      "code_point": "U+28A3",
+      "decimal": 10403,
+      "hex": "0x28a3",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1268"
+    },
+    {
+      "code_point": "U+28A4",
+      "decimal": 10404,
+      "hex": "0x28a4",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-368"
+    },
+    {
+      "code_point": "U+28A5",
+      "decimal": 10405,
+      "hex": "0x28a5",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1368"
+    },
+    {
+      "code_point": "U+28A6",
+      "decimal": 10406,
+      "hex": "0x28a6",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2368"
+    },
+    {
+      "code_point": "U+28A7",
+      "decimal": 10407,
+      "hex": "0x28a7",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12368"
+    },
+    {
+      "code_point": "U+28A8",
+      "decimal": 10408,
+      "hex": "0x28a8",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-468"
+    },
+    {
+      "code_point": "U+28A9",
+      "decimal": 10409,
+      "hex": "0x28a9",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1468"
+    },
+    {
+      "code_point": "U+28AA",
+      "decimal": 10410,
+      "hex": "0x28aa",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2468"
+    },
+    {
+      "code_point": "U+28AB",
+      "decimal": 10411,
+      "hex": "0x28ab",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12468"
+    },
+    {
+      "code_point": "U+28AC",
+      "decimal": 10412,
+      "hex": "0x28ac",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3468"
+    },
+    {
+      "code_point": "U+28AD",
+      "decimal": 10413,
+      "hex": "0x28ad",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13468"
+    },
+    {
+      "code_point": "U+28AE",
+      "decimal": 10414,
+      "hex": "0x28ae",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23468"
+    },
+    {
+      "code_point": "U+28AF",
+      "decimal": 10415,
+      "hex": "0x28af",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123468"
+    },
+    {
+      "code_point": "U+28B0",
+      "decimal": 10416,
+      "hex": "0x28b0",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-568"
+    },
+    {
+      "code_point": "U+28B1",
+      "decimal": 10417,
+      "hex": "0x28b1",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1568"
+    },
+    {
+      "code_point": "U+28B2",
+      "decimal": 10418,
+      "hex": "0x28b2",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2568"
+    },
+    {
+      "code_point": "U+28B3",
+      "decimal": 10419,
+      "hex": "0x28b3",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12568"
+    },
+    {
+      "code_point": "U+28B4",
+      "decimal": 10420,
+      "hex": "0x28b4",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3568"
+    },
+    {
+      "code_point": "U+28B5",
+      "decimal": 10421,
+      "hex": "0x28b5",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13568"
+    },
+    {
+      "code_point": "U+28B6",
+      "decimal": 10422,
+      "hex": "0x28b6",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23568"
+    },
+    {
+      "code_point": "U+28B7",
+      "decimal": 10423,
+      "hex": "0x28b7",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123568"
+    },
+    {
+      "code_point": "U+28B8",
+      "decimal": 10424,
+      "hex": "0x28b8",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-4568"
+    },
+    {
+      "code_point": "U+28B9",
+      "decimal": 10425,
+      "hex": "0x28b9",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-14568"
+    },
+    {
+      "code_point": "U+28BA",
+      "decimal": 10426,
+      "hex": "0x28ba",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-24568"
+    },
+    {
+      "code_point": "U+28BB",
+      "decimal": 10427,
+      "hex": "0x28bb",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-124568"
+    },
+    {
+      "code_point": "U+28BC",
+      "decimal": 10428,
+      "hex": "0x28bc",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-34568"
+    },
+    {
+      "code_point": "U+28BD",
+      "decimal": 10429,
+      "hex": "0x28bd",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-134568"
+    },
+    {
+      "code_point": "U+28BE",
+      "decimal": 10430,
+      "hex": "0x28be",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-234568"
+    },
+    {
+      "code_point": "U+28BF",
+      "decimal": 10431,
+      "hex": "0x28bf",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1234568"
+    },
+    {
+      "code_point": "U+28C0",
+      "decimal": 10432,
+      "hex": "0x28c0",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-78"
+    },
+    {
+      "code_point": "U+28C1",
+      "decimal": 10433,
+      "hex": "0x28c1",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-178"
+    },
+    {
+      "code_point": "U+28C2",
+      "decimal": 10434,
+      "hex": "0x28c2",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-278"
+    },
+    {
+      "code_point": "U+28C3",
+      "decimal": 10435,
+      "hex": "0x28c3",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1278"
+    },
+    {
+      "code_point": "U+28C4",
+      "decimal": 10436,
+      "hex": "0x28c4",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-378"
+    },
+    {
+      "code_point": "U+28C5",
+      "decimal": 10437,
+      "hex": "0x28c5",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1378"
+    },
+    {
+      "code_point": "U+28C6",
+      "decimal": 10438,
+      "hex": "0x28c6",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2378"
+    },
+    {
+      "code_point": "U+28C7",
+      "decimal": 10439,
+      "hex": "0x28c7",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12378"
+    },
+    {
+      "code_point": "U+28C8",
+      "decimal": 10440,
+      "hex": "0x28c8",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-478"
+    },
+    {
+      "code_point": "U+28C9",
+      "decimal": 10441,
+      "hex": "0x28c9",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1478"
+    },
+    {
+      "code_point": "U+28CA",
+      "decimal": 10442,
+      "hex": "0x28ca",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2478"
+    },
+    {
+      "code_point": "U+28CB",
+      "decimal": 10443,
+      "hex": "0x28cb",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12478"
+    },
+    {
+      "code_point": "U+28CC",
+      "decimal": 10444,
+      "hex": "0x28cc",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3478"
+    },
+    {
+      "code_point": "U+28CD",
+      "decimal": 10445,
+      "hex": "0x28cd",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13478"
+    },
+    {
+      "code_point": "U+28CE",
+      "decimal": 10446,
+      "hex": "0x28ce",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23478"
+    },
+    {
+      "code_point": "U+28CF",
+      "decimal": 10447,
+      "hex": "0x28cf",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123478"
+    },
+    {
+      "code_point": "U+28D0",
+      "decimal": 10448,
+      "hex": "0x28d0",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-578"
+    },
+    {
+      "code_point": "U+28D1",
+      "decimal": 10449,
+      "hex": "0x28d1",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1578"
+    },
+    {
+      "code_point": "U+28D2",
+      "decimal": 10450,
+      "hex": "0x28d2",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2578"
+    },
+    {
+      "code_point": "U+28D3",
+      "decimal": 10451,
+      "hex": "0x28d3",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12578"
+    },
+    {
+      "code_point": "U+28D4",
+      "decimal": 10452,
+      "hex": "0x28d4",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3578"
+    },
+    {
+      "code_point": "U+28D5",
+      "decimal": 10453,
+      "hex": "0x28d5",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13578"
+    },
+    {
+      "code_point": "U+28D6",
+      "decimal": 10454,
+      "hex": "0x28d6",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23578"
+    },
+    {
+      "code_point": "U+28D7",
+      "decimal": 10455,
+      "hex": "0x28d7",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123578"
+    },
+    {
+      "code_point": "U+28D8",
+      "decimal": 10456,
+      "hex": "0x28d8",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-4578"
+    },
+    {
+      "code_point": "U+28D9",
+      "decimal": 10457,
+      "hex": "0x28d9",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-14578"
+    },
+    {
+      "code_point": "U+28DA",
+      "decimal": 10458,
+      "hex": "0x28da",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-24578"
+    },
+    {
+      "code_point": "U+28DB",
+      "decimal": 10459,
+      "hex": "0x28db",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-124578"
+    },
+    {
+      "code_point": "U+28DC",
+      "decimal": 10460,
+      "hex": "0x28dc",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-34578"
+    },
+    {
+      "code_point": "U+28DD",
+      "decimal": 10461,
+      "hex": "0x28dd",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-134578"
+    },
+    {
+      "code_point": "U+28DE",
+      "decimal": 10462,
+      "hex": "0x28de",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-234578"
+    },
+    {
+      "code_point": "U+28DF",
+      "decimal": 10463,
+      "hex": "0x28df",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1234578"
+    },
+    {
+      "code_point": "U+28E0",
+      "decimal": 10464,
+      "hex": "0x28e0",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-678"
+    },
+    {
+      "code_point": "U+28E1",
+      "decimal": 10465,
+      "hex": "0x28e1",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1678"
+    },
+    {
+      "code_point": "U+28E2",
+      "decimal": 10466,
+      "hex": "0x28e2",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2678"
+    },
+    {
+      "code_point": "U+28E3",
+      "decimal": 10467,
+      "hex": "0x28e3",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12678"
+    },
+    {
+      "code_point": "U+28E4",
+      "decimal": 10468,
+      "hex": "0x28e4",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-3678"
+    },
+    {
+      "code_point": "U+28E5",
+      "decimal": 10469,
+      "hex": "0x28e5",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-13678"
+    },
+    {
+      "code_point": "U+28E6",
+      "decimal": 10470,
+      "hex": "0x28e6",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-23678"
+    },
+    {
+      "code_point": "U+28E7",
+      "decimal": 10471,
+      "hex": "0x28e7",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-123678"
+    },
+    {
+      "code_point": "U+28E8",
+      "decimal": 10472,
+      "hex": "0x28e8",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-4678"
+    },
+    {
+      "code_point": "U+28E9",
+      "decimal": 10473,
+      "hex": "0x28e9",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-14678"
+    },
+    {
+      "code_point": "U+28EA",
+      "decimal": 10474,
+      "hex": "0x28ea",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-24678"
+    },
+    {
+      "code_point": "U+28EB",
+      "decimal": 10475,
+      "hex": "0x28eb",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-124678"
+    },
+    {
+      "code_point": "U+28EC",
+      "decimal": 10476,
+      "hex": "0x28ec",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-34678"
+    },
+    {
+      "code_point": "U+28ED",
+      "decimal": 10477,
+      "hex": "0x28ed",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-134678"
+    },
+    {
+      "code_point": "U+28EE",
+      "decimal": 10478,
+      "hex": "0x28ee",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-234678"
+    },
+    {
+      "code_point": "U+28EF",
+      "decimal": 10479,
+      "hex": "0x28ef",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1234678"
+    },
+    {
+      "code_point": "U+28F0",
+      "decimal": 10480,
+      "hex": "0x28f0",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-5678"
+    },
+    {
+      "code_point": "U+28F1",
+      "decimal": 10481,
+      "hex": "0x28f1",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-15678"
+    },
+    {
+      "code_point": "U+28F2",
+      "decimal": 10482,
+      "hex": "0x28f2",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-25678"
+    },
+    {
+      "code_point": "U+28F3",
+      "decimal": 10483,
+      "hex": "0x28f3",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-125678"
+    },
+    {
+      "code_point": "U+28F4",
+      "decimal": 10484,
+      "hex": "0x28f4",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-35678"
+    },
+    {
+      "code_point": "U+28F5",
+      "decimal": 10485,
+      "hex": "0x28f5",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-135678"
+    },
+    {
+      "code_point": "U+28F6",
+      "decimal": 10486,
+      "hex": "0x28f6",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-235678"
+    },
+    {
+      "code_point": "U+28F7",
+      "decimal": 10487,
+      "hex": "0x28f7",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1235678"
+    },
+    {
+      "code_point": "U+28F8",
+      "decimal": 10488,
+      "hex": "0x28f8",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-45678"
+    },
+    {
+      "code_point": "U+28F9",
+      "decimal": 10489,
+      "hex": "0x28f9",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-145678"
+    },
+    {
+      "code_point": "U+28FA",
+      "decimal": 10490,
+      "hex": "0x28fa",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-245678"
+    },
+    {
+      "code_point": "U+28FB",
+      "decimal": 10491,
+      "hex": "0x28fb",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1245678"
+    },
+    {
+      "code_point": "U+28FC",
+      "decimal": 10492,
+      "hex": "0x28fc",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-345678"
+    },
+    {
+      "code_point": "U+28FD",
+      "decimal": 10493,
+      "hex": "0x28fd",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-1345678"
+    },
+    {
+      "code_point": "U+28FE",
+      "decimal": 10494,
+      "hex": "0x28fe",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-2345678"
+    },
+    {
+      "code_point": "U+28FF",
+      "decimal": 10495,
+      "hex": "0x28ff",
+      "category": "So",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BRAILLE PATTERN DOTS-12345678"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "block": "box_drawing",
+  "catalog": "archive-057",
+  "entries": [
+    {
+      "category": "So",
+      "codepoint": "U+2500",
+      "name": "BOX DRAWINGS LIGHT HORIZONTAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2501",
+      "name": "BOX DRAWINGS HEAVY HORIZONTAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2502",
+      "name": "BOX DRAWINGS LIGHT VERTICAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2503",
+      "name": "BOX DRAWINGS HEAVY VERTICAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2504",
+      "name": "BOX DRAWINGS LIGHT TRIPLE DASH HORIZONTAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2505",
+      "name": "BOX DRAWINGS HEAVY TRIPLE DASH HORIZONTAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2506",
+      "name": "BOX DRAWINGS LIGHT TRIPLE DASH VERTICAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2507",
+      "name": "BOX DRAWINGS HEAVY TRIPLE DASH VERTICAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2508",
+      "name": "BOX DRAWINGS LIGHT QUADRUPLE DASH HORIZONTAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2509",
+      "name": "BOX DRAWINGS HEAVY QUADRUPLE DASH HORIZONTAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+250A",
+      "name": "BOX DRAWINGS LIGHT QUADRUPLE DASH VERTICAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+250B",
+      "name": "BOX DRAWINGS HEAVY QUADRUPLE DASH VERTICAL"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+250C",
+      "name": "BOX DRAWINGS LIGHT DOWN AND RIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+250D",
+      "name": "BOX DRAWINGS DOWN LIGHT AND RIGHT HEAVY"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+250E",
+      "name": "BOX DRAWINGS DOWN HEAVY AND RIGHT LIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+250F",
+      "name": "BOX DRAWINGS HEAVY DOWN AND RIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2510",
+      "name": "BOX DRAWINGS LIGHT DOWN AND LEFT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2511",
+      "name": "BOX DRAWINGS DOWN LIGHT AND LEFT HEAVY"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2512",
+      "name": "BOX DRAWINGS DOWN HEAVY AND LEFT LIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2513",
+      "name": "BOX DRAWINGS HEAVY DOWN AND LEFT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2514",
+      "name": "BOX DRAWINGS LIGHT UP AND RIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2515",
+      "name": "BOX DRAWINGS UP LIGHT AND RIGHT HEAVY"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2516",
+      "name": "BOX DRAWINGS UP HEAVY AND RIGHT LIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2517",
+      "name": "BOX DRAWINGS HEAVY UP AND RIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2518",
+      "name": "BOX DRAWINGS LIGHT UP AND LEFT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2519",
+      "name": "BOX DRAWINGS UP LIGHT AND LEFT HEAVY"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+251A",
+      "name": "BOX DRAWINGS UP HEAVY AND LEFT LIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+251B",
+      "name": "BOX DRAWINGS HEAVY UP AND LEFT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+251C",
+      "name": "BOX DRAWINGS LIGHT VERTICAL AND RIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+251D",
+      "name": "BOX DRAWINGS VERTICAL LIGHT AND RIGHT HEAVY"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+251E",
+      "name": "BOX DRAWINGS UP HEAVY AND RIGHT DOWN LIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+251F",
+      "name": "BOX DRAWINGS DOWN HEAVY AND RIGHT UP LIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2520",
+      "name": "BOX DRAWINGS VERTICAL HEAVY AND RIGHT LIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2521",
+      "name": "BOX DRAWINGS DOWN LIGHT AND RIGHT UP HEAVY"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2522",
+      "name": "BOX DRAWINGS UP LIGHT AND RIGHT DOWN HEAVY"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2523",
+      "name": "BOX DRAWINGS HEAVY VERTICAL AND RIGHT"
+    },
+    {
+      "category": "So",
+      "codepoint": "U+2524",
+      "name": "BOX DRAWINGS LIGHT VERTICAL AND LEFT"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general"
+}

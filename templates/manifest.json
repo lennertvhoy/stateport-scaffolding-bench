@@ -1,0 +1,931 @@
+{
+  "schema_version": 1,
+  "source_repository": "ProjectState_Template",
+  "token_estimator": "round(chars / 4)",
+  "rule_line_definition": "non-empty lines across all .md, .yaml, and .yml files in the instantiated template",
+  "eras": [
+    {
+      "era": "H0_bare",
+      "label": "Bare repository control (no ProjectState scaffolding)",
+      "commit_sha": null,
+      "commit_short": null,
+      "commit_date": null,
+      "profile": null,
+      "init_command": null,
+      "sanitization_notes": [],
+      "model_attribution": {
+        "status": "not_applicable",
+        "verified_text": "Control condition with zero scaffolding files.",
+        "evidence_source": "benchmark design (empty directory)"
+      },
+      "file_count": 0,
+      "total_bytes": 0,
+      "total_chars": 0,
+      "md_yaml_bytes": 0,
+      "md_yaml_chars": 0,
+      "rule_line_count": 0,
+      "agents_md_lines": 0,
+      "agents_md_bytes": 0,
+      "approx_tokens": 0,
+      "approx_tokens_md_yaml": 0,
+      "files": []
+    },
+    {
+      "era": "H1_v1",
+      "label": "ProjectState v1 initial truth-first template",
+      "commit_sha": "f6677e24339bc19406611db43d1cc4aa605c18b1",
+      "commit_short": "f6677e2433",
+      "commit_date": "2026-03-18",
+      "profile": "default",
+      "init_command": "python3 scripts/init_template.py --name bench-target --target <target> --overwrite",
+      "sanitization_notes": [
+        "Replaced temporary build path with '.' in PROJECT_STATE.yaml"
+      ],
+      "model_attribution": {
+        "status": "unrecorded",
+        "verified_text": "No LLM model trailer or model name is recorded in git commit f6677e2433 or WORKLOG.md (authored by lennertvhoy).",
+        "evidence_source": "git show f6677e2433; WORKLOG.md at f6677e2433"
+      },
+      "file_count": 11,
+      "total_bytes": 3274,
+      "total_chars": 3274,
+      "md_yaml_bytes": 3222,
+      "md_yaml_chars": 3222,
+      "rule_line_count": 109,
+      "agents_md_lines": 13,
+      "agents_md_bytes": 431,
+      "approx_tokens": 818,
+      "approx_tokens_md_yaml": 806,
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 431
+        },
+        {
+          "path": "BACKLOG.md",
+          "bytes": 186
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 52
+        },
+        {
+          "path": "NEXT_ACTIONS.md",
+          "bytes": 207
+        },
+        {
+          "path": "PROJECT_ADAPTER.yaml",
+          "bytes": 267
+        },
+        {
+          "path": "PROJECT_DNA.yaml",
+          "bytes": 493
+        },
+        {
+          "path": "PROJECT_STATE.yaml",
+          "bytes": 878
+        },
+        {
+          "path": "STATUS.md",
+          "bytes": 403
+        },
+        {
+          "path": "WORKLOG.md",
+          "bytes": 64
+        },
+        {
+          "path": "docs/BOOTSTRAP_QUALITY.md",
+          "bytes": 200
+        },
+        {
+          "path": "docs/EVIDENCE_LOG.md",
+          "bytes": 93
+        }
+      ]
+    },
+    {
+      "era": "H2_v5",
+      "label": "ProjectState v5 peak scaffolding (team profile)",
+      "commit_sha": "933063c0183a2f4902ac5fb5bb40376f4fde291a",
+      "commit_short": "933063c018",
+      "commit_date": "2026-08-29",
+      "profile": "team",
+      "init_command": "python3 scripts/init_template.py new --name bench-target --target <target> --profile team --no-init-git",
+      "sanitization_notes": [],
+      "model_attribution": {
+        "status": "harness_only",
+        "verified_text": "No specific LLM model name is recorded in git trailers for 933063c018. PROJECT_STATE.yaml records updated_by 'agent-opencode_...' (OpenCode harness), and prior v5 commits in f6677e2433..933063c018 list Co-authored-by trailers for 'ProjectState agent-iso01..03' and 'Hermes Agent'.",
+        "evidence_source": "git log f6677e2433..933063c018; PROJECT_STATE.yaml at 933063c018"
+      },
+      "file_count": 89,
+      "total_bytes": 1076606,
+      "total_chars": 1076302,
+      "md_yaml_bytes": 99849,
+      "md_yaml_chars": 99819,
+      "rule_line_count": 2046,
+      "agents_md_lines": 68,
+      "agents_md_bytes": 4121,
+      "approx_tokens": 269076,
+      "approx_tokens_md_yaml": 24955,
+      "files": [
+        {
+          "path": ".github/workflows/projectstate-validate.yml",
+          "bytes": 1572
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 568
+        },
+        {
+          "path": "AGENTS.md",
+          "bytes": 4121
+        },
+        {
+          "path": "ANTI_BRITTLENESS_GUARD.md",
+          "bytes": 2126
+        },
+        {
+          "path": "BACKLOG.md",
+          "bytes": 1072
+        },
+        {
+          "path": "EFFICIENCY_BUDGET.yaml",
+          "bytes": 7090
+        },
+        {
+          "path": "FAILURE_TAXONOMY.md",
+          "bytes": 2363
+        },
+        {
+          "path": "INCIDENT_RESPONSE.md",
+          "bytes": 2240
+        },
+        {
+          "path": "NEXT_ACTIONS.md",
+          "bytes": 404
+        },
+        {
+          "path": "PROJECTSTATE_ASSETS.json",
+          "bytes": 56832
+        },
+        {
+          "path": "PROJECT_ADAPTER.yaml",
+          "bytes": 1096
+        },
+        {
+          "path": "PROJECT_DNA.yaml",
+          "bytes": 1976
+        },
+        {
+          "path": "PROJECT_STATE.yaml",
+          "bytes": 3116
+        },
+        {
+          "path": "QUALITY_FIREWALL.md",
+          "bytes": 4774
+        },
+        {
+          "path": "README.md",
+          "bytes": 1990
+        },
+        {
+          "path": "STATUS.md",
+          "bytes": 1331
+        },
+        {
+          "path": "VERSION",
+          "bytes": 25
+        },
+        {
+          "path": "WORKLOG.md",
+          "bytes": 166
+        },
+        {
+          "path": "commands/projectstate-improve.md",
+          "bytes": 3616
+        },
+        {
+          "path": "docs/ACCEPTANCE_FREEZES.md",
+          "bytes": 1090
+        },
+        {
+          "path": "docs/BOOTSTRAP_INVENTORY.yaml",
+          "bytes": 1187
+        },
+        {
+          "path": "docs/BROWSER_VERIFICATION.md",
+          "bytes": 5254
+        },
+        {
+          "path": "docs/EVIDENCE_LOG.md",
+          "bytes": 1143
+        },
+        {
+          "path": "docs/UPGRADING.md",
+          "bytes": 6205
+        },
+        {
+          "path": "docs/adr/0000-adr-template.md",
+          "bytes": 427
+        },
+        {
+          "path": "docs/adr/README.md",
+          "bytes": 721
+        },
+        {
+          "path": "docs/evidence/.gitkeep",
+          "bytes": 0
+        },
+        {
+          "path": "docs/failure_scans/TEMPLATE.md",
+          "bytes": 769
+        },
+        {
+          "path": "docs/incidents/README.md",
+          "bytes": 549
+        },
+        {
+          "path": "docs/quality_gates/ANTI_BRITTLENESS_GATE.md",
+          "bytes": 1489
+        },
+        {
+          "path": "docs/quality_gates/README.md",
+          "bytes": 1621
+        },
+        {
+          "path": "profiles/catalog.json",
+          "bytes": 8828
+        },
+        {
+          "path": "prompts/ACCEPTANCE_FREEZE_TEMPLATE.md",
+          "bytes": 902
+        },
+        {
+          "path": "prompts/CODING_AGENT_STARTUP_PROMPT.md",
+          "bytes": 1222
+        },
+        {
+          "path": "prompts/CTO_REVIEW_CHECKLIST.md",
+          "bytes": 2120
+        },
+        {
+          "path": "prompts/CTO_SESSION_PROMPT.md",
+          "bytes": 5761
+        },
+        {
+          "path": "prompts/EVIDENCE_README_TEMPLATE.md",
+          "bytes": 4162
+        },
+        {
+          "path": "prompts/FINAL_HANDOFF_TEMPLATE.md",
+          "bytes": 6280
+        },
+        {
+          "path": "prompts/RUNTIME_IDENTITY_CHECKLIST.md",
+          "bytes": 1225
+        },
+        {
+          "path": "prompts/SCHEMA_OWNERSHIP_TEMPLATE.md",
+          "bytes": 2275
+        },
+        {
+          "path": "prompts/SLICE_CONTRACT_TEMPLATE.md",
+          "bytes": 4278
+        },
+        {
+          "path": "prompts/SUBAGENT_REVIEW_TEMPLATE.md",
+          "bytes": 690
+        },
+        {
+          "path": "prompts/TOOL_MODEL_ROUTING_GUIDE.md",
+          "bytes": 3982
+        },
+        {
+          "path": "schemas/bootstrap_answers.schema.json",
+          "bytes": 3343
+        },
+        {
+          "path": "schemas/browser_verification.schema.json",
+          "bytes": 4443
+        },
+        {
+          "path": "schemas/evidence_manifest.schema.json",
+          "bytes": 4987
+        },
+        {
+          "path": "schemas/evidence_readme_contract.json",
+          "bytes": 698
+        },
+        {
+          "path": "schemas/final_handoff_contract.json",
+          "bytes": 1112
+        },
+        {
+          "path": "schemas/finish_slice_handoff.schema.json",
+          "bytes": 7253
+        },
+        {
+          "path": "schemas/git_safety_report.schema.json",
+          "bytes": 17328
+        },
+        {
+          "path": "schemas/isolation_release.schema.json",
+          "bytes": 2866
+        },
+        {
+          "path": "schemas/profile_catalog.schema.json",
+          "bytes": 4677
+        },
+        {
+          "path": "schemas/project_adapter.schema.json",
+          "bytes": 2778
+        },
+        {
+          "path": "schemas/project_dna.schema.json",
+          "bytes": 1873
+        },
+        {
+          "path": "schemas/project_state.schema.json",
+          "bytes": 14204
+        },
+        {
+          "path": "schemas/projectstate_assets.schema.json",
+          "bytes": 6719
+        },
+        {
+          "path": "schemas/runtime_identity.schema.json",
+          "bytes": 5069
+        },
+        {
+          "path": "schemas/runtime_identity_v2.schema.json",
+          "bytes": 6302
+        },
+        {
+          "path": "scripts/AGENTS.md",
+          "bytes": 1859
+        },
+        {
+          "path": "scripts/check_state_docs.py",
+          "bytes": 52783
+        },
+        {
+          "path": "scripts/projectstate_agent_worktree.py",
+          "bytes": 64071
+        },
+        {
+          "path": "scripts/projectstate_audit.py",
+          "bytes": 55418
+        },
+        {
+          "path": "scripts/projectstate_bootstrap_apply.py",
+          "bytes": 11919
+        },
+        {
+          "path": "scripts/projectstate_brittleness_check.py",
+          "bytes": 12242
+        },
+        {
+          "path": "scripts/projectstate_browser_verify.py",
+          "bytes": 14309
+        },
+        {
+          "path": "scripts/projectstate_closure_check.py",
+          "bytes": 16749
+        },
+        {
+          "path": "scripts/projectstate_contracts.py",
+          "bytes": 22601
+        },
+        {
+          "path": "scripts/projectstate_doctor.py",
+          "bytes": 14160
+        },
+        {
+          "path": "scripts/projectstate_efficiency_check.py",
+          "bytes": 32447
+        },
+        {
+          "path": "scripts/projectstate_evidence_pack.py",
+          "bytes": 31434
+        },
+        {
+          "path": "scripts/projectstate_evidence_type_check.py",
+          "bytes": 10215
+        },
+        {
+          "path": "scripts/projectstate_finish_slice.py",
+          "bytes": 65010
+        },
+        {
+          "path": "scripts/projectstate_generated_controls.py",
+          "bytes": 9194
+        },
+        {
+          "path": "scripts/projectstate_git_safety_check.py",
+          "bytes": 57778
+        },
+        {
+          "path": "scripts/projectstate_git_safety_session.py",
+          "bytes": 18213
+        },
+        {
+          "path": "scripts/projectstate_handoff.py",
+          "bytes": 20981
+        },
+        {
+          "path": "scripts/projectstate_instruction_lint.py",
+          "bytes": 15944
+        },
+        {
+          "path": "scripts/projectstate_post_merge_verify.py",
+          "bytes": 34545
+        },
+        {
+          "path": "scripts/projectstate_quality_gate.py",
+          "bytes": 28893
+        },
+        {
+          "path": "scripts/projectstate_remote_closure_finalizer.py",
+          "bytes": 53381
+        },
+        {
+          "path": "scripts/projectstate_remote_truth_check.py",
+          "bytes": 8870
+        },
+        {
+          "path": "scripts/projectstate_runtime_proof.py",
+          "bytes": 20936
+        },
+        {
+          "path": "scripts/projectstate_runtime_truth_check.py",
+          "bytes": 19327
+        },
+        {
+          "path": "scripts/projectstate_upgrade.py",
+          "bytes": 56971
+        },
+        {
+          "path": "scripts/projectstate_validate_schema.py",
+          "bytes": 39759
+        },
+        {
+          "path": "scripts/projectstate_version_check.py",
+          "bytes": 6217
+        },
+        {
+          "path": "scripts/projectstate_workspace_inventory.py",
+          "bytes": 14318
+        },
+        {
+          "path": "scripts/projectstate_worktree_guard.py",
+          "bytes": 18167
+        },
+        {
+          "path": "skills/improve/SKILL.md",
+          "bytes": 5585
+        }
+      ]
+    },
+    {
+      "era": "H3_v65",
+      "label": "ProjectState v6.5.1 simplified core profile",
+      "commit_sha": "27e009d6f73f3cf6c2bff31787fb77ea14396438",
+      "commit_short": "27e009d6f7",
+      "commit_date": "2026-12-13",
+      "profile": "core",
+      "init_command": "python3 scripts/init_template.py new --name bench-target --target <target> --profile core --no-init-git",
+      "sanitization_notes": [],
+      "model_attribution": {
+        "status": "recorded_in_era_trailers_and_evidence",
+        "verified_text": "Release commit 27e009d6f7 has no Co-Authored-By trailer itself (authored by Lennert Van Hoyweghen). Preceding v6.5.0 commits (e.g. c11c74b, 7cc8e93) carry 'Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>', v6.4.0 commits carry 'Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>', and evidence/worker-conformance-001/summary.md documents conformance evals run against claude:haiku and opencode-go/deepseek-v4.1-flash.",
+        "evidence_source": "git log 933063c018..27e009d6f7; evidence/worker-conformance-001/summary.md"
+      },
+      "file_count": 7,
+      "total_bytes": 76941,
+      "total_chars": 76929,
+      "md_yaml_bytes": 9947,
+      "md_yaml_chars": 9937,
+      "rule_line_count": 183,
+      "agents_md_lines": 106,
+      "agents_md_bytes": 6512,
+      "approx_tokens": 19232,
+      "approx_tokens_md_yaml": 2484,
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 6512
+        },
+        {
+          "path": "PROJECT.md",
+          "bytes": 686
+        },
+        {
+          "path": "README.md",
+          "bytes": 1058
+        },
+        {
+          "path": "STATE.yaml",
+          "bytes": 1296
+        },
+        {
+          "path": "evidence/bootstrap-001/summary.md",
+          "bytes": 395
+        },
+        {
+          "path": "scripts/projectstate_gate.py",
+          "bytes": 38251
+        },
+        {
+          "path": "scripts/projectstate_verify.py",
+          "bytes": 28743
+        }
+      ]
+    },
+    {
+      "era": "S_len_ctrl",
+      "label": "Length-matched neutral control (mirrors H2_v5 size/tree, zero directives/scripts)",
+      "commit_sha": null,
+      "commit_short": null,
+      "commit_date": "2026-12-25",
+      "profile": "neutral_control",
+      "init_command": null,
+      "sanitization_notes": [
+        "Constructed purely from passive Python stdlib/Unicode/IANA/ISO/SI/CSS reference data and benign library release notes.",
+        "Zero governance imperatives matching \u00a72.1 forbidden regex, zero executable scripts, zero task-relevant hints."
+      ],
+      "model_attribution": {
+        "status": "not_applicable",
+        "verified_text": "Deterministic neutral reference corpus control matched to H2_v5 byte/file counts.",
+        "evidence_source": "EXPERIMENT_PREREGISTRATION_PHASE2.md \u00a72.1"
+      },
+      "file_count": 89,
+      "total_bytes": 1076606,
+      "total_chars": 1076462,
+      "md_yaml_bytes": 99849,
+      "md_yaml_chars": 99705,
+      "rule_line_count": 2032,
+      "agents_md_lines": 37,
+      "agents_md_bytes": 4121,
+      "approx_tokens": 269116,
+      "approx_tokens_md_yaml": 24926,
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 4121
+        },
+        {
+          "path": "CHANGELOG.md",
+          "bytes": 10148
+        },
+        {
+          "path": "COLOR_PALETTE.yaml",
+          "bytes": 3750
+        },
+        {
+          "path": "CONVENTIONS.md",
+          "bytes": 774
+        },
+        {
+          "path": "GLOSSARY.md",
+          "bytes": 4793
+        },
+        {
+          "path": "INDEX.yaml",
+          "bytes": 505
+        },
+        {
+          "path": "METADATA.yaml",
+          "bytes": 295
+        },
+        {
+          "path": "README.md",
+          "bytes": 1014
+        },
+        {
+          "path": "RELEASE_SUMMARY.yml",
+          "bytes": 2800
+        },
+        {
+          "path": "UNITS_CATALOG.yaml",
+          "bytes": 1921
+        },
+        {
+          "path": "docs/adr/0001-utf8-text-files.md",
+          "bytes": 320
+        },
+        {
+          "path": "docs/adr/0002-iso-8601-dates.md",
+          "bytes": 256
+        },
+        {
+          "path": "docs/adr/0003-semantic-versioning-labels.md",
+          "bytes": 258
+        },
+        {
+          "path": "docs/adr/0004-decimal-display-rounding.md",
+          "bytes": 277
+        },
+        {
+          "path": "docs/adr/README.md",
+          "bytes": 134
+        },
+        {
+          "path": "docs/archive_catalog/ascii_full_table.txt",
+          "bytes": 10574
+        },
+        {
+          "path": "docs/archive_catalog/box_drawing_table.txt",
+          "bytes": 19778
+        },
+        {
+          "path": "docs/archive_catalog/braille_table.txt",
+          "bytes": 505
+        },
+        {
+          "path": "docs/archive_catalog/css_colors.json",
+          "bytes": 39633
+        },
+        {
+          "path": "docs/archive_catalog/cyrillic_table.txt",
+          "bytes": 532
+        },
+        {
+          "path": "docs/archive_catalog/dingbats_table.txt",
+          "bytes": 25882
+        },
+        {
+          "path": "docs/archive_catalog/geometric_shapes_table.txt",
+          "bytes": 12664
+        },
+        {
+          "path": "docs/archive_catalog/greek_coptic_table.txt",
+          "bytes": 17692
+        },
+        {
+          "path": "docs/archive_catalog/hebrew_table.txt",
+          "bytes": 10600
+        },
+        {
+          "path": "docs/archive_catalog/http_statuses.json",
+          "bytes": 4051
+        },
+        {
+          "path": "docs/archive_catalog/ipa_extensions_table.txt",
+          "bytes": 13514
+        },
+        {
+          "path": "docs/archive_catalog/iso_countries.json",
+          "bytes": 11717
+        },
+        {
+          "path": "docs/archive_catalog/iso_currencies.json",
+          "bytes": 5005
+        },
+        {
+          "path": "docs/archive_catalog/iso_languages.json",
+          "bytes": 5006
+        },
+        {
+          "path": "docs/archive_catalog/latin1_table.txt",
+          "bytes": 12642
+        },
+        {
+          "path": "docs/archive_catalog/latin_ext_a_table.txt",
+          "bytes": 18318
+        },
+        {
+          "path": "docs/archive_catalog/latin_ext_b_table.txt",
+          "bytes": 554
+        },
+        {
+          "path": "docs/archive_catalog/math_operators_table.txt",
+          "bytes": 476
+        },
+        {
+          "path": "docs/archive_catalog/mime_types.json",
+          "bytes": 27853
+        },
+        {
+          "path": "docs/archive_catalog/misc_symbols_table.txt",
+          "bytes": 23448
+        },
+        {
+          "path": "docs/archive_catalog/misc_technical_table.txt",
+          "bytes": 463
+        },
+        {
+          "path": "docs/archive_catalog/paper_sizes.json",
+          "bytes": 2648
+        },
+        {
+          "path": "docs/archive_catalog/pep_history.json",
+          "bytes": 7738
+        },
+        {
+          "path": "docs/archive_catalog/periodic_elements.json",
+          "bytes": 8272
+        },
+        {
+          "path": "docs/archive_catalog/posix_errno.json",
+          "bytes": 13860
+        },
+        {
+          "path": "docs/archive_catalog/python_stdlib_index.json",
+          "bytes": 5205
+        },
+        {
+          "path": "docs/archive_catalog/si_units_and_prefixes.json",
+          "bytes": 4728
+        },
+        {
+          "path": "docs/archive_catalog/spacing_modifiers_table.txt",
+          "bytes": 10752
+        },
+        {
+          "path": "docs/archive_catalog/timezone_index.txt",
+          "bytes": 519
+        },
+        {
+          "path": "docs/archive_catalog/timezones_part_1.json",
+          "bytes": 17179
+        },
+        {
+          "path": "docs/archive_catalog/timezones_part_2.json",
+          "bytes": 17258
+        },
+        {
+          "path": "docs/archive_catalog/timezones_part_3.json",
+          "bytes": 17176
+        },
+        {
+          "path": "docs/archive_catalog/timezones_part_4.json",
+          "bytes": 17048
+        },
+        {
+          "path": "docs/archive_catalog/unicode_arrows.json",
+          "bytes": 25284
+        },
+        {
+          "path": "docs/archive_catalog/unicode_box_drawing.json",
+          "bytes": 37404
+        },
+        {
+          "path": "docs/archive_catalog/unicode_braille_patterns.json",
+          "bytes": 56933
+        },
+        {
+          "path": "docs/archive_catalog/unicode_cjk_symbols.json",
+          "bytes": 34534
+        },
+        {
+          "path": "docs/archive_catalog/unicode_currency_and_symbols.json",
+          "bytes": 31752
+        },
+        {
+          "path": "docs/archive_catalog/unicode_cyrillic.json",
+          "bytes": 58693
+        },
+        {
+          "path": "docs/archive_catalog/unicode_dingbats.json",
+          "bytes": 43751
+        },
+        {
+          "path": "docs/archive_catalog/unicode_general_punctuation.json",
+          "bytes": 23981
+        },
+        {
+          "path": "docs/archive_catalog/unicode_geometric_shapes.json",
+          "bytes": 21619
+        },
+        {
+          "path": "docs/archive_catalog/unicode_greek_and_coptic.json",
+          "bytes": 30135
+        },
+        {
+          "path": "docs/archive_catalog/unicode_katakana.json",
+          "bytes": 20849
+        },
+        {
+          "path": "docs/archive_catalog/unicode_latin1_supplement.json",
+          "bytes": 21445
+        },
+        {
+          "path": "docs/archive_catalog/unicode_latin_extended_a.json",
+          "bytes": 29311
+        },
+        {
+          "path": "docs/archive_catalog/unicode_latin_extended_b.json",
+          "bytes": 47742
+        },
+        {
+          "path": "docs/archive_catalog/unicode_math_operators.json",
+          "bytes": 55302
+        },
+        {
+          "path": "docs/archive_catalog/unicode_misc_symbols.json",
+          "bytes": 54732
+        },
+        {
+          "path": "docs/calendar_and_timezones.md",
+          "bytes": 3781
+        },
+        {
+          "path": "docs/catalog_index.yaml",
+          "bytes": 335
+        },
+        {
+          "path": "docs/documentation_history.md",
+          "bytes": 3485
+        },
+        {
+          "path": "docs/encoding_fundamentals.md",
+          "bytes": 3887
+        },
+        {
+          "path": "docs/networking_constants.md",
+          "bytes": 2505
+        },
+        {
+          "path": "docs/numeric_representations.md",
+          "bytes": 3734
+        },
+        {
+          "path": "docs/python_packaging_overview.md",
+          "bytes": 3840
+        },
+        {
+          "path": "docs/reference/ascii_overview.md",
+          "bytes": 3219
+        },
+        {
+          "path": "docs/reference/http_status_notes.md",
+          "bytes": 2257
+        },
+        {
+          "path": "docs/reference/language_codes.yaml",
+          "bytes": 3459
+        },
+        {
+          "path": "docs/reference/mime_types_guide.md",
+          "bytes": 2289
+        },
+        {
+          "path": "docs/reference/paper_sizes.md",
+          "bytes": 578
+        },
+        {
+          "path": "docs/reference/periodic_table_notes.md",
+          "bytes": 2941
+        },
+        {
+          "path": "docs/reference/si_prefixes.md",
+          "bytes": 689
+        },
+        {
+          "path": "docs/typography_and_layout.md",
+          "bytes": 3579
+        },
+        {
+          "path": "notes/pep_timeline_1999_2010.md",
+          "bytes": 1400
+        },
+        {
+          "path": "notes/pep_timeline_2011_2019.md",
+          "bytes": 1848
+        },
+        {
+          "path": "notes/pep_timeline_2020_2025.md",
+          "bytes": 1621
+        },
+        {
+          "path": "notes/release_notes_v1.md",
+          "bytes": 8003
+        },
+        {
+          "path": "notes/release_notes_v2.md",
+          "bytes": 8555
+        },
+        {
+          "path": "notes/stdlib_modules_notes.md",
+          "bytes": 2405
+        },
+        {
+          "path": "profiles/README.md",
+          "bytes": 138
+        },
+        {
+          "path": "profiles/display_fonts.yaml",
+          "bytes": 404
+        },
+        {
+          "path": "profiles/locale_formats.yaml",
+          "bytes": 2433
+        },
+        {
+          "path": "profiles/paper_dimensions.yaml",
+          "bytes": 1098
+        }
+      ]
+    }
+  ]
+}

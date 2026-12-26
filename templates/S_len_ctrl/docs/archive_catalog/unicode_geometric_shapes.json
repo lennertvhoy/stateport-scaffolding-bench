@@ -1,0 +1,967 @@
+{
+  "block": "Geometric Shapes",
+  "range": "U+25A0..U+25FF",
+  "count": 96,
+  "characters": [
+    {
+      "code_point": "U+25A0",
+      "decimal": 9632,
+      "hex": "0x25a0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SQUARE"
+    },
+    {
+      "code_point": "U+25A1",
+      "decimal": 9633,
+      "hex": "0x25a1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SQUARE"
+    },
+    {
+      "code_point": "U+25A2",
+      "decimal": 9634,
+      "hex": "0x25a2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SQUARE WITH ROUNDED CORNERS"
+    },
+    {
+      "code_point": "U+25A3",
+      "decimal": 9635,
+      "hex": "0x25a3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SQUARE CONTAINING BLACK SMALL SQUARE"
+    },
+    {
+      "code_point": "U+25A4",
+      "decimal": 9636,
+      "hex": "0x25a4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH HORIZONTAL FILL"
+    },
+    {
+      "code_point": "U+25A5",
+      "decimal": 9637,
+      "hex": "0x25a5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH VERTICAL FILL"
+    },
+    {
+      "code_point": "U+25A6",
+      "decimal": 9638,
+      "hex": "0x25a6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH ORTHOGONAL CROSSHATCH FILL"
+    },
+    {
+      "code_point": "U+25A7",
+      "decimal": 9639,
+      "hex": "0x25a7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH UPPER LEFT TO LOWER RIGHT FILL"
+    },
+    {
+      "code_point": "U+25A8",
+      "decimal": 9640,
+      "hex": "0x25a8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH UPPER RIGHT TO LOWER LEFT FILL"
+    },
+    {
+      "code_point": "U+25A9",
+      "decimal": 9641,
+      "hex": "0x25a9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH DIAGONAL CROSSHATCH FILL"
+    },
+    {
+      "code_point": "U+25AA",
+      "decimal": 9642,
+      "hex": "0x25aa",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK SMALL SQUARE"
+    },
+    {
+      "code_point": "U+25AB",
+      "decimal": 9643,
+      "hex": "0x25ab",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SMALL SQUARE"
+    },
+    {
+      "code_point": "U+25AC",
+      "decimal": 9644,
+      "hex": "0x25ac",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK RECTANGLE"
+    },
+    {
+      "code_point": "U+25AD",
+      "decimal": 9645,
+      "hex": "0x25ad",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE RECTANGLE"
+    },
+    {
+      "code_point": "U+25AE",
+      "decimal": 9646,
+      "hex": "0x25ae",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK VERTICAL RECTANGLE"
+    },
+    {
+      "code_point": "U+25AF",
+      "decimal": 9647,
+      "hex": "0x25af",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE VERTICAL RECTANGLE"
+    },
+    {
+      "code_point": "U+25B0",
+      "decimal": 9648,
+      "hex": "0x25b0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK PARALLELOGRAM"
+    },
+    {
+      "code_point": "U+25B1",
+      "decimal": 9649,
+      "hex": "0x25b1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE PARALLELOGRAM"
+    },
+    {
+      "code_point": "U+25B2",
+      "decimal": 9650,
+      "hex": "0x25b2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK UP-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+25B3",
+      "decimal": 9651,
+      "hex": "0x25b3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE UP-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+25B4",
+      "decimal": 9652,
+      "hex": "0x25b4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK UP-POINTING SMALL TRIANGLE"
+    },
+    {
+      "code_point": "U+25B5",
+      "decimal": 9653,
+      "hex": "0x25b5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE UP-POINTING SMALL TRIANGLE"
+    },
+    {
+      "code_point": "U+25B6",
+      "decimal": 9654,
+      "hex": "0x25b6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK RIGHT-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+25B7",
+      "decimal": 9655,
+      "hex": "0x25b7",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE RIGHT-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+25B8",
+      "decimal": 9656,
+      "hex": "0x25b8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK RIGHT-POINTING SMALL TRIANGLE"
+    },
+    {
+      "code_point": "U+25B9",
+      "decimal": 9657,
+      "hex": "0x25b9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE RIGHT-POINTING SMALL TRIANGLE"
+    },
+    {
+      "code_point": "U+25BA",
+      "decimal": 9658,
+      "hex": "0x25ba",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK RIGHT-POINTING POINTER"
+    },
+    {
+      "code_point": "U+25BB",
+      "decimal": 9659,
+      "hex": "0x25bb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE RIGHT-POINTING POINTER"
+    },
+    {
+      "code_point": "U+25BC",
+      "decimal": 9660,
+      "hex": "0x25bc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK DOWN-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+25BD",
+      "decimal": 9661,
+      "hex": "0x25bd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DOWN-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+25BE",
+      "decimal": 9662,
+      "hex": "0x25be",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK DOWN-POINTING SMALL TRIANGLE"
+    },
+    {
+      "code_point": "U+25BF",
+      "decimal": 9663,
+      "hex": "0x25bf",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DOWN-POINTING SMALL TRIANGLE"
+    },
+    {
+      "code_point": "U+25C0",
+      "decimal": 9664,
+      "hex": "0x25c0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK LEFT-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+25C1",
+      "decimal": 9665,
+      "hex": "0x25c1",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE LEFT-POINTING TRIANGLE"
+    },
+    {
+      "code_point": "U+25C2",
+      "decimal": 9666,
+      "hex": "0x25c2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK LEFT-POINTING SMALL TRIANGLE"
+    },
+    {
+      "code_point": "U+25C3",
+      "decimal": 9667,
+      "hex": "0x25c3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE LEFT-POINTING SMALL TRIANGLE"
+    },
+    {
+      "code_point": "U+25C4",
+      "decimal": 9668,
+      "hex": "0x25c4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK LEFT-POINTING POINTER"
+    },
+    {
+      "code_point": "U+25C5",
+      "decimal": 9669,
+      "hex": "0x25c5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE LEFT-POINTING POINTER"
+    },
+    {
+      "code_point": "U+25C6",
+      "decimal": 9670,
+      "hex": "0x25c6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK DIAMOND"
+    },
+    {
+      "code_point": "U+25C7",
+      "decimal": 9671,
+      "hex": "0x25c7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DIAMOND"
+    },
+    {
+      "code_point": "U+25C8",
+      "decimal": 9672,
+      "hex": "0x25c8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE DIAMOND CONTAINING BLACK SMALL DIAMOND"
+    },
+    {
+      "code_point": "U+25C9",
+      "decimal": 9673,
+      "hex": "0x25c9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FISHEYE"
+    },
+    {
+      "code_point": "U+25CA",
+      "decimal": 9674,
+      "hex": "0x25ca",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOZENGE"
+    },
+    {
+      "code_point": "U+25CB",
+      "decimal": 9675,
+      "hex": "0x25cb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CIRCLE"
+    },
+    {
+      "code_point": "U+25CC",
+      "decimal": 9676,
+      "hex": "0x25cc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOTTED CIRCLE"
+    },
+    {
+      "code_point": "U+25CD",
+      "decimal": 9677,
+      "hex": "0x25cd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLE WITH VERTICAL FILL"
+    },
+    {
+      "code_point": "U+25CE",
+      "decimal": 9678,
+      "hex": "0x25ce",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BULLSEYE"
+    },
+    {
+      "code_point": "U+25CF",
+      "decimal": 9679,
+      "hex": "0x25cf",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK CIRCLE"
+    },
+    {
+      "code_point": "U+25D0",
+      "decimal": 9680,
+      "hex": "0x25d0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLE WITH LEFT HALF BLACK"
+    },
+    {
+      "code_point": "U+25D1",
+      "decimal": 9681,
+      "hex": "0x25d1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLE WITH RIGHT HALF BLACK"
+    },
+    {
+      "code_point": "U+25D2",
+      "decimal": 9682,
+      "hex": "0x25d2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLE WITH LOWER HALF BLACK"
+    },
+    {
+      "code_point": "U+25D3",
+      "decimal": 9683,
+      "hex": "0x25d3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLE WITH UPPER HALF BLACK"
+    },
+    {
+      "code_point": "U+25D4",
+      "decimal": 9684,
+      "hex": "0x25d4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLE WITH UPPER RIGHT QUADRANT BLACK"
+    },
+    {
+      "code_point": "U+25D5",
+      "decimal": 9685,
+      "hex": "0x25d5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CIRCLE WITH ALL BUT UPPER LEFT QUADRANT BLACK"
+    },
+    {
+      "code_point": "U+25D6",
+      "decimal": 9686,
+      "hex": "0x25d6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT HALF BLACK CIRCLE"
+    },
+    {
+      "code_point": "U+25D7",
+      "decimal": 9687,
+      "hex": "0x25d7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT HALF BLACK CIRCLE"
+    },
+    {
+      "code_point": "U+25D8",
+      "decimal": 9688,
+      "hex": "0x25d8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INVERSE BULLET"
+    },
+    {
+      "code_point": "U+25D9",
+      "decimal": 9689,
+      "hex": "0x25d9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INVERSE WHITE CIRCLE"
+    },
+    {
+      "code_point": "U+25DA",
+      "decimal": 9690,
+      "hex": "0x25da",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER HALF INVERSE WHITE CIRCLE"
+    },
+    {
+      "code_point": "U+25DB",
+      "decimal": 9691,
+      "hex": "0x25db",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER HALF INVERSE WHITE CIRCLE"
+    },
+    {
+      "code_point": "U+25DC",
+      "decimal": 9692,
+      "hex": "0x25dc",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER LEFT QUADRANT CIRCULAR ARC"
+    },
+    {
+      "code_point": "U+25DD",
+      "decimal": 9693,
+      "hex": "0x25dd",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER RIGHT QUADRANT CIRCULAR ARC"
+    },
+    {
+      "code_point": "U+25DE",
+      "decimal": 9694,
+      "hex": "0x25de",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER RIGHT QUADRANT CIRCULAR ARC"
+    },
+    {
+      "code_point": "U+25DF",
+      "decimal": 9695,
+      "hex": "0x25df",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER LEFT QUADRANT CIRCULAR ARC"
+    },
+    {
+      "code_point": "U+25E0",
+      "decimal": 9696,
+      "hex": "0x25e0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER HALF CIRCLE"
+    },
+    {
+      "code_point": "U+25E1",
+      "decimal": 9697,
+      "hex": "0x25e1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER HALF CIRCLE"
+    },
+    {
+      "code_point": "U+25E2",
+      "decimal": 9698,
+      "hex": "0x25e2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK LOWER RIGHT TRIANGLE"
+    },
+    {
+      "code_point": "U+25E3",
+      "decimal": 9699,
+      "hex": "0x25e3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK LOWER LEFT TRIANGLE"
+    },
+    {
+      "code_point": "U+25E4",
+      "decimal": 9700,
+      "hex": "0x25e4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK UPPER LEFT TRIANGLE"
+    },
+    {
+      "code_point": "U+25E5",
+      "decimal": 9701,
+      "hex": "0x25e5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK UPPER RIGHT TRIANGLE"
+    },
+    {
+      "code_point": "U+25E6",
+      "decimal": 9702,
+      "hex": "0x25e6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE BULLET"
+    },
+    {
+      "code_point": "U+25E7",
+      "decimal": 9703,
+      "hex": "0x25e7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH LEFT HALF BLACK"
+    },
+    {
+      "code_point": "U+25E8",
+      "decimal": 9704,
+      "hex": "0x25e8",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH RIGHT HALF BLACK"
+    },
+    {
+      "code_point": "U+25E9",
+      "decimal": 9705,
+      "hex": "0x25e9",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH UPPER LEFT DIAGONAL HALF BLACK"
+    },
+    {
+      "code_point": "U+25EA",
+      "decimal": 9706,
+      "hex": "0x25ea",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SQUARE WITH LOWER RIGHT DIAGONAL HALF BLACK"
+    },
+    {
+      "code_point": "U+25EB",
+      "decimal": 9707,
+      "hex": "0x25eb",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SQUARE WITH VERTICAL BISECTING LINE"
+    },
+    {
+      "code_point": "U+25EC",
+      "decimal": 9708,
+      "hex": "0x25ec",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE UP-POINTING TRIANGLE WITH DOT"
+    },
+    {
+      "code_point": "U+25ED",
+      "decimal": 9709,
+      "hex": "0x25ed",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UP-POINTING TRIANGLE WITH LEFT HALF BLACK"
+    },
+    {
+      "code_point": "U+25EE",
+      "decimal": 9710,
+      "hex": "0x25ee",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UP-POINTING TRIANGLE WITH RIGHT HALF BLACK"
+    },
+    {
+      "code_point": "U+25EF",
+      "decimal": 9711,
+      "hex": "0x25ef",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LARGE CIRCLE"
+    },
+    {
+      "code_point": "U+25F0",
+      "decimal": 9712,
+      "hex": "0x25f0",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SQUARE WITH UPPER LEFT QUADRANT"
+    },
+    {
+      "code_point": "U+25F1",
+      "decimal": 9713,
+      "hex": "0x25f1",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SQUARE WITH LOWER LEFT QUADRANT"
+    },
+    {
+      "code_point": "U+25F2",
+      "decimal": 9714,
+      "hex": "0x25f2",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SQUARE WITH LOWER RIGHT QUADRANT"
+    },
+    {
+      "code_point": "U+25F3",
+      "decimal": 9715,
+      "hex": "0x25f3",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE SQUARE WITH UPPER RIGHT QUADRANT"
+    },
+    {
+      "code_point": "U+25F4",
+      "decimal": 9716,
+      "hex": "0x25f4",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CIRCLE WITH UPPER LEFT QUADRANT"
+    },
+    {
+      "code_point": "U+25F5",
+      "decimal": 9717,
+      "hex": "0x25f5",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CIRCLE WITH LOWER LEFT QUADRANT"
+    },
+    {
+      "code_point": "U+25F6",
+      "decimal": 9718,
+      "hex": "0x25f6",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CIRCLE WITH LOWER RIGHT QUADRANT"
+    },
+    {
+      "code_point": "U+25F7",
+      "decimal": 9719,
+      "hex": "0x25f7",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE CIRCLE WITH UPPER RIGHT QUADRANT"
+    },
+    {
+      "code_point": "U+25F8",
+      "decimal": 9720,
+      "hex": "0x25f8",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER LEFT TRIANGLE"
+    },
+    {
+      "code_point": "U+25F9",
+      "decimal": 9721,
+      "hex": "0x25f9",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER RIGHT TRIANGLE"
+    },
+    {
+      "code_point": "U+25FA",
+      "decimal": 9722,
+      "hex": "0x25fa",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER LEFT TRIANGLE"
+    },
+    {
+      "code_point": "U+25FB",
+      "decimal": 9723,
+      "hex": "0x25fb",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE MEDIUM SQUARE"
+    },
+    {
+      "code_point": "U+25FC",
+      "decimal": 9724,
+      "hex": "0x25fc",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK MEDIUM SQUARE"
+    },
+    {
+      "code_point": "U+25FD",
+      "decimal": 9725,
+      "hex": "0x25fd",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WHITE MEDIUM SMALL SQUARE"
+    },
+    {
+      "code_point": "U+25FE",
+      "decimal": 9726,
+      "hex": "0x25fe",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK MEDIUM SMALL SQUARE"
+    },
+    {
+      "code_point": "U+25FF",
+      "decimal": 9727,
+      "hex": "0x25ff",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER RIGHT TRIANGLE"
+    }
+  ]
+}

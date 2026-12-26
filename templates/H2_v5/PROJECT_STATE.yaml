@@ -1,0 +1,117 @@
+# PROJECT_STATE.yaml - Structured current truth
+
+metadata:
+  updated_at: 2026-08-29T11:59:44+00:00
+  updated_by: agent
+  version: "projectstate-template-v5"
+
+workflow:
+  repo_role: downstream_project
+  projectstate_mode: bootstrap
+  repo_mode: bootstrap
+  bootstrap:
+    completed: false
+    completed_on: null
+    system_investigated: false
+    repo_investigated: false
+    user_intake_complete: false
+    unknowns_remaining:
+      - "product not yet defined"
+      - "primary user not yet defined"
+      - "target deployment/runtime not yet defined"
+      - "first real milestone not yet defined"
+
+delivery_policy:
+  status: proposed_default
+  confirmation: pending_during_bootstrap
+  merge:
+    mode: agent_after_green
+    method: squash
+    delete_branch_after_verification: true
+    require_exact_pr_head: true
+    require_clean_merge_state: true
+    require_no_requested_changes: true
+    require_no_unresolved_review_threads: true
+    require_branch_head_ci: true
+    require_merge_candidate_ci: true
+    require_remote_closure: true
+    require_post_merge_main_ci: true
+  protected_operations:
+    force_push: forbidden
+    rewrite_shared_history: forbidden
+  ci_unavailable:
+    automatic_merge: forbidden
+    override: requires_separate_explicit_human_authorization
+
+
+verification_labels:
+  observed: verified directly in the current session
+  unknown: not yet determined from currently available evidence
+  reported: supported by prior evidence, not re-verified
+  blocked: verification attempted but prevented
+  assumed: temporary working assumption
+  stale: previously verified but no longer fresh
+  invalid: known false or superseded
+
+current_state:
+  execution_mode:
+    status: observed
+    mode: bootstrap
+
+  quality_gates:
+    status: not_run
+    product_quality_gate: not_run
+    runtime_truth_gate: not_run
+    live_canary_gate: not_applicable
+    redteam_gate: not_run
+    known_bad_events_gate: not_run
+    git_safety_gate:
+      status: not_run
+      script: scripts/projectstate_git_safety_check.py
+      effective_mode: read_only_until_preflight
+
+  runtime_truth:
+    status: unknown
+    repo_truth_is_not_runtime_truth_rule: active
+
+  known_bad_events:
+    status: none_recorded
+
+  open_p0_failures: []
+
+  closure_blockers: []
+
+  residual_risks: []
+
+  repository:
+    canonical_path: "."
+    path_status: observed
+    branch: null
+    head: null
+    inventory: docs/BOOTSTRAP_INVENTORY.yaml
+
+  operating_mode:
+    status: observed
+    mode: bootstrap
+
+  project:
+    name: "bench-target"
+    type: "project_template"
+    lifecycle_stage: bootstrap
+    truth_summary: "bootstrap_initializing"
+    profile: team
+    profile_summary: "Stricter handoff/evidence/audit defaults and PR/review-friendly documentation."
+
+  runtime_identity:
+    status: unknown
+    artifact_contract: runtime_identity.json
+    helper: scripts/projectstate_runtime_proof.py
+
+  evidence:
+    status: active
+    ledger: docs/EVIDENCE_LOG.md
+    acceptance_freezes: docs/ACCEPTANCE_FREEZES.md
+    artifact_root: docs/evidence
+    standard: browser_verification_or_test_output_for_user_facing_claims
+
+active_problems: []

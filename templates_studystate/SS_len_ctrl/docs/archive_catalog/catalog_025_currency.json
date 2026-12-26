@@ -1,0 +1,173 @@
+{
+  "block": "currency",
+  "catalog": "archive-025",
+  "entries": [
+    {
+      "category": "Sc",
+      "codepoint": "U+20A0",
+      "name": "EURO-CURRENCY SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A1",
+      "name": "COLON SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A2",
+      "name": "CRUZEIRO SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A3",
+      "name": "FRENCH FRANC SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A4",
+      "name": "LIRA SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A5",
+      "name": "MILL SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A6",
+      "name": "NAIRA SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A7",
+      "name": "PESETA SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A8",
+      "name": "RUPEE SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20A9",
+      "name": "WON SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20AA",
+      "name": "NEW SHEQEL SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20AB",
+      "name": "DONG SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20AC",
+      "name": "EURO SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20AD",
+      "name": "KIP SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20AE",
+      "name": "TUGRIK SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20AF",
+      "name": "DRACHMA SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B0",
+      "name": "GERMAN PENNY SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B1",
+      "name": "PESO SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B2",
+      "name": "GUARANI SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B3",
+      "name": "AUSTRAL SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B4",
+      "name": "HRYVNIA SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B5",
+      "name": "CEDI SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B6",
+      "name": "LIVRE TOURNOIS SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B7",
+      "name": "SPESMILO SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B8",
+      "name": "TENGE SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20B9",
+      "name": "INDIAN RUPEE SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20BA",
+      "name": "TURKISH LIRA SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20BB",
+      "name": "NORDIC MARK SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20BC",
+      "name": "MANAT SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20BD",
+      "name": "RUBLE SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20BE",
+      "name": "LARI SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20BF",
+      "name": "BITCOIN SIGN"
+    },
+    {
+      "category": "Sc",
+      "codepoint": "U+20C0",
+      "name": "SOM SIGN"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catal"
+}

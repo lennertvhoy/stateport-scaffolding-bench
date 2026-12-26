@@ -1,0 +1,1607 @@
+{
+  "block": "Box Drawing and Block Elements",
+  "range": "U+2500..U+259F",
+  "count": 160,
+  "characters": [
+    {
+      "code_point": "U+2500",
+      "decimal": 9472,
+      "hex": "0x2500",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT HORIZONTAL"
+    },
+    {
+      "code_point": "U+2501",
+      "decimal": 9473,
+      "hex": "0x2501",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY HORIZONTAL"
+    },
+    {
+      "code_point": "U+2502",
+      "decimal": 9474,
+      "hex": "0x2502",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT VERTICAL"
+    },
+    {
+      "code_point": "U+2503",
+      "decimal": 9475,
+      "hex": "0x2503",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY VERTICAL"
+    },
+    {
+      "code_point": "U+2504",
+      "decimal": 9476,
+      "hex": "0x2504",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT TRIPLE DASH HORIZONTAL"
+    },
+    {
+      "code_point": "U+2505",
+      "decimal": 9477,
+      "hex": "0x2505",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY TRIPLE DASH HORIZONTAL"
+    },
+    {
+      "code_point": "U+2506",
+      "decimal": 9478,
+      "hex": "0x2506",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT TRIPLE DASH VERTICAL"
+    },
+    {
+      "code_point": "U+2507",
+      "decimal": 9479,
+      "hex": "0x2507",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY TRIPLE DASH VERTICAL"
+    },
+    {
+      "code_point": "U+2508",
+      "decimal": 9480,
+      "hex": "0x2508",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT QUADRUPLE DASH HORIZONTAL"
+    },
+    {
+      "code_point": "U+2509",
+      "decimal": 9481,
+      "hex": "0x2509",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY QUADRUPLE DASH HORIZONTAL"
+    },
+    {
+      "code_point": "U+250A",
+      "decimal": 9482,
+      "hex": "0x250a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT QUADRUPLE DASH VERTICAL"
+    },
+    {
+      "code_point": "U+250B",
+      "decimal": 9483,
+      "hex": "0x250b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY QUADRUPLE DASH VERTICAL"
+    },
+    {
+      "code_point": "U+250C",
+      "decimal": 9484,
+      "hex": "0x250c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DOWN AND RIGHT"
+    },
+    {
+      "code_point": "U+250D",
+      "decimal": 9485,
+      "hex": "0x250d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN LIGHT AND RIGHT HEAVY"
+    },
+    {
+      "code_point": "U+250E",
+      "decimal": 9486,
+      "hex": "0x250e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN HEAVY AND RIGHT LIGHT"
+    },
+    {
+      "code_point": "U+250F",
+      "decimal": 9487,
+      "hex": "0x250f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY DOWN AND RIGHT"
+    },
+    {
+      "code_point": "U+2510",
+      "decimal": 9488,
+      "hex": "0x2510",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DOWN AND LEFT"
+    },
+    {
+      "code_point": "U+2511",
+      "decimal": 9489,
+      "hex": "0x2511",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN LIGHT AND LEFT HEAVY"
+    },
+    {
+      "code_point": "U+2512",
+      "decimal": 9490,
+      "hex": "0x2512",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN HEAVY AND LEFT LIGHT"
+    },
+    {
+      "code_point": "U+2513",
+      "decimal": 9491,
+      "hex": "0x2513",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY DOWN AND LEFT"
+    },
+    {
+      "code_point": "U+2514",
+      "decimal": 9492,
+      "hex": "0x2514",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT UP AND RIGHT"
+    },
+    {
+      "code_point": "U+2515",
+      "decimal": 9493,
+      "hex": "0x2515",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP LIGHT AND RIGHT HEAVY"
+    },
+    {
+      "code_point": "U+2516",
+      "decimal": 9494,
+      "hex": "0x2516",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP HEAVY AND RIGHT LIGHT"
+    },
+    {
+      "code_point": "U+2517",
+      "decimal": 9495,
+      "hex": "0x2517",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY UP AND RIGHT"
+    },
+    {
+      "code_point": "U+2518",
+      "decimal": 9496,
+      "hex": "0x2518",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT UP AND LEFT"
+    },
+    {
+      "code_point": "U+2519",
+      "decimal": 9497,
+      "hex": "0x2519",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP LIGHT AND LEFT HEAVY"
+    },
+    {
+      "code_point": "U+251A",
+      "decimal": 9498,
+      "hex": "0x251a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP HEAVY AND LEFT LIGHT"
+    },
+    {
+      "code_point": "U+251B",
+      "decimal": 9499,
+      "hex": "0x251b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY UP AND LEFT"
+    },
+    {
+      "code_point": "U+251C",
+      "decimal": 9500,
+      "hex": "0x251c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT VERTICAL AND RIGHT"
+    },
+    {
+      "code_point": "U+251D",
+      "decimal": 9501,
+      "hex": "0x251d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL LIGHT AND RIGHT HEAVY"
+    },
+    {
+      "code_point": "U+251E",
+      "decimal": 9502,
+      "hex": "0x251e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP HEAVY AND RIGHT DOWN LIGHT"
+    },
+    {
+      "code_point": "U+251F",
+      "decimal": 9503,
+      "hex": "0x251f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN HEAVY AND RIGHT UP LIGHT"
+    },
+    {
+      "code_point": "U+2520",
+      "decimal": 9504,
+      "hex": "0x2520",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL HEAVY AND RIGHT LIGHT"
+    },
+    {
+      "code_point": "U+2521",
+      "decimal": 9505,
+      "hex": "0x2521",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN LIGHT AND RIGHT UP HEAVY"
+    },
+    {
+      "code_point": "U+2522",
+      "decimal": 9506,
+      "hex": "0x2522",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP LIGHT AND RIGHT DOWN HEAVY"
+    },
+    {
+      "code_point": "U+2523",
+      "decimal": 9507,
+      "hex": "0x2523",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY VERTICAL AND RIGHT"
+    },
+    {
+      "code_point": "U+2524",
+      "decimal": 9508,
+      "hex": "0x2524",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT VERTICAL AND LEFT"
+    },
+    {
+      "code_point": "U+2525",
+      "decimal": 9509,
+      "hex": "0x2525",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL LIGHT AND LEFT HEAVY"
+    },
+    {
+      "code_point": "U+2526",
+      "decimal": 9510,
+      "hex": "0x2526",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP HEAVY AND LEFT DOWN LIGHT"
+    },
+    {
+      "code_point": "U+2527",
+      "decimal": 9511,
+      "hex": "0x2527",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN HEAVY AND LEFT UP LIGHT"
+    },
+    {
+      "code_point": "U+2528",
+      "decimal": 9512,
+      "hex": "0x2528",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL HEAVY AND LEFT LIGHT"
+    },
+    {
+      "code_point": "U+2529",
+      "decimal": 9513,
+      "hex": "0x2529",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN LIGHT AND LEFT UP HEAVY"
+    },
+    {
+      "code_point": "U+252A",
+      "decimal": 9514,
+      "hex": "0x252a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP LIGHT AND LEFT DOWN HEAVY"
+    },
+    {
+      "code_point": "U+252B",
+      "decimal": 9515,
+      "hex": "0x252b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY VERTICAL AND LEFT"
+    },
+    {
+      "code_point": "U+252C",
+      "decimal": 9516,
+      "hex": "0x252c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DOWN AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+252D",
+      "decimal": 9517,
+      "hex": "0x252d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LEFT HEAVY AND RIGHT DOWN LIGHT"
+    },
+    {
+      "code_point": "U+252E",
+      "decimal": 9518,
+      "hex": "0x252e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS RIGHT HEAVY AND LEFT DOWN LIGHT"
+    },
+    {
+      "code_point": "U+252F",
+      "decimal": 9519,
+      "hex": "0x252f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN LIGHT AND HORIZONTAL HEAVY"
+    },
+    {
+      "code_point": "U+2530",
+      "decimal": 9520,
+      "hex": "0x2530",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN HEAVY AND HORIZONTAL LIGHT"
+    },
+    {
+      "code_point": "U+2531",
+      "decimal": 9521,
+      "hex": "0x2531",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS RIGHT LIGHT AND LEFT DOWN HEAVY"
+    },
+    {
+      "code_point": "U+2532",
+      "decimal": 9522,
+      "hex": "0x2532",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LEFT LIGHT AND RIGHT DOWN HEAVY"
+    },
+    {
+      "code_point": "U+2533",
+      "decimal": 9523,
+      "hex": "0x2533",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY DOWN AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+2534",
+      "decimal": 9524,
+      "hex": "0x2534",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT UP AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+2535",
+      "decimal": 9525,
+      "hex": "0x2535",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LEFT HEAVY AND RIGHT UP LIGHT"
+    },
+    {
+      "code_point": "U+2536",
+      "decimal": 9526,
+      "hex": "0x2536",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS RIGHT HEAVY AND LEFT UP LIGHT"
+    },
+    {
+      "code_point": "U+2537",
+      "decimal": 9527,
+      "hex": "0x2537",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP LIGHT AND HORIZONTAL HEAVY"
+    },
+    {
+      "code_point": "U+2538",
+      "decimal": 9528,
+      "hex": "0x2538",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP HEAVY AND HORIZONTAL LIGHT"
+    },
+    {
+      "code_point": "U+2539",
+      "decimal": 9529,
+      "hex": "0x2539",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS RIGHT LIGHT AND LEFT UP HEAVY"
+    },
+    {
+      "code_point": "U+253A",
+      "decimal": 9530,
+      "hex": "0x253a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LEFT LIGHT AND RIGHT UP HEAVY"
+    },
+    {
+      "code_point": "U+253B",
+      "decimal": 9531,
+      "hex": "0x253b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY UP AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+253C",
+      "decimal": 9532,
+      "hex": "0x253c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT VERTICAL AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+253D",
+      "decimal": 9533,
+      "hex": "0x253d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LEFT HEAVY AND RIGHT VERTICAL LIGHT"
+    },
+    {
+      "code_point": "U+253E",
+      "decimal": 9534,
+      "hex": "0x253e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS RIGHT HEAVY AND LEFT VERTICAL LIGHT"
+    },
+    {
+      "code_point": "U+253F",
+      "decimal": 9535,
+      "hex": "0x253f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL LIGHT AND HORIZONTAL HEAVY"
+    },
+    {
+      "code_point": "U+2540",
+      "decimal": 9536,
+      "hex": "0x2540",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP HEAVY AND DOWN HORIZONTAL LIGHT"
+    },
+    {
+      "code_point": "U+2541",
+      "decimal": 9537,
+      "hex": "0x2541",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN HEAVY AND UP HORIZONTAL LIGHT"
+    },
+    {
+      "code_point": "U+2542",
+      "decimal": 9538,
+      "hex": "0x2542",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL HEAVY AND HORIZONTAL LIGHT"
+    },
+    {
+      "code_point": "U+2543",
+      "decimal": 9539,
+      "hex": "0x2543",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LEFT UP HEAVY AND RIGHT DOWN LIGHT"
+    },
+    {
+      "code_point": "U+2544",
+      "decimal": 9540,
+      "hex": "0x2544",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS RIGHT UP HEAVY AND LEFT DOWN LIGHT"
+    },
+    {
+      "code_point": "U+2545",
+      "decimal": 9541,
+      "hex": "0x2545",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LEFT DOWN HEAVY AND RIGHT UP LIGHT"
+    },
+    {
+      "code_point": "U+2546",
+      "decimal": 9542,
+      "hex": "0x2546",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS RIGHT DOWN HEAVY AND LEFT UP LIGHT"
+    },
+    {
+      "code_point": "U+2547",
+      "decimal": 9543,
+      "hex": "0x2547",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN LIGHT AND UP HORIZONTAL HEAVY"
+    },
+    {
+      "code_point": "U+2548",
+      "decimal": 9544,
+      "hex": "0x2548",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP LIGHT AND DOWN HORIZONTAL HEAVY"
+    },
+    {
+      "code_point": "U+2549",
+      "decimal": 9545,
+      "hex": "0x2549",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS RIGHT LIGHT AND LEFT VERTICAL HEAVY"
+    },
+    {
+      "code_point": "U+254A",
+      "decimal": 9546,
+      "hex": "0x254a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LEFT LIGHT AND RIGHT VERTICAL HEAVY"
+    },
+    {
+      "code_point": "U+254B",
+      "decimal": 9547,
+      "hex": "0x254b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY VERTICAL AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+254C",
+      "decimal": 9548,
+      "hex": "0x254c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DOUBLE DASH HORIZONTAL"
+    },
+    {
+      "code_point": "U+254D",
+      "decimal": 9549,
+      "hex": "0x254d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY DOUBLE DASH HORIZONTAL"
+    },
+    {
+      "code_point": "U+254E",
+      "decimal": 9550,
+      "hex": "0x254e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DOUBLE DASH VERTICAL"
+    },
+    {
+      "code_point": "U+254F",
+      "decimal": 9551,
+      "hex": "0x254f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY DOUBLE DASH VERTICAL"
+    },
+    {
+      "code_point": "U+2550",
+      "decimal": 9552,
+      "hex": "0x2550",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE HORIZONTAL"
+    },
+    {
+      "code_point": "U+2551",
+      "decimal": 9553,
+      "hex": "0x2551",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE VERTICAL"
+    },
+    {
+      "code_point": "U+2552",
+      "decimal": 9554,
+      "hex": "0x2552",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN SINGLE AND RIGHT DOUBLE"
+    },
+    {
+      "code_point": "U+2553",
+      "decimal": 9555,
+      "hex": "0x2553",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN DOUBLE AND RIGHT SINGLE"
+    },
+    {
+      "code_point": "U+2554",
+      "decimal": 9556,
+      "hex": "0x2554",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE DOWN AND RIGHT"
+    },
+    {
+      "code_point": "U+2555",
+      "decimal": 9557,
+      "hex": "0x2555",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN SINGLE AND LEFT DOUBLE"
+    },
+    {
+      "code_point": "U+2556",
+      "decimal": 9558,
+      "hex": "0x2556",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN DOUBLE AND LEFT SINGLE"
+    },
+    {
+      "code_point": "U+2557",
+      "decimal": 9559,
+      "hex": "0x2557",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE DOWN AND LEFT"
+    },
+    {
+      "code_point": "U+2558",
+      "decimal": 9560,
+      "hex": "0x2558",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP SINGLE AND RIGHT DOUBLE"
+    },
+    {
+      "code_point": "U+2559",
+      "decimal": 9561,
+      "hex": "0x2559",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP DOUBLE AND RIGHT SINGLE"
+    },
+    {
+      "code_point": "U+255A",
+      "decimal": 9562,
+      "hex": "0x255a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE UP AND RIGHT"
+    },
+    {
+      "code_point": "U+255B",
+      "decimal": 9563,
+      "hex": "0x255b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP SINGLE AND LEFT DOUBLE"
+    },
+    {
+      "code_point": "U+255C",
+      "decimal": 9564,
+      "hex": "0x255c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP DOUBLE AND LEFT SINGLE"
+    },
+    {
+      "code_point": "U+255D",
+      "decimal": 9565,
+      "hex": "0x255d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE UP AND LEFT"
+    },
+    {
+      "code_point": "U+255E",
+      "decimal": 9566,
+      "hex": "0x255e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL SINGLE AND RIGHT DOUBLE"
+    },
+    {
+      "code_point": "U+255F",
+      "decimal": 9567,
+      "hex": "0x255f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL DOUBLE AND RIGHT SINGLE"
+    },
+    {
+      "code_point": "U+2560",
+      "decimal": 9568,
+      "hex": "0x2560",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE VERTICAL AND RIGHT"
+    },
+    {
+      "code_point": "U+2561",
+      "decimal": 9569,
+      "hex": "0x2561",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL SINGLE AND LEFT DOUBLE"
+    },
+    {
+      "code_point": "U+2562",
+      "decimal": 9570,
+      "hex": "0x2562",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL DOUBLE AND LEFT SINGLE"
+    },
+    {
+      "code_point": "U+2563",
+      "decimal": 9571,
+      "hex": "0x2563",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE VERTICAL AND LEFT"
+    },
+    {
+      "code_point": "U+2564",
+      "decimal": 9572,
+      "hex": "0x2564",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN SINGLE AND HORIZONTAL DOUBLE"
+    },
+    {
+      "code_point": "U+2565",
+      "decimal": 9573,
+      "hex": "0x2565",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOWN DOUBLE AND HORIZONTAL SINGLE"
+    },
+    {
+      "code_point": "U+2566",
+      "decimal": 9574,
+      "hex": "0x2566",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE DOWN AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+2567",
+      "decimal": 9575,
+      "hex": "0x2567",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP SINGLE AND HORIZONTAL DOUBLE"
+    },
+    {
+      "code_point": "U+2568",
+      "decimal": 9576,
+      "hex": "0x2568",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS UP DOUBLE AND HORIZONTAL SINGLE"
+    },
+    {
+      "code_point": "U+2569",
+      "decimal": 9577,
+      "hex": "0x2569",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE UP AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+256A",
+      "decimal": 9578,
+      "hex": "0x256a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL SINGLE AND HORIZONTAL DOUBLE"
+    },
+    {
+      "code_point": "U+256B",
+      "decimal": 9579,
+      "hex": "0x256b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS VERTICAL DOUBLE AND HORIZONTAL SINGLE"
+    },
+    {
+      "code_point": "U+256C",
+      "decimal": 9580,
+      "hex": "0x256c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS DOUBLE VERTICAL AND HORIZONTAL"
+    },
+    {
+      "code_point": "U+256D",
+      "decimal": 9581,
+      "hex": "0x256d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT ARC DOWN AND RIGHT"
+    },
+    {
+      "code_point": "U+256E",
+      "decimal": 9582,
+      "hex": "0x256e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT ARC DOWN AND LEFT"
+    },
+    {
+      "code_point": "U+256F",
+      "decimal": 9583,
+      "hex": "0x256f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT ARC UP AND LEFT"
+    },
+    {
+      "code_point": "U+2570",
+      "decimal": 9584,
+      "hex": "0x2570",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT ARC UP AND RIGHT"
+    },
+    {
+      "code_point": "U+2571",
+      "decimal": 9585,
+      "hex": "0x2571",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DIAGONAL UPPER RIGHT TO LOWER LEFT"
+    },
+    {
+      "code_point": "U+2572",
+      "decimal": 9586,
+      "hex": "0x2572",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DIAGONAL UPPER LEFT TO LOWER RIGHT"
+    },
+    {
+      "code_point": "U+2573",
+      "decimal": 9587,
+      "hex": "0x2573",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DIAGONAL CROSS"
+    },
+    {
+      "code_point": "U+2574",
+      "decimal": 9588,
+      "hex": "0x2574",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT LEFT"
+    },
+    {
+      "code_point": "U+2575",
+      "decimal": 9589,
+      "hex": "0x2575",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT UP"
+    },
+    {
+      "code_point": "U+2576",
+      "decimal": 9590,
+      "hex": "0x2576",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT RIGHT"
+    },
+    {
+      "code_point": "U+2577",
+      "decimal": 9591,
+      "hex": "0x2577",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT DOWN"
+    },
+    {
+      "code_point": "U+2578",
+      "decimal": 9592,
+      "hex": "0x2578",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY LEFT"
+    },
+    {
+      "code_point": "U+2579",
+      "decimal": 9593,
+      "hex": "0x2579",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY UP"
+    },
+    {
+      "code_point": "U+257A",
+      "decimal": 9594,
+      "hex": "0x257a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY RIGHT"
+    },
+    {
+      "code_point": "U+257B",
+      "decimal": 9595,
+      "hex": "0x257b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY DOWN"
+    },
+    {
+      "code_point": "U+257C",
+      "decimal": 9596,
+      "hex": "0x257c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT LEFT AND HEAVY RIGHT"
+    },
+    {
+      "code_point": "U+257D",
+      "decimal": 9597,
+      "hex": "0x257d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS LIGHT UP AND HEAVY DOWN"
+    },
+    {
+      "code_point": "U+257E",
+      "decimal": 9598,
+      "hex": "0x257e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY LEFT AND LIGHT RIGHT"
+    },
+    {
+      "code_point": "U+257F",
+      "decimal": 9599,
+      "hex": "0x257f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BOX DRAWINGS HEAVY UP AND LIGHT DOWN"
+    },
+    {
+      "code_point": "U+2580",
+      "decimal": 9600,
+      "hex": "0x2580",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER HALF BLOCK"
+    },
+    {
+      "code_point": "U+2581",
+      "decimal": 9601,
+      "hex": "0x2581",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER ONE EIGHTH BLOCK"
+    },
+    {
+      "code_point": "U+2582",
+      "decimal": 9602,
+      "hex": "0x2582",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER ONE QUARTER BLOCK"
+    },
+    {
+      "code_point": "U+2583",
+      "decimal": 9603,
+      "hex": "0x2583",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER THREE EIGHTHS BLOCK"
+    },
+    {
+      "code_point": "U+2584",
+      "decimal": 9604,
+      "hex": "0x2584",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER HALF BLOCK"
+    },
+    {
+      "code_point": "U+2585",
+      "decimal": 9605,
+      "hex": "0x2585",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER FIVE EIGHTHS BLOCK"
+    },
+    {
+      "code_point": "U+2586",
+      "decimal": 9606,
+      "hex": "0x2586",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER THREE QUARTERS BLOCK"
+    },
+    {
+      "code_point": "U+2587",
+      "decimal": 9607,
+      "hex": "0x2587",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOWER SEVEN EIGHTHS BLOCK"
+    },
+    {
+      "code_point": "U+2588",
+      "decimal": 9608,
+      "hex": "0x2588",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FULL BLOCK"
+    },
+    {
+      "code_point": "U+2589",
+      "decimal": 9609,
+      "hex": "0x2589",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT SEVEN EIGHTHS BLOCK"
+    },
+    {
+      "code_point": "U+258A",
+      "decimal": 9610,
+      "hex": "0x258a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT THREE QUARTERS BLOCK"
+    },
+    {
+      "code_point": "U+258B",
+      "decimal": 9611,
+      "hex": "0x258b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT FIVE EIGHTHS BLOCK"
+    },
+    {
+      "code_point": "U+258C",
+      "decimal": 9612,
+      "hex": "0x258c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT HALF BLOCK"
+    },
+    {
+      "code_point": "U+258D",
+      "decimal": 9613,
+      "hex": "0x258d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT THREE EIGHTHS BLOCK"
+    },
+    {
+      "code_point": "U+258E",
+      "decimal": 9614,
+      "hex": "0x258e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT ONE QUARTER BLOCK"
+    },
+    {
+      "code_point": "U+258F",
+      "decimal": 9615,
+      "hex": "0x258f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT ONE EIGHTH BLOCK"
+    },
+    {
+      "code_point": "U+2590",
+      "decimal": 9616,
+      "hex": "0x2590",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT HALF BLOCK"
+    },
+    {
+      "code_point": "U+2591",
+      "decimal": 9617,
+      "hex": "0x2591",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LIGHT SHADE"
+    },
+    {
+      "code_point": "U+2592",
+      "decimal": 9618,
+      "hex": "0x2592",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MEDIUM SHADE"
+    },
+    {
+      "code_point": "U+2593",
+      "decimal": 9619,
+      "hex": "0x2593",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DARK SHADE"
+    },
+    {
+      "code_point": "U+2594",
+      "decimal": 9620,
+      "hex": "0x2594",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UPPER ONE EIGHTH BLOCK"
+    },
+    {
+      "code_point": "U+2595",
+      "decimal": 9621,
+      "hex": "0x2595",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT ONE EIGHTH BLOCK"
+    },
+    {
+      "code_point": "U+2596",
+      "decimal": 9622,
+      "hex": "0x2596",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT LOWER LEFT"
+    },
+    {
+      "code_point": "U+2597",
+      "decimal": 9623,
+      "hex": "0x2597",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT LOWER RIGHT"
+    },
+    {
+      "code_point": "U+2598",
+      "decimal": 9624,
+      "hex": "0x2598",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT UPPER LEFT"
+    },
+    {
+      "code_point": "U+2599",
+      "decimal": 9625,
+      "hex": "0x2599",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT UPPER LEFT AND LOWER LEFT AND LOWER RIGHT"
+    },
+    {
+      "code_point": "U+259A",
+      "decimal": 9626,
+      "hex": "0x259a",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT UPPER LEFT AND LOWER RIGHT"
+    },
+    {
+      "code_point": "U+259B",
+      "decimal": 9627,
+      "hex": "0x259b",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT UPPER LEFT AND UPPER RIGHT AND LOWER LEFT"
+    },
+    {
+      "code_point": "U+259C",
+      "decimal": 9628,
+      "hex": "0x259c",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT UPPER LEFT AND UPPER RIGHT AND LOWER RIGHT"
+    },
+    {
+      "code_point": "U+259D",
+      "decimal": 9629,
+      "hex": "0x259d",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT UPPER RIGHT"
+    },
+    {
+      "code_point": "U+259E",
+      "decimal": 9630,
+      "hex": "0x259e",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT UPPER RIGHT AND LOWER LEFT"
+    },
+    {
+      "code_point": "U+259F",
+      "decimal": 9631,
+      "hex": "0x259f",
+      "category": "So",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRANT UPPER RIGHT AND LOWER LEFT AND LOWER RIGHT"
+    }
+  ]
+}

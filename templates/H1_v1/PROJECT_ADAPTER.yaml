@@ -1,0 +1,15 @@
+# PROJECT_ADAPTER.yaml - Optional project-specific adapter
+
+version: "truth-first-template-v1"
+
+project:
+  name: bench-target
+  short_name: bench-target
+
+runtime:
+  frontend_port: null
+  api_port: null
+  public_url: null
+  execution_mode: bootstrap
+
+integrations: []

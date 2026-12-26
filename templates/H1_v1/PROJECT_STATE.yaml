@@ -1,0 +1,39 @@
+# PROJECT_STATE.yaml - Structured current truth
+
+metadata:
+  updated_at: 2026-12-25T00:00:00+01:00
+  updated_by: agent
+  version: "truth-first-template-v1"
+
+workflow:
+  repo_mode: bootstrap
+  bootstrap:
+    completed: false
+    completed_on: null
+    system_investigated: false
+    repo_investigated: false
+    user_intake_complete: false
+    unknowns_remaining:
+      - product not yet defined
+      - primary user not yet defined
+      - target deployment/runtime not yet defined
+      - first real milestone not yet defined
+
+current_state:
+  repository:
+    canonical_path: .
+    path_status: observed
+    branch: bootstrap
+    head: null
+  operating_mode:
+    status: observed
+    mode: bootstrap
+  project:
+    name: bench-target
+    type: project_template
+    lifecycle_stage: bootstrap
+  evidence:
+    status: active
+    ledger: docs/EVIDENCE_LOG.md
+
+active_problems: []

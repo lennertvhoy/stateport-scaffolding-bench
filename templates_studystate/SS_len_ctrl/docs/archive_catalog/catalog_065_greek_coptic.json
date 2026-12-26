@@ -1,0 +1,193 @@
+{
+  "block": "greek_coptic",
+  "catalog": "archive-065",
+  "entries": [
+    {
+      "category": "Lu",
+      "codepoint": "U+0370",
+      "name": "GREEK CAPITAL LETTER HETA"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0371",
+      "name": "GREEK SMALL LETTER HETA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0372",
+      "name": "GREEK CAPITAL LETTER ARCHAIC SAMPI"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0373",
+      "name": "GREEK SMALL LETTER ARCHAIC SAMPI"
+    },
+    {
+      "category": "Lm",
+      "codepoint": "U+0374",
+      "name": "GREEK NUMERAL SIGN"
+    },
+    {
+      "category": "Sk",
+      "codepoint": "U+0375",
+      "name": "GREEK LOWER NUMERAL SIGN"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0376",
+      "name": "GREEK CAPITAL LETTER PAMPHYLIAN DIGAMMA"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0377",
+      "name": "GREEK SMALL LETTER PAMPHYLIAN DIGAMMA"
+    },
+    {
+      "category": "Lm",
+      "codepoint": "U+037A",
+      "name": "GREEK YPOGEGRAMMENI"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+037B",
+      "name": "GREEK SMALL REVERSED LUNATE SIGMA SYMBOL"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+037C",
+      "name": "GREEK SMALL DOTTED LUNATE SIGMA SYMBOL"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+037D",
+      "name": "GREEK SMALL REVERSED DOTTED LUNATE SIGMA SYMBOL"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+037E",
+      "name": "GREEK QUESTION MARK"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+037F",
+      "name": "GREEK CAPITAL LETTER YOT"
+    },
+    {
+      "category": "Sk",
+      "codepoint": "U+0384",
+      "name": "GREEK TONOS"
+    },
+    {
+      "category": "Sk",
+      "codepoint": "U+0385",
+      "name": "GREEK DIALYTIKA TONOS"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0386",
+      "name": "GREEK CAPITAL LETTER ALPHA WITH TONOS"
+    },
+    {
+      "category": "Po",
+      "codepoint": "U+0387",
+      "name": "GREEK ANO TELEIA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0388",
+      "name": "GREEK CAPITAL LETTER EPSILON WITH TONOS"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0389",
+      "name": "GREEK CAPITAL LETTER ETA WITH TONOS"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+038A",
+      "name": "GREEK CAPITAL LETTER IOTA WITH TONOS"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+038C",
+      "name": "GREEK CAPITAL LETTER OMICRON WITH TONOS"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+038E",
+      "name": "GREEK CAPITAL LETTER UPSILON WITH TONOS"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+038F",
+      "name": "GREEK CAPITAL LETTER OMEGA WITH TONOS"
+    },
+    {
+      "category": "Ll",
+      "codepoint": "U+0390",
+      "name": "GREEK SMALL LETTER IOTA WITH DIALYTIKA AND TONOS"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0391",
+      "name": "GREEK CAPITAL LETTER ALPHA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0392",
+      "name": "GREEK CAPITAL LETTER BETA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0393",
+      "name": "GREEK CAPITAL LETTER GAMMA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0394",
+      "name": "GREEK CAPITAL LETTER DELTA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0395",
+      "name": "GREEK CAPITAL LETTER EPSILON"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0396",
+      "name": "GREEK CAPITAL LETTER ZETA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0397",
+      "name": "GREEK CAPITAL LETTER ETA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0398",
+      "name": "GREEK CAPITAL LETTER THETA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+0399",
+      "name": "GREEK CAPITAL LETTER IOTA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+039A",
+      "name": "GREEK CAPITAL LETTER KAPPA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+039B",
+      "name": "GREEK CAPITAL LETTER LAMDA"
+    },
+    {
+      "category": "Lu",
+      "codepoint": "U+039C",
+      "name": "GREEK CAPITAL LETTER MU"
+    }
+  ],
+  "kind": "unicode_reference_table",
+  "notes": "Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival lookup. Reference catalog entry for general archival l"
+}

@@ -1,0 +1,1117 @@
+{
+  "block": "General Punctuation",
+  "range": "U+2000..U+206F",
+  "count": 111,
+  "characters": [
+    {
+      "code_point": "U+2000",
+      "decimal": 8192,
+      "hex": "0x2000",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EN QUAD"
+    },
+    {
+      "code_point": "U+2001",
+      "decimal": 8193,
+      "hex": "0x2001",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EM QUAD"
+    },
+    {
+      "code_point": "U+2002",
+      "decimal": 8194,
+      "hex": "0x2002",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EN SPACE"
+    },
+    {
+      "code_point": "U+2003",
+      "decimal": 8195,
+      "hex": "0x2003",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EM SPACE"
+    },
+    {
+      "code_point": "U+2004",
+      "decimal": 8196,
+      "hex": "0x2004",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THREE-PER-EM SPACE"
+    },
+    {
+      "code_point": "U+2005",
+      "decimal": 8197,
+      "hex": "0x2005",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FOUR-PER-EM SPACE"
+    },
+    {
+      "code_point": "U+2006",
+      "decimal": 8198,
+      "hex": "0x2006",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SIX-PER-EM SPACE"
+    },
+    {
+      "code_point": "U+2007",
+      "decimal": 8199,
+      "hex": "0x2007",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FIGURE SPACE"
+    },
+    {
+      "code_point": "U+2008",
+      "decimal": 8200,
+      "hex": "0x2008",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PUNCTUATION SPACE"
+    },
+    {
+      "code_point": "U+2009",
+      "decimal": 8201,
+      "hex": "0x2009",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THIN SPACE"
+    },
+    {
+      "code_point": "U+200A",
+      "decimal": 8202,
+      "hex": "0x200a",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HAIR SPACE"
+    },
+    {
+      "code_point": "U+200B",
+      "decimal": 8203,
+      "hex": "0x200b",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ZERO WIDTH SPACE"
+    },
+    {
+      "code_point": "U+200C",
+      "decimal": 8204,
+      "hex": "0x200c",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ZERO WIDTH NON-JOINER"
+    },
+    {
+      "code_point": "U+200D",
+      "decimal": 8205,
+      "hex": "0x200d",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ZERO WIDTH JOINER"
+    },
+    {
+      "code_point": "U+200E",
+      "decimal": 8206,
+      "hex": "0x200e",
+      "category": "Cf",
+      "bidi": "L",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT-TO-RIGHT MARK"
+    },
+    {
+      "code_point": "U+200F",
+      "decimal": 8207,
+      "hex": "0x200f",
+      "category": "Cf",
+      "bidi": "R",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT-TO-LEFT MARK"
+    },
+    {
+      "code_point": "U+2010",
+      "decimal": 8208,
+      "hex": "0x2010",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HYPHEN"
+    },
+    {
+      "code_point": "U+2011",
+      "decimal": 8209,
+      "hex": "0x2011",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NON-BREAKING HYPHEN"
+    },
+    {
+      "code_point": "U+2012",
+      "decimal": 8210,
+      "hex": "0x2012",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FIGURE DASH"
+    },
+    {
+      "code_point": "U+2013",
+      "decimal": 8211,
+      "hex": "0x2013",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EN DASH"
+    },
+    {
+      "code_point": "U+2014",
+      "decimal": 8212,
+      "hex": "0x2014",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EM DASH"
+    },
+    {
+      "code_point": "U+2015",
+      "decimal": 8213,
+      "hex": "0x2015",
+      "category": "Pd",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HORIZONTAL BAR"
+    },
+    {
+      "code_point": "U+2016",
+      "decimal": 8214,
+      "hex": "0x2016",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE VERTICAL LINE"
+    },
+    {
+      "code_point": "U+2017",
+      "decimal": 8215,
+      "hex": "0x2017",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE LOW LINE"
+    },
+    {
+      "code_point": "U+2018",
+      "decimal": 8216,
+      "hex": "0x2018",
+      "category": "Pi",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT SINGLE QUOTATION MARK"
+    },
+    {
+      "code_point": "U+2019",
+      "decimal": 8217,
+      "hex": "0x2019",
+      "category": "Pf",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT SINGLE QUOTATION MARK"
+    },
+    {
+      "code_point": "U+201A",
+      "decimal": 8218,
+      "hex": "0x201a",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SINGLE LOW-9 QUOTATION MARK"
+    },
+    {
+      "code_point": "U+201B",
+      "decimal": 8219,
+      "hex": "0x201b",
+      "category": "Pi",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SINGLE HIGH-REVERSED-9 QUOTATION MARK"
+    },
+    {
+      "code_point": "U+201C",
+      "decimal": 8220,
+      "hex": "0x201c",
+      "category": "Pi",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT DOUBLE QUOTATION MARK"
+    },
+    {
+      "code_point": "U+201D",
+      "decimal": 8221,
+      "hex": "0x201d",
+      "category": "Pf",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT DOUBLE QUOTATION MARK"
+    },
+    {
+      "code_point": "U+201E",
+      "decimal": 8222,
+      "hex": "0x201e",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE LOW-9 QUOTATION MARK"
+    },
+    {
+      "code_point": "U+201F",
+      "decimal": 8223,
+      "hex": "0x201f",
+      "category": "Pi",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE HIGH-REVERSED-9 QUOTATION MARK"
+    },
+    {
+      "code_point": "U+2020",
+      "decimal": 8224,
+      "hex": "0x2020",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DAGGER"
+    },
+    {
+      "code_point": "U+2021",
+      "decimal": 8225,
+      "hex": "0x2021",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE DAGGER"
+    },
+    {
+      "code_point": "U+2022",
+      "decimal": 8226,
+      "hex": "0x2022",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BULLET"
+    },
+    {
+      "code_point": "U+2023",
+      "decimal": 8227,
+      "hex": "0x2023",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIANGULAR BULLET"
+    },
+    {
+      "code_point": "U+2024",
+      "decimal": 8228,
+      "hex": "0x2024",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ONE DOT LEADER"
+    },
+    {
+      "code_point": "U+2025",
+      "decimal": 8229,
+      "hex": "0x2025",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TWO DOT LEADER"
+    },
+    {
+      "code_point": "U+2026",
+      "decimal": 8230,
+      "hex": "0x2026",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HORIZONTAL ELLIPSIS"
+    },
+    {
+      "code_point": "U+2027",
+      "decimal": 8231,
+      "hex": "0x2027",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HYPHENATION POINT"
+    },
+    {
+      "code_point": "U+2028",
+      "decimal": 8232,
+      "hex": "0x2028",
+      "category": "Zl",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LINE SEPARATOR"
+    },
+    {
+      "code_point": "U+2029",
+      "decimal": 8233,
+      "hex": "0x2029",
+      "category": "Zp",
+      "bidi": "B",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PARAGRAPH SEPARATOR"
+    },
+    {
+      "code_point": "U+202A",
+      "decimal": 8234,
+      "hex": "0x202a",
+      "category": "Cf",
+      "bidi": "LRE",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT-TO-RIGHT EMBEDDING"
+    },
+    {
+      "code_point": "U+202B",
+      "decimal": 8235,
+      "hex": "0x202b",
+      "category": "Cf",
+      "bidi": "RLE",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT-TO-LEFT EMBEDDING"
+    },
+    {
+      "code_point": "U+202C",
+      "decimal": 8236,
+      "hex": "0x202c",
+      "category": "Cf",
+      "bidi": "PDF",
+      "combining": 0,
+      "mirrored": false,
+      "name": "POP DIRECTIONAL FORMATTING"
+    },
+    {
+      "code_point": "U+202D",
+      "decimal": 8237,
+      "hex": "0x202d",
+      "category": "Cf",
+      "bidi": "LRO",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT-TO-RIGHT OVERRIDE"
+    },
+    {
+      "code_point": "U+202E",
+      "decimal": 8238,
+      "hex": "0x202e",
+      "category": "Cf",
+      "bidi": "RLO",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT-TO-LEFT OVERRIDE"
+    },
+    {
+      "code_point": "U+202F",
+      "decimal": 8239,
+      "hex": "0x202f",
+      "category": "Zs",
+      "bidi": "CS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NARROW NO-BREAK SPACE"
+    },
+    {
+      "code_point": "U+2030",
+      "decimal": 8240,
+      "hex": "0x2030",
+      "category": "Po",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PER MILLE SIGN"
+    },
+    {
+      "code_point": "U+2031",
+      "decimal": 8241,
+      "hex": "0x2031",
+      "category": "Po",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PER TEN THOUSAND SIGN"
+    },
+    {
+      "code_point": "U+2032",
+      "decimal": 8242,
+      "hex": "0x2032",
+      "category": "Po",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "PRIME"
+    },
+    {
+      "code_point": "U+2033",
+      "decimal": 8243,
+      "hex": "0x2033",
+      "category": "Po",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE PRIME"
+    },
+    {
+      "code_point": "U+2034",
+      "decimal": 8244,
+      "hex": "0x2034",
+      "category": "Po",
+      "bidi": "ET",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRIPLE PRIME"
+    },
+    {
+      "code_point": "U+2035",
+      "decimal": 8245,
+      "hex": "0x2035",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REVERSED PRIME"
+    },
+    {
+      "code_point": "U+2036",
+      "decimal": 8246,
+      "hex": "0x2036",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REVERSED DOUBLE PRIME"
+    },
+    {
+      "code_point": "U+2037",
+      "decimal": 8247,
+      "hex": "0x2037",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REVERSED TRIPLE PRIME"
+    },
+    {
+      "code_point": "U+2038",
+      "decimal": 8248,
+      "hex": "0x2038",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CARET"
+    },
+    {
+      "code_point": "U+2039",
+      "decimal": 8249,
+      "hex": "0x2039",
+      "category": "Pi",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SINGLE LEFT-POINTING ANGLE QUOTATION MARK"
+    },
+    {
+      "code_point": "U+203A",
+      "decimal": 8250,
+      "hex": "0x203a",
+      "category": "Pf",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "SINGLE RIGHT-POINTING ANGLE QUOTATION MARK"
+    },
+    {
+      "code_point": "U+203B",
+      "decimal": 8251,
+      "hex": "0x203b",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REFERENCE MARK"
+    },
+    {
+      "code_point": "U+203C",
+      "decimal": 8252,
+      "hex": "0x203c",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE EXCLAMATION MARK"
+    },
+    {
+      "code_point": "U+203D",
+      "decimal": 8253,
+      "hex": "0x203d",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INTERROBANG"
+    },
+    {
+      "code_point": "U+203E",
+      "decimal": 8254,
+      "hex": "0x203e",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "OVERLINE"
+    },
+    {
+      "code_point": "U+203F",
+      "decimal": 8255,
+      "hex": "0x203f",
+      "category": "Pc",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "UNDERTIE"
+    },
+    {
+      "code_point": "U+2040",
+      "decimal": 8256,
+      "hex": "0x2040",
+      "category": "Pc",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CHARACTER TIE"
+    },
+    {
+      "code_point": "U+2041",
+      "decimal": 8257,
+      "hex": "0x2041",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CARET INSERTION POINT"
+    },
+    {
+      "code_point": "U+2042",
+      "decimal": 8258,
+      "hex": "0x2042",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ASTERISM"
+    },
+    {
+      "code_point": "U+2043",
+      "decimal": 8259,
+      "hex": "0x2043",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "HYPHEN BULLET"
+    },
+    {
+      "code_point": "U+2044",
+      "decimal": 8260,
+      "hex": "0x2044",
+      "category": "Sm",
+      "bidi": "CS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FRACTION SLASH"
+    },
+    {
+      "code_point": "U+2045",
+      "decimal": 8261,
+      "hex": "0x2045",
+      "category": "Ps",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "LEFT SQUARE BRACKET WITH QUILL"
+    },
+    {
+      "code_point": "U+2046",
+      "decimal": 8262,
+      "hex": "0x2046",
+      "category": "Pe",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": true,
+      "name": "RIGHT SQUARE BRACKET WITH QUILL"
+    },
+    {
+      "code_point": "U+2047",
+      "decimal": 8263,
+      "hex": "0x2047",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOUBLE QUESTION MARK"
+    },
+    {
+      "code_point": "U+2048",
+      "decimal": 8264,
+      "hex": "0x2048",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUESTION EXCLAMATION MARK"
+    },
+    {
+      "code_point": "U+2049",
+      "decimal": 8265,
+      "hex": "0x2049",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "EXCLAMATION QUESTION MARK"
+    },
+    {
+      "code_point": "U+204A",
+      "decimal": 8266,
+      "hex": "0x204a",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TIRONIAN SIGN ET"
+    },
+    {
+      "code_point": "U+204B",
+      "decimal": 8267,
+      "hex": "0x204b",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REVERSED PILCROW SIGN"
+    },
+    {
+      "code_point": "U+204C",
+      "decimal": 8268,
+      "hex": "0x204c",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK LEFTWARDS BULLET"
+    },
+    {
+      "code_point": "U+204D",
+      "decimal": 8269,
+      "hex": "0x204d",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "BLACK RIGHTWARDS BULLET"
+    },
+    {
+      "code_point": "U+204E",
+      "decimal": 8270,
+      "hex": "0x204e",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LOW ASTERISK"
+    },
+    {
+      "code_point": "U+204F",
+      "decimal": 8271,
+      "hex": "0x204f",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "REVERSED SEMICOLON"
+    },
+    {
+      "code_point": "U+2050",
+      "decimal": 8272,
+      "hex": "0x2050",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "CLOSE UP"
+    },
+    {
+      "code_point": "U+2051",
+      "decimal": 8273,
+      "hex": "0x2051",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TWO ASTERISKS ALIGNED VERTICALLY"
+    },
+    {
+      "code_point": "U+2052",
+      "decimal": 8274,
+      "hex": "0x2052",
+      "category": "Sm",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "COMMERCIAL MINUS SIGN"
+    },
+    {
+      "code_point": "U+2053",
+      "decimal": 8275,
+      "hex": "0x2053",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "SWUNG DASH"
+    },
+    {
+      "code_point": "U+2054",
+      "decimal": 8276,
+      "hex": "0x2054",
+      "category": "Pc",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INVERTED UNDERTIE"
+    },
+    {
+      "code_point": "U+2055",
+      "decimal": 8277,
+      "hex": "0x2055",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FLOWER PUNCTUATION MARK"
+    },
+    {
+      "code_point": "U+2056",
+      "decimal": 8278,
+      "hex": "0x2056",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "THREE DOT PUNCTUATION"
+    },
+    {
+      "code_point": "U+2057",
+      "decimal": 8279,
+      "hex": "0x2057",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "QUADRUPLE PRIME"
+    },
+    {
+      "code_point": "U+2058",
+      "decimal": 8280,
+      "hex": "0x2058",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FOUR DOT PUNCTUATION"
+    },
+    {
+      "code_point": "U+2059",
+      "decimal": 8281,
+      "hex": "0x2059",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FIVE DOT PUNCTUATION"
+    },
+    {
+      "code_point": "U+205A",
+      "decimal": 8282,
+      "hex": "0x205a",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TWO DOT PUNCTUATION"
+    },
+    {
+      "code_point": "U+205B",
+      "decimal": 8283,
+      "hex": "0x205b",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FOUR DOT MARK"
+    },
+    {
+      "code_point": "U+205C",
+      "decimal": 8284,
+      "hex": "0x205c",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "DOTTED CROSS"
+    },
+    {
+      "code_point": "U+205D",
+      "decimal": 8285,
+      "hex": "0x205d",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "TRICOLON"
+    },
+    {
+      "code_point": "U+205E",
+      "decimal": 8286,
+      "hex": "0x205e",
+      "category": "Po",
+      "bidi": "ON",
+      "combining": 0,
+      "mirrored": false,
+      "name": "VERTICAL FOUR DOTS"
+    },
+    {
+      "code_point": "U+205F",
+      "decimal": 8287,
+      "hex": "0x205f",
+      "category": "Zs",
+      "bidi": "WS",
+      "combining": 0,
+      "mirrored": false,
+      "name": "MEDIUM MATHEMATICAL SPACE"
+    },
+    {
+      "code_point": "U+2060",
+      "decimal": 8288,
+      "hex": "0x2060",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "WORD JOINER"
+    },
+    {
+      "code_point": "U+2061",
+      "decimal": 8289,
+      "hex": "0x2061",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FUNCTION APPLICATION"
+    },
+    {
+      "code_point": "U+2062",
+      "decimal": 8290,
+      "hex": "0x2062",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INVISIBLE TIMES"
+    },
+    {
+      "code_point": "U+2063",
+      "decimal": 8291,
+      "hex": "0x2063",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INVISIBLE SEPARATOR"
+    },
+    {
+      "code_point": "U+2064",
+      "decimal": 8292,
+      "hex": "0x2064",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INVISIBLE PLUS"
+    },
+    {
+      "code_point": "U+2066",
+      "decimal": 8294,
+      "hex": "0x2066",
+      "category": "Cf",
+      "bidi": "LRI",
+      "combining": 0,
+      "mirrored": false,
+      "name": "LEFT-TO-RIGHT ISOLATE"
+    },
+    {
+      "code_point": "U+2067",
+      "decimal": 8295,
+      "hex": "0x2067",
+      "category": "Cf",
+      "bidi": "RLI",
+      "combining": 0,
+      "mirrored": false,
+      "name": "RIGHT-TO-LEFT ISOLATE"
+    },
+    {
+      "code_point": "U+2068",
+      "decimal": 8296,
+      "hex": "0x2068",
+      "category": "Cf",
+      "bidi": "FSI",
+      "combining": 0,
+      "mirrored": false,
+      "name": "FIRST STRONG ISOLATE"
+    },
+    {
+      "code_point": "U+2069",
+      "decimal": 8297,
+      "hex": "0x2069",
+      "category": "Cf",
+      "bidi": "PDI",
+      "combining": 0,
+      "mirrored": false,
+      "name": "POP DIRECTIONAL ISOLATE"
+    },
+    {
+      "code_point": "U+206A",
+      "decimal": 8298,
+      "hex": "0x206a",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INHIBIT SYMMETRIC SWAPPING"
+    },
+    {
+      "code_point": "U+206B",
+      "decimal": 8299,
+      "hex": "0x206b",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ACTIVATE SYMMETRIC SWAPPING"
+    },
+    {
+      "code_point": "U+206C",
+      "decimal": 8300,
+      "hex": "0x206c",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "INHIBIT ARABIC FORM SHAPING"
+    },
+    {
+      "code_point": "U+206D",
+      "decimal": 8301,
+      "hex": "0x206d",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "ACTIVATE ARABIC FORM SHAPING"
+    },
+    {
+      "code_point": "U+206E",
+      "decimal": 8302,
+      "hex": "0x206e",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NATIONAL DIGIT SHAPES"
+    },
+    {
+      "code_point": "U+206F",
+      "decimal": 8303,
+      "hex": "0x206f",
+      "category": "Cf",
+      "bidi": "BN",
+      "combining": 0,
+      "mirrored": false,
+      "name": "NOMINAL DIGIT SHAPES"
+    }
+  ]
+}
