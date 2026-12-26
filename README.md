@@ -16,7 +16,7 @@ python3 -m venv .venv
 
 Open `results/reproduced/analysis/summary_report.md` for the main tables. The same directory contains machine-readable results and six charts in PNG and SVG formats. Under `results/reproduced/` you also get
 
-- `scorecards/gut_feelings_report_en.md` and `scorecards/gut_feelings_report_nl.md`, which evaluate ten claims about agent behavior in English and Dutch
+- `scorecards/gut_feelings_report_en.md` and `scorecards/gut_feelings_report_nl.md`, which evaluate ten claims in English and Dutch, plus the seventh chart in PNG and SVG
 - `ps_ab.md` and `ss_ab.md`, which compare the original templates with shorter versions
 - `c2_sign_flip.json`, which gives an exact sensitivity check for the four-task comparison below.
 
@@ -33,6 +33,32 @@ The main analysis covers **298 trials**. Seven cloud models ran 146 interactive 
 - **The estimate for longer instructions depends on the statistical test.** On ProjectState, switching from a bare repository to lengthy instructions changed hidden scores by 2.29 percentage points less for the lower capability group than for the frontier group. Across 20 matched comparisons on four tasks, the 95% bootstrap interval was −3.60 to −0.56 points, with Holm-adjusted p = 0.0344. Flipping the sign of each task’s contribution in all 16 possible combinations gives a two-sided p = 0.25 (the simulation estimate was 0.2477). With so few tasks, treat this finding as tentative.
 - **Local repairs rarely completed.** One of 96 runs completed and passed visible tests. None passed the hidden checks. In 65 runs the agent cycled between two states, and 40 reached an output limit.
 - **Equal scores can hide different failures.** In one of 219 equal-score comparisons, both versions passed 11 of 12 checks but failed different cases. In a separate proof task, two proof checkers accepted all eight submissions and rejected three deliberately faulty controls.
+
+## Trace one failure back to the prompt
+
+Start with [line 2 of the saved study runs](measurements/ss_conv.jsonl#L2). From the repository root, print just the fields you need.
+
+```bash
+.venv/bin/python - <<'PY'
+import json
+from pathlib import Path
+
+row = json.loads(Path("measurements/ss_conv.jsonl").read_text().splitlines()[1])
+print(row["task_id"], row["valid_completed"], row["visible_pass"])
+print(row["hidden_passed"], "of", row["hidden_total"])
+for name, outcome in row["hidden_case_outcomes"].items():
+    if outcome == "fail":
+        print(name, row["assessment_failure_line"])
+PY
+```
+
+1. This assessment run finished, passed the visible tests and passed 11 of 12 hidden checks. The failed test name mentions future attempts. [Line 287](tasks/studystate/ss-02_assessment_guard/grader/test_hidden.py#L282-L299) already checked those. Follow the saved line number, **298**, to the second use of `a1`. The test expected `ValidationError` when the same attempt identifier came back with a different score.
+2. The [cloud runner](scripts/run_phase2_matrix.py#L682-L694) used [`prompt_raw`](tasks/studystate/ss-02_assessment_guard/task.json#L6). Search that field for `option_id` and `attempt_id`. Which one had to be unique?
+3. Try writing the missing rule. For example, “If an attempt identifier has already been recorded, raise `ValidationError` and keep the original score.” Testing that change requires new runs. The saved results cannot tell you how agents would respond.
+
+## Reading the local charts
+
+Figure 4 uses 64 project runs. Only one finished, passing one of six hidden checks. Figure 5 adds 32 study runs to the local group. On the left, **1/1** means the only completed local run with a visible pass failed hidden checks. Three configurations had no such visible pass, so their rates are unavailable. The right panel includes unfinished runs. Rows 4–6 of the separate scorecard count unfinished runs as zero for scores and passes. Its precision comparison uses matched runs at each setting, even when none finished at that setting.
 
 ## Comparing shorter templates
 

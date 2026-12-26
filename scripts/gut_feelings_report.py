@@ -1552,9 +1552,9 @@ def eval_gf04(
             f"regelprompt (`overscaffolded`, n={over_raw_itt['n_pairs']}) {over_raw_itt['hidden_score_delta_pp']:+.1f} procentpunt "
             f"(95%-BI [{over_raw_itt['hidden_score_ci_pp'][0]:+.1f}, {over_raw_itt['hidden_score_ci_pp'][1]:+.1f}]) geeft, en tegenover "
             f"evenveel neutrale tekst (`S_len_ctrl_prompt`) nog {over_len_itt['hidden_score_delta_pp']:+.1f} procentpunt. "
-            f"Bij de zwakste modellen (2-bit `Q2_K` en `DeepSeek-6.7B`) blijft de beste prompt onder "
-            f"{max(_val_or(d['hidden_score_itt_mean'], 0.0) for d in weak_arms.values())*100:.1f}% gemiddelde verborgen score: "
-            f"korte uitleg helpt iets, maar lange regels redden een te zwak model niet."
+            f"Bij de zwakste modellen (2-bit `Q2_K` en `DeepSeek-6.7B`) bedraagt de hoogste gemiddelde score op de verborgen tests "
+            f"{max(_val_or(d['hidden_score_itt_mean'], 0.0) for d in weak_arms.values())*100:.1f}%. "
+            f"Ook een afgebroken poging telt hier als nul."
         )
         expl_en = (
             f"Across local 7B coding models (intent-to-treat, scoring endogenous timeouts/failures as 0%), a concise `curated` prompt "
@@ -1564,8 +1564,8 @@ def eval_gf04(
             f"(95% CI [{over_raw_itt['hidden_score_ci_pp'][0]:+.1f}, {over_raw_itt['hidden_score_ci_pp'][1]:+.1f}]) and "
             f"{over_len_itt['hidden_score_delta_pp']:+.1f} pp vs character-matched neutral text (`S_len_ctrl_prompt`). "
             f"For the weakest local models (`Q2_K` and `DeepSeek-6.7B`), even the best prompt arm peaks at "
-            f"{max((d['hidden_score_itt_mean'] or 0.0) for d in weak_arms.values())*100:.1f}% mean hidden score: concise clarity helps modestly, "
-            f"but longer governance instructions do not rescue an under-powered model."
+            f"{max((d['hidden_score_itt_mean'] or 0.0) for d in weak_arms.values())*100:.1f}% mean hidden score. "
+            f"An incomplete run contributes zero to this average."
         )
 
     return {
@@ -1744,6 +1744,9 @@ def eval_gf05(
         jt = pri["jonckheere_terpstra"]
         p_txt_full = _fmt_p_eq(jt.get("p_value"))
         expl_nl = (
+            f"Een afgebroken run telt hier als nul. Ook de pogingen in die runs tellen mee. "
+            f"Voltooid bij 2, 4 en 8 bit respectievelijk {q2['n_valid']}/{q2['n_itt']}, "
+            f"{q4['n_valid']}/{q4['n_itt']} en {q8['n_valid']}/{q8['n_itt']}. "
             f"Op exact dezelfde taken en prompts voor `Qwen2.5-Coder-7B` (n={pri['n_complete_3way_blocks']} volledige drietallen) "
             f"haalt 8-bit (`Q8_0`) gemiddeld {q8['hidden_score_itt_mean']*100:.1f}% verborgen score ({q8['attempts_mean']:.1f} pogingen), "
             f"4-bit (`Q4_K_M`) {q4['hidden_score_itt_mean']*100:.1f}% ({q4['attempts_mean']:.1f} pogingen) en 2-bit (`Q2_K`) "
@@ -1753,7 +1756,10 @@ def eval_gf05(
             f"(Jonckheere-Terpstra trend z={jt['z_stat']:.2f}, {p_txt_full})."
         )
         expl_en = (
-            f"Across {pri['n_complete_3way_blocks']} complete 3-way matched blocks on identical `Qwen2.5-Coder-7B` tasks, "
+            f"Unfinished runs score zero here and their attempts count toward the averages. "
+            f"At 2, 4 and 8 bits, respectively, {q2['n_valid']}/{q2['n_itt']}, "
+            f"{q4['n_valid']}/{q4['n_itt']} and {q8['n_valid']}/{q8['n_itt']} runs finished. "
+            f"Across {pri['n_complete_3way_blocks']} matched sets of three runs on identical `Qwen2.5-Coder-7B` tasks, "
             f"8-bit (`Q8_0`) averages {q8['hidden_score_itt_mean']*100:.1f}% hidden score ({q8['attempts_mean']:.1f} attempts), "
             f"4-bit (`Q4_K_M`) reaches {q4['hidden_score_itt_mean']*100:.1f}% ({q4['attempts_mean']:.1f} attempts), and 2-bit (`Q2_K`) "
             f"drops to {q2['hidden_score_itt_mean']*100:.1f}% ({q2['attempts_mean']:.1f} attempts, completion rate "
@@ -2806,8 +2812,10 @@ def render_scorecard_chart(
 ) -> list[str]:
     plt.rcParams.update(
         {
-            "font.family": "DejaVu Sans",
+            "font.family": "sans-serif",
+            "font.sans-serif": ["DejaVu Sans"],
             "svg.fonttype": "none",
+            "svg.hashsalt": "stateport-phase2",
             "figure.facecolor": "#FFFFFF",
             "savefig.facecolor": "#FFFFFF",
         }
@@ -2969,19 +2977,23 @@ def render_scorecard_chart(
 
     # Footer
     footer = (
-        "Methodiek: enkel voltooide Fase-2 runs tellen mee voor pass en E4-schijngroen. Externe onderbrekingen worden uitgesloten; "
-        "'WACHT OP DATA' betekent dat het vooraf vastgelegde minimum aantal metingen nog niet bereikt is."
+        "Rij 3 telt alleen voltooide runs die de zichtbare tests doorstonden. In rijen 4 tot 6 krijgen afgebroken runs nul punten. "
+        "Externe onderbrekingen tellen nergens mee."
         if use_nl
-        else "Methodology: only valid completed Phase 2 runs count toward pass or E4 green-lie rates. External interruptions are excluded; "
-        "'PENDING DATA' means the pre-registered minimum sample size has not yet been reached."
+        else "Row 3 uses completed runs that passed visible tests. Rows 4–6 count incomplete runs as zero for scores and passes. "
+        "External interruptions are excluded throughout."
     )
     ax.text(0.015, 0.34, footer, ha="left", va="center", fontsize=7.7, color=PALETTE["slate"])
 
     out_dir.mkdir(parents=True, exist_ok=True)
     saved: list[str] = []
-    for ext, kwargs in (("png", {"dpi": 200}), ("svg", {})):
+    for ext, kwargs in (("png", {"dpi": 200}), ("svg", {"metadata": {"Date": None}})):
         p = out_dir / f"chart_gut_feelings_scorecard.{ext}"
         fig.savefig(p, bbox_inches="tight", pad_inches=0.14, **kwargs)
+        if ext == "svg":
+            # Matplotlib leaves spaces at the ends of SVG path coordinates.
+            lines = p.read_text(encoding="utf-8").splitlines()
+            p.write_text("".join(line.rstrip() + "\n" for line in lines), encoding="utf-8")
         saved.append(str(p))
     plt.close(fig)
     return saved

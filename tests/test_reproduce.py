@@ -29,6 +29,26 @@ def test_published_results(monkeypatch, tmp_path):
     report = load("analysis/summary_report.json")
     assert sum(report["meta"]["row_counts"].values()) == 298
     assert len(list((tmp_path / "analysis").glob("chart*.png"))) == 6
+
+    def chart_text(number):
+        from xml.etree import ElementTree
+
+        chart = next((tmp_path / "analysis").glob(f"chart{number}_*.svg"))
+        return [" ".join("".join(t.itertext()).split())
+                for t in ElementTree.parse(chart).iterfind(".//{*}text")]
+
+    precision = chart_text(4)
+    assert precision.count("0/16 (0.00%)") == 3
+    assert "1/16 (6.25%)" in precision
+    assert precision.count("Unavailable") == 9
+    assert precision.count("n=0 —") == 15
+    assert "n=1 16.7%" in precision and "0/1 (0.0%)" in precision
+    failure = chart_text(5)
+    assert failure.count("n=0 · unavailable") == 3
+    assert failure.count("n=24") == 4
+    assert "0/6 (0.0%)" in failure and "1/1 (100.0%)" in failure
+    assert "11/30 (36.7%)" in failure and "3/13 (23.1%)" in failure
+
     cloud = [r for r in report["accuracy_e4_table"] if r["protocol_surface"] == "conversation"]
     assert sum(r["n_valid"] for r in cloud) == 138
     assert sum(r["e4_vis_valid"]["k"] for r in cloud) == 36
@@ -78,3 +98,63 @@ def test_assessment_line_attribution():
     failed["assessment_failure_line"] = 287
     with pytest.raises(ValueError, match="duplicate attempt"):
         reproduce.check_assessment(rows)
+
+
+def test_saved_example_matches_prompt_and_grader():
+    task = reproduce.ROOT / "tasks/studystate/ss-02_assessment_guard"
+    prompt = json.loads((task / "task.json").read_text())["prompt_raw"]
+    assert "unique non-empty `option_id`" in prompt
+    assert "attempt_id" not in prompt
+    row = json.loads((reproduce.DATA / "ss_conv.jsonl").read_text().splitlines()[1])
+    assert row["task_id"] == task.name and row["valid_completed"] and row["visible_pass"]
+    assert (row["hidden_passed"], row["hidden_total"]) == (11, 12)
+    case = "test_evidence_rules_min_attempts_mean_latest_and_future_attempts"
+    assert row["hidden_case_outcomes"][case] == "fail"
+    assert row["assessment_failure_line"] == 298
+    lines = (task / "grader/test_hidden.py").read_text().splitlines()
+    assert "pytest.raises(ValidationError)" in lines[297]
+    assert 'EvidenceAttempt("a1"' in lines[298]
+
+
+def test_empty_groups_do_not_get_bars(monkeypatch, tmp_path):
+    phase = reproduce.phase2
+    rows = [
+        dict(protocol_surface="coding", model_key="a", run_state="timeout"),
+        dict(protocol_surface="coding", model_key="b", run_state="completed",
+             valid_completed=True, visible_pass=False, hidden_pass=False),
+        dict(protocol_surface="coding", model_key="c", run_state="completed",
+             valid_completed=True, visible_pass=True, hidden_pass=True),
+        dict(protocol_surface="coding", model_key="d", run_state="infra_error"),
+    ]
+    monkeypatch.setattr(phase, "save_chart", lambda fig, *_: fig)
+    fig = phase.make_chart5_e4_and_failures(rows, tmp_path)
+    left, right = fig.axes
+    assert [t.get_text() for t in left.texts].count("n=0 · unavailable") == 3
+    assert [bar.get_width() for bar in left.patches] == [0]
+    assert [t.get_text() for t in right.get_yticklabels()] == ["n=1", "n=1", "n=1", "n=0"]
+    assert any(t.get_text() == "Unavailable" for t in right.texts)
+    phase.plt.close(fig)
+
+
+def test_chart_denominators_match_every_published_model(monkeypatch, tmp_path):
+    phase = reproduce.phase2
+    groups = {}
+    for track in ("ps", "ss"):
+        for surface in ("conv", "coding"):
+            path = reproduce.DATA / f"{track}_{surface}.jsonl"
+            for row in map(json.loads, path.read_text().splitlines()):
+                groups.setdefault(row["model_key"], []).append(row)
+    rows = [r for group in groups.values() for r in group]
+    monkeypatch.setattr(phase, "save_chart", lambda fig, *_: fig)
+    fig = phase.make_chart5_e4_and_failures(rows, tmp_path)
+    left, right = fig.axes
+    assert len(left.texts) == len(groups) == 11
+    for model, records in groups.items():
+        name = phase.MODEL_SHORT[model].replace("\n", " ")
+        i = next(i for i, t in enumerate(left.get_yticklabels()) if t.get_text().endswith(name))
+        passed = [r for r in records if r["valid_completed"] and r["visible_pass"]]
+        failed = sum(not r["hidden_pass"] for r in passed)
+        expected = f"{failed}/{len(passed)}  ({failed/len(passed):.1%})" if passed else "n=0 · unavailable"
+        assert left.texts[i].get_text() == expected
+        assert right.get_yticklabels()[i].get_text() == f"n={len(records)}"
+    phase.plt.close(fig)

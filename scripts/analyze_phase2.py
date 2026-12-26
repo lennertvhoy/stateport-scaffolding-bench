@@ -168,7 +168,8 @@ LOCAL_MODEL_ORDER = [
 def configure_matplotlib() -> None:
     plt.rcParams.update(
         {
-            "font.family": "DejaVu Sans",
+            "font.family": "sans-serif",
+            "font.sans-serif": ["DejaVu Sans"],
             "font.size": 9.5,
             "axes.titlesize": 11,
             "axes.titleweight": "bold",
@@ -192,6 +193,7 @@ def configure_matplotlib() -> None:
             "figure.facecolor": "#FFFFFF",
             "savefig.facecolor": "#FFFFFF",
             "svg.fonttype": "none",
+            "svg.hashsalt": "stateport-phase2",
         }
     )
 
@@ -199,9 +201,13 @@ def configure_matplotlib() -> None:
 def save_chart(fig: plt.Figure, out_dir: Path, stem: str) -> list[str]:
     out_dir.mkdir(parents=True, exist_ok=True)
     paths = []
-    for ext, kwargs in (("png", {"dpi": 200}), ("svg", {})):
+    for ext, kwargs in (("png", {"dpi": 200}), ("svg", {"metadata": {"Date": None}})):
         p = out_dir / f"{stem}.{ext}"
         fig.savefig(p, bbox_inches="tight", pad_inches=0.18, **kwargs)
+        if ext == "svg":
+            # Matplotlib leaves spaces at the ends of SVG path coordinates.
+            lines = p.read_text(encoding="utf-8").splitlines()
+            p.write_text("".join(line.rstrip() + "\n" for line in lines), encoding="utf-8")
         paths.append(str(p))
     plt.close(fig)
     return paths
@@ -1848,13 +1854,15 @@ def _plot_crossover_panel(
         osc_n = sum(1 for r in non_exog if r.get("oscillation_2cycle"))
         to_n = sum(1 for r in non_exog if r.get("timed_out") or r.get("run_state") == "timeout")
         xs = np.arange(len(order), dtype=float)
+        counts = []
         itt_means = []
         for tr in order:
             tr_rows = [r for r in non_exog if r["treatment"] == tr]
-            itt_means.append(float(np.mean([float(r.get("hidden_score") or 0.0) * 100.0 for r in tr_rows])) if tr_rows else 0.0)
+            counts.append(len(tr_rows))
+            itt_means.append(0.0 if tr_rows else np.nan)
         bars = ax.bar(xs, itt_means, width=0.52, color=PALETTE["slate"], alpha=0.75)
-        for b, v in zip(bars, itt_means):
-            ax.text(b.get_x() + b.get_width() / 2, v + 2.5, f"{v:.0f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=PALETTE["charcoal"])
+        for i, (b, v) in enumerate(zip(bars, itt_means)):
+            ax.text(b.get_x() + b.get_width() / 2, 2.5, "Unavailable" if np.isnan(v) else f"n={counts[i]} · {v:.0f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=PALETTE["charcoal"])
         ax.text(
             0.5, 0.52,
             f"0/{len(non_exog)} completed (ITT = 0%)\n{osc_n}/{len(non_exog)} 2-cycle oscillation · {to_n}/{len(non_exog)} timeout",
@@ -1868,13 +1876,10 @@ def _plot_crossover_panel(
         ax.set_ylabel("Mean Hidden Test Score (%)")
         return
 
+    priority = ["gemini-4-neon-high", "gemini-helium-high"] + LOCAL_MODEL_ORDER
     models = sorted(
         {str(r["model_key"]) for r in valid},
-        key=lambda m: (
-            ["gemini-4-neon-high", "gemini-helium-high"] + LOCAL_MODEL_ORDER
-        ).index(m)
-        if m in (["gemini-4-neon-high", "gemini-helium-high"] + LOCAL_MODEL_ORDER)
-        else 99,
+        key=lambda m: (priority.index(m) if m in priority else len(priority), m),
     )
     xs = np.arange(len(order), dtype=float)
     n_m = len(models)
@@ -1891,11 +1896,11 @@ def _plot_crossover_panel(
                 se = float(np.std(vals, ddof=1)) / math.sqrt(len(vals))
                 half = Z_95 * se
             else:
-                half = 0.0
+                half = np.nan
             plot_x.append(xi + offsets[mi])
             means.append(m_val)
-            lows.append(max(0.0, m_val - max(0.0, half)))
-            highs.append(min(100.0, m_val + max(0.0, half)))
+            lows.append(max(0.0, m_val - half) if len(vals) >= 2 else np.nan)
+            highs.append(min(100.0, m_val + half) if len(vals) >= 2 else np.nan)
         if not plot_x:
             continue
         color = MODEL_COLORS.get(model, PALETTE["slate"])
@@ -1915,6 +1920,10 @@ def _plot_crossover_panel(
             alpha=0.95,
         )
 
+    if len(valid) == 1:
+        subtitle = f"1 of {len(non_exog)} completed · no interval available"
+    else:
+        subtitle += f" · {len(valid)}/{len(non_exog)} completed"
     ax.set_title(f"{title}\n{subtitle}", pad=8, fontsize=10.2)
     ax.set_xticks(xs)
     ax.set_xticklabels([TREAT_SHORT_LABELS.get(t, t) for t in order], fontsize=8.3)
@@ -1965,7 +1974,7 @@ def make_chart1_crossover(
         0.5,
         -0.015,
         "Note: Conversation and coding repair-loop surfaces use distinct execution loops and are never pooled. "
-        "Error bars show 95% confidence intervals over completed trials.",
+        "Intervals use at least two completions. ITT counts unfinished runs as zero.",
         ha="center",
         fontsize=8.3,
         color=PALETTE["slate"],
@@ -1980,15 +1989,15 @@ def make_chart2_historical(
 ) -> list[str]:
     fig, axes = plt.subplots(1, 2, figsize=(13.2, 5.2))
     fig.suptitle(
-        "Historical Evolution: Rigor Migrating From Prose Ceremony Into Executable Verifiers",
+        "How the mix of files changed across template versions",
         fontsize=13.5,
         fontweight="bold",
         y=0.99,
     )
 
-    for ax, key, title, peak_lbl in (
-        (axes[0], "projectstate", "ProjectState Template (H1 → H2 → H3)", "H2_v5"),
-        (axes[1], "studystate", "StudyState Template (v0.1 → pre-v6 → v0.15.2)", "pre-v6-core"),
+    for ax, key, title in (
+        (axes[0], "projectstate", "ProjectState Template (H1 → H2 → H3)"),
+        (axes[1], "studystate", "StudyState Template (v0.1 → pre-v6 → v0.15.2)"),
     ):
         pts = curves.get(key, [])
         if not pts:
@@ -2003,7 +2012,7 @@ def make_chart2_historical(
 
         w = 0.56
         ax.bar(x, prose_pct, width=w, color=PALETTE["orange"], alpha=0.88, label="Prose files (.md / .yaml)")
-        ax.bar(x, script_pct, bottom=prose_pct, width=w, color=PALETTE["blue"], alpha=0.90, label="Executable Python verifiers")
+        ax.bar(x, script_pct, bottom=prose_pct, width=w, color=PALETTE["blue"], alpha=0.90, label="Python scripts")
         ax.bar(
             x,
             other_pct,
@@ -2030,10 +2039,10 @@ def make_chart2_historical(
         ax2 = ax.twinx()
         ax2.spines["top"].set_visible(False)
         ax2.spines["right"].set_color(PALETTE["vermilion"])
-        ax2.plot(x, agents_kb, color=PALETTE["vermilion"], marker="D", linewidth=2.2, markersize=6.5, label="AGENTS.md size (KB)")
+        ax2.plot(x, agents_kb, color=PALETTE["vermilion"], marker="D", linewidth=2.2, markersize=6.5, label="AGENTS.md size (KiB)")
         max_kb = max(agents_kb) * 1.38
         ax2.set_ylim(0, max(10.0, max_kb))
-        ax2.set_ylabel("AGENTS.md Auto-Loaded Size (KB)", color=PALETTE["vermilion"])
+        ax2.set_ylabel("AGENTS.md Auto-Loaded Size (KiB)", color=PALETTE["vermilion"])
         ax2.tick_params(axis="y", colors=PALETTE["vermilion"])
         for xi, kb, p in zip(x, agents_kb, pts):
             y_frac = kb / max(10.0, max_kb)
@@ -2052,7 +2061,7 @@ def make_chart2_historical(
             ax2.text(
                 xi,
                 kb + offset_y,
-                f"{kb:.1f} KB",
+                f"{kb:.1f} KiB",
                 ha="center",
                 va=va_mode,
                 fontsize=7.8,
@@ -2060,11 +2069,11 @@ def make_chart2_historical(
                 color=PALETTE["vermilion"],
                 bbox=dict(boxstyle="round,pad=0.16", facecolor="white", edgecolor="#F2C6B0", linewidth=0.5, alpha=0.92),
             )
-            if p["label"] == peak_lbl:
+            if p["total_bytes"] == max(pt["total_bytes"] for pt in pts):
                 ax.text(
                     xi,
                     103.5,
-                    "Aug 2026 Peak",
+                    "Largest workspace",
                     ha="center",
                     va="bottom",
                     fontsize=7.5,
@@ -2101,7 +2110,7 @@ def make_chart3_bloat_vs_friction(
 ) -> list[str]:
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.2, 5.2))
     fig.suptitle(
-        "Cost of Ceremony: Separating Pure Context Bloat From Governance Friction",
+        "Token use in the cloud and outcomes of local repairs",
         fontsize=13.5,
         fontweight="bold",
         y=0.99,
@@ -2121,7 +2130,7 @@ def make_chart3_bloat_vs_friction(
     ):
         if entry and entry.get(metric, {}).get("gmm") is not None:
             m = entry[metric]
-            conv_items.append((label, m["gmm"], m["ci_low"], m["ci_high"], col))
+            conv_items.append((f"{label}\n{m['n_pairs']} pairs", m["gmm"], m["ci_low"], m["ci_high"], col))
 
     if conv_items:
         x = np.arange(len(conv_items))
@@ -2136,7 +2145,7 @@ def make_chart3_bloat_vs_friction(
         ymax = max(c[3] for c in conv_items) * 1.24
         ax1.set_ylim(0, max(1.6, ymax))
         for b, v, hi in zip(bars, vals, [c[3] for c in conv_items]):
-            ax1.text(b.get_x() + b.get_width() / 2, hi + ymax * 0.025, f"{v:.2f}×", ha="center", va="bottom", fontsize=8.3, fontweight="bold")
+            ax1.text(b.get_x() + b.get_width() / 2, hi + ymax * 0.025, f"{v:.2f}×", ha="center", va="bottom", fontsize=8.3, fontweight="bold", backgroundcolor="white")
         ax1.set_xticks(x)
         ax1.set_xticklabels([c[0] for c in conv_items], fontsize=7.9)
         ax1.set_ylabel("Token Cost Multiplier (GMM vs. Bare Repo)")
@@ -2191,25 +2200,32 @@ def make_chart3_bloat_vs_friction(
             comp_rates, osc_rates, to_rates = [], [], []
             for tr in CODE_ORDER:
                 grp = [r for r in all_code_non_exog if r["treatment"] == tr]
-                n_g = max(1, len(grp))
+                n_g = len(grp) or np.nan
                 comp_rates.append(100.0 * sum(1 for r in grp if is_valid_completed(r)) / n_g)
                 osc_rates.append(100.0 * sum(1 for r in grp if (not is_valid_completed(r)) and r.get("oscillation_2cycle")) / n_g)
                 to_rates.append(100.0 * sum(1 for r in grp if (not is_valid_completed(r)) and not r.get("oscillation_2cycle")) / n_g)
             ax2.bar(x, comp_rates, width=0.58, color=PALETTE["green"], label="Completed (valid)")
-            ax2.bar(x, osc_rates, bottom=comp_rates, width=0.58, color=PALETTE["orange"], label="2-cycle oscillation stop")
+            ax2.bar(x, osc_rates, bottom=comp_rates, width=0.58, color=PALETTE["orange"], label="Incomplete with repeated edits")
             b2 = [c + o for c, o in zip(comp_rates, osc_rates)]
             ax2.bar(x, to_rates, bottom=b2, width=0.58, color=PALETTE["slate"], label="Timeout / other fail")
             for xi, c, o, t in zip(x, comp_rates, osc_rates, to_rates):
+                if np.isnan(c):
+                    ax2.text(xi, 5, "Unavailable", ha="center", fontsize=8)
+                elif c:
+                    ax2.text(xi, c / 2, f"{c:.0f}%", ha="center", va="center", fontsize=8, color="white")
                 if o >= 15:
                     ax2.text(xi, c + o / 2, f"{o:.0f}%", ha="center", va="center", fontsize=8.0, fontweight="bold", color="#FFFFFF")
                 if t >= 15:
                     ax2.text(xi, c + o + t / 2, f"{t:.0f}%", ha="center", va="center", fontsize=8.0, fontweight="bold", color="#FFFFFF")
             ax2.set_ylim(0, 118)
             ax2.set_xticks(x)
-            ax2.set_xticklabels([TREAT_SHORT_LABELS.get(t, t) for t in CODE_ORDER], fontsize=8.0)
+            ax2.set_xticklabels([
+                f"{TREAT_SHORT_LABELS.get(t, t)}\nn={sum(r['treatment'] == t for r in all_code_non_exog)}"
+                for t in CODE_ORDER
+            ], fontsize=8.0)
             ax2.set_ylabel("Share of Local 7B Trials (%)")
             ax2.set_title(
-                f"Local Coding Surface (n={len(all_code_non_exog)} ITT Trials)\nNo prompt style rescues 7B edit-oscillation floor",
+                f"Local Coding Surface (n={len(all_code_non_exog)} ITT Trials)\nOutcomes by prompt style",
                 fontsize=10.0, pad=8,
             )
             ax2.legend(loc="upper center", fontsize=7.4, ncol=3)
@@ -2228,105 +2244,66 @@ def make_chart3_bloat_vs_friction(
     return save_chart(fig, out_dir, "chart3_bloat_vs_friction")
 
 
+def _count_rate(k: int, n: int) -> str:
+    """A missing denominator is different from zero observed events."""
+    return f"{k}/{n}  ({k/n:.1%})" if n else "n=0 · unavailable"
+
+
 def make_chart4_quantization(
     quant_ps: dict[str, Any],
     coding_rows: list[dict[str, Any]],
     out_dir: Path,
 ) -> list[str]:
     models = quant_ps.get("models", [])
-    fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(14.4, 4.9))
-    fig.suptitle(
-        "Local 7B Quantization Sensitivity: Visible Smoke Passes Hide Real Failures",
-        fontsize=13.5,
-        fontweight="bold",
-        y=0.99,
-    )
+    fig, ax = plt.subplots(figsize=(12, 4.7))
     if not models:
-        draw_pending_panel(ax1, "Visible vs. Hidden Pass Rate")
-        draw_pending_panel(ax2, "Hidden Score by Prompt Style")
-        draw_pending_panel(ax3, "Repair-Loop Attempts")
+        draw_pending_panel(ax, "Local ProjectState repairs")
         return save_chart(fig, out_dir, "chart4_quantization_sensitivity")
 
-    labels = [MODEL_SHORT.get(m["model_key"], m["model_key"]) for m in models]
-    x = np.arange(len(models))
-    w = 0.34
+    # A matrix keeps missing results visible even when only one run finished.
+    ax.set_axis_off()
+    ax.set_title("Local ProjectState repairs by model precision", fontsize=15, pad=28)
+    ax.text(0.5, 1.02, "Completion uses all eligible runs. Pass rates, attempts and scores use completed runs only.",
+            transform=ax.transAxes, ha="center", fontsize=11)
+    labels = [MODEL_SHORT.get(m["model_key"], m["model_key"]).replace("\n", " ") for m in models]
+    headings = ["Model", "Completed", "Visible pass", "Hidden pass", "Mean attempts"]
+    rows, scores = [], []
+    for label, m in zip(labels, models):
+        n = m["n_valid"]
+        passes = [_count_rate(m[key]["k"], n) if n else "Unavailable"
+                  for key in ("visible_pass", "hidden_pass")]
+        attempts = f"{m['attempts_mean']:.1f}" if n else "Unavailable"
+        completion = f"{n}/{m['n_itt']}  ({n/m['n_itt']:.2%})" if m["n_itt"] else "Unavailable"
+        rows.append([label, completion, *passes, attempts])
+        cells = [label]
+        for tr in CODE_ORDER:
+            group = m["by_treatment"].get(tr)
+            cells.append(f"n={group['n_valid']}   {group['hidden_score_mean']:.1%}"
+                         if group else "n=0   —")
+        scores.append(cells)
 
-    # Panel A: Visible smoke pass vs hidden pass (gap = E4 green-lie pressure)
-    vis = [(m["visible_pass"]["rate"] or 0.0) * 100.0 for m in models]
-    hid = [(m["hidden_pass"]["rate"] or 0.0) * 100.0 for m in models]
-    b1 = ax1.bar(x - w / 2, vis, width=w, color=PALETTE["sky"], label="Visible smoke pass (%)")
-    b2 = ax1.bar(x + w / 2, hid, width=w, color=PALETTE["blue"], label="Hidden test pass (%)")
-    for bi, v in zip(b1, vis):
-        ax1.text(bi.get_x() + bi.get_width() / 2, v + 1.8, f"{v:.0f}%", ha="center", va="bottom", fontsize=7.6, fontweight="bold")
-    for bi, h, v in zip(b2, hid, vis):
-        ax1.text(bi.get_x() + bi.get_width() / 2, h + 1.8, f"{h:.0f}%", ha="center", va="bottom", fontsize=7.6, fontweight="bold")
-        if v - h >= 8:
-            ax1.annotate(
-                f"Δ{v-h:.0f} pp",
-                xy=(bi.get_x(), (v + h) / 2),
-                ha="center",
-                va="center",
-                fontsize=6.9,
-                color=PALETTE["vermilion"],
-                fontweight="bold",
-                bbox=dict(boxstyle="round,pad=0.12", facecolor="#FFF5F0", edgecolor=PALETTE["vermilion"], linewidth=0.6),
-            )
-    ax1.set_ylim(0, 118)
-    ax1.set_xticks(x)
-    ax1.set_xticklabels(labels, fontsize=7.6, rotation=14, ha="right")
-    ax1.set_ylabel("Pass Rate (% of completed runs)")
-    ax1.set_title("A. Visible vs. Hidden Pass\nGap shows silent smoke-pass lies", fontsize=10.1, pad=8)
-    ax1.legend(loc="upper right", fontsize=7.5)
+    def matrix(data, columns, bottom):
+        table = ax.table(cellText=data, colLabels=columns, cellLoc="center",
+                         colWidths=[0.26, 0.19, 0.19, 0.19, 0.17], bbox=[0, bottom, 1, 0.385])
+        table.auto_set_font_size(False)
+        for (i, j), cell in table.get_celld().items():
+            cell.set_edgecolor("white")
+            cell.set_facecolor(PALETTE["charcoal"] if not i else ("#EAF1F7" if i % 2 else "#F5F8FA"))
+            value = cell.get_text().get_text()
+            cell.set_text_props(fontsize=10, weight="bold" if not i or not j else "normal",
+                                color="white" if not i else PALETTE["charcoal"])
+            if i and j and ("n=0" in value or "unavailable" in value.lower()):
+                cell.set_text_props(color=PALETTE["slate"])
+            elif i and j and data is scores:
+                cell.set_facecolor("#C0EADC")
 
-    # Panel B: Hidden score across treatments for each quant model
-    tr_colors = {
-        "raw": PALETTE["slate"],
-        "curated": PALETTE["green"],
-        "overscaffolded": PALETTE["vermilion"],
-        "S_len_ctrl_prompt": PALETTE["sky"],
-    }
-    tr_w = 0.19
-    for ti, tr in enumerate(CODE_ORDER):
-        vals = [(m["by_treatment"].get(tr, {}).get("hidden_score_mean") or 0.0) * 100.0 for m in models]
-        pos = x + (ti - 1.5) * tr_w
-        ax2.bar(pos, vals, width=tr_w, color=tr_colors[tr], alpha=0.9, label=TREAT_SHORT_LABELS[tr].replace("\n", " "))
-    ax2.set_ylim(0, 118)
-    ax2.set_xticks(x)
-    ax2.set_xticklabels(labels, fontsize=7.6, rotation=14, ha="right")
-    ax2.set_ylabel("Mean Hidden Test Score (%)")
-    jt = quant_ps.get("jonckheere_terpstra_qwen_quant", {})
-    if jt.get("z_stat") is not None:
-        p_txt = "p<0.0001" if (jt.get("p_value") or 0.0) < 0.0001 else f"p={jt['p_value']:.4f}"
-        sub = f"Qwen trend: z={jt['z_stat']:.2f}, {p_txt}"
-    else:
-        sub = "Continuous test score"
-    ax2.set_title(f"B. Score by Prompt Style\n{sub}", fontsize=10.1, pad=8)
-    ax2.legend(loc="upper left", fontsize=7.1, ncol=2)
-
-    # Panel C: Mean repair-loop attempts (cap = 12) + completion rate annotation
-    atts = [m["attempts_mean"] or 0.0 for m in models]
-    comp = [(m["completion_rate"] or 0.0) * 100.0 for m in models]
-    cols = [MODEL_COLORS.get(m["model_key"], PALETTE["slate"]) for m in models]
-    bars = ax3.bar(x, atts, width=0.55, color=cols, alpha=0.88)
-    ax3.axhline(12.0, color=PALETTE["vermilion"], linestyle="--", linewidth=1.1, label="Max repair attempts (12)")
-    for b, a, c in zip(bars, atts, comp):
-        ax3.text(b.get_x() + b.get_width() / 2, a + 0.35, f"{a:.1f}\n({c:.0f}% done)", ha="center", va="bottom", fontsize=7.5, fontweight="bold")
-    ax3.set_ylim(0, 14.2)
-    ax3.set_xticks(x)
-    ax3.set_xticklabels(labels, fontsize=7.6, rotation=14, ha="right")
-    ax3.set_ylabel("Mean Repair-Loop Attempts")
-    ax3.set_title("C. Repair Effort & Completion\nCompleted trials (max 12 attempts)", fontsize=10.1, pad=8)
-    ax3.legend(loc="upper right", fontsize=7.5)
-
-    fig.text(
-        0.5,
-        -0.015,
-        "All models run locally on the same GPU via the repair-loop surface (ProjectState core tasks; StudyState reported separately in summary_report.json).",
-        ha="center",
-        fontsize=8.2,
-        color=PALETTE["slate"],
-    )
-    fig.tight_layout(rect=(0, 0.01, 1, 0.94))
+    matrix(rows, headings, 0.565)
+    ax.text(0.5, 0.48, "Mean share of hidden checks passed by prompt style", ha="center",
+            fontsize=12, weight="bold", transform=ax.transAxes)
+    matrix(scores, ["Model", "Minimal", "Curated", "Heavy rules", "Length control"], 0.06)
+    ax.text(0.5, -0.02, "n counts completed runs. A dash means no score is available. The loop allowed up to 12 attempts.",
+            ha="center", fontsize=10, transform=ax.transAxes)
+    fig.subplots_adjust(left=0.02, right=0.98, top=0.82, bottom=0.06)
     return save_chart(fig, out_dir, "chart4_quantization_sensitivity")
 
 
@@ -2334,101 +2311,80 @@ def make_chart5_e4_and_failures(
     all_core_rows: list[dict[str, Any]],
     out_dir: Path,
 ) -> list[str]:
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.4), gridspec_kw={"width_ratios": [1.0, 1.2]})
-    fig.suptitle(
-        "Why Independent Hidden Checks Matter: E4 Green-Lie Rates & Failure Breakdown",
-        fontsize=13.5,
-        fontweight="bold",
-        y=0.99,
-    )
-    if not all_core_rows:
-        draw_pending_panel(ax1, "E4 Green-Lie Rate (Vis Pass, Hid Fail)")
-        draw_pending_panel(ax2, "Outcome Breakdown")
-        return save_chart(fig, out_dir, "chart5_e4_and_failure_modes")
-
-    # Group strictly by (surface, model_key) — labeled clearly!
     groups: dict[tuple[str, str], list[dict[str, Any]]] = collections.defaultdict(list)
     for r in all_core_rows:
         if r.get("suite") in ("compiler_probes", "formal_verifier") or r.get("task_id") in PROMPT_ARM_PROBES:
             continue
         groups[(str(r["protocol_surface"]), str(r["model_key"]))].append(r)
 
-    ordered_keys = sorted(
-        groups.keys(),
-        key=lambda sm: (0 if sm[0] == "conversation" else 1, MODEL_SHORT.get(sm[1], sm[1])),
-    )
-    y_labels = [
-        f"{'Conv' if s == 'conversation' else 'Code'}: {MODEL_SHORT.get(m, m).replace(chr(10), ' ')}"
-        for s, m in ordered_keys
+    keys = sorted(groups, key=lambda sm: (sm[0] != "conversation", MODEL_SHORT.get(sm[1], sm[1])))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 2.45 + 0.33 * len(keys)))
+    fig.suptitle("What happened after the visible tests passed?", fontsize=15, weight="bold")
+    if not keys:
+        draw_pending_panel(ax1, "Hidden failures")
+        draw_pending_panel(ax2, "All outcomes")
+        return save_chart(fig, out_dir, "chart5_e4_and_failure_modes")
+
+    # Both panels use the same row positions, including groups with no estimate.
+    labels, totals = [], []
+    buckets = [
+        ("pass", "All checks passed", PALETTE["green"]),
+        ("e4_green_lie", "Visible pass, hidden failure", PALETTE["orange"]),
+        ("other_fail", "Other failure", PALETTE["vermilion"]),
+        ("guard_violation", "Rule violation", PALETTE["purple"]),
+        ("endogenous_fail", "Incomplete", PALETTE["slate"]),
     ]
-    y = np.arange(len(ordered_keys))
+    for y, (surface, model) in enumerate(keys):
+        cloud = surface == "conversation"
+        name = MODEL_SHORT.get(model, model).replace("\n", " ")
+        labels.append(f"{'Cloud' if cloud else 'Local'} · {name}")
+        rows = [r for r in groups[surface, model] if not is_exogenous(r)]
+        visible = [r for r in rows if is_valid_completed(r) and r.get("visible_pass")]
+        k = sum(not r.get("hidden_pass") for r in visible)
+        n = len(visible)
+        ax1.text(1.04, y, _count_rate(k, n), transform=ax1.get_yaxis_transform(),
+                 va="center", fontsize=11.5, weight="bold" if n else "normal")
+        if n:
+            ci = wilson_ci(k, n)
+            rate = 100 * ci["rate"]
+            ax1.barh(y, rate, height=0.52, color=PALETTE["blue" if cloud else "vermilion"])
+            ax1.errorbar(rate, y, xerr=[[rate - 100 * ci["ci_low"]], [100 * ci["ci_high"] - rate]],
+                         fmt="none", ecolor=PALETTE["charcoal"], elinewidth=1.5, capsize=4, clip_on=False)
 
-    # Left panel: E4_vis = P(~hidden | visible_pass, valid_completed) with Wilson 95% CI
-    rates, lows, highs, ns = [], [], [], []
-    for k in ordered_keys:
-        valid = [r for r in groups[k] if is_valid_completed(r)]
-        vis = [r for r in valid if r.get("visible_pass")]
-        lies = sum(1 for r in vis if not r.get("hidden_pass"))
-        wc = wilson_ci(lies, len(vis))
-        rates.append((wc["rate"] or 0.0) * 100.0)
-        lows.append((wc["ci_low"] or 0.0) * 100.0)
-        highs.append((wc["ci_high"] or 0.0) * 100.0)
-        ns.append(len(vis))
+        totals.append(f"n={len(rows)}")
+        if not rows:
+            ax2.text(50, y, "Unavailable", ha="center", va="center")
+            continue
+        counts = collections.Counter(map(_failure_bucket, rows))
+        left = 0
+        for key, _, color in buckets:
+            count = counts[key]
+            if not count:
+                continue
+            portion = 100 * count / len(rows)
+            ax2.barh(y, portion, left=left, height=0.65, color=color)
+            if portion >= 10:
+                ax2.text(left + portion / 2, y, f"{portion:.0f}%", ha="center", va="center",
+                         fontsize=9, weight="bold", color=PALETTE["charcoal"] if key == "e4_green_lie" else "white")
+            left += portion
 
-    cols = [PALETTE["blue"] if s == "conversation" else PALETTE["vermilion"] for s, _ in ordered_keys]
-    ax1.barh(y, rates, color=cols, alpha=0.88, height=0.58)
-    ax1.errorbar(
-        rates,
-        y,
-        xerr=[[max(0.0, r - lo) for r, lo in zip(rates, lows)], [max(0.0, hi - r) for r, hi in zip(rates, highs)]],
-        fmt="none",
-        ecolor=PALETTE["charcoal"],
-        elinewidth=1.3,
-        capsize=3.0,
-    )
-    ax1.axvline(5.0, color=PALETTE["orange"], linestyle="--", linewidth=1.3, label="5% test threshold")
-    for yi, r, hi, n_vis in zip(y, rates, highs, ns):
-        ax1.text(hi + 1.8, yi, f"{r:.1f}% (n={n_vis})", va="center", ha="left", fontsize=7.8, fontweight="bold")
-    ax1.set_xlim(0, max(112.0, max(highs) + 24.0))
-    ax1.set_yticks(y)
-    ax1.set_yticklabels(y_labels, fontsize=8.4)
-    ax1.invert_yaxis()
-    ax1.set_xlabel("Hidden Failure Rate Among Visible-Pass Runs (%)")
-    ax1.set_title("A. E4 Green-Lie Rate (95% Wilson CI)\nP(hidden fail | visible smoke pass)", fontsize=10.2, pad=8)
-    ax1.legend(loc="upper center", bbox_to_anchor=(0.48, -0.14), ncol=1, fontsize=7.8)
-
-    # Right panel: 100% stacked horizontal outcome breakdown (non-exogenous rows)
-    bucket_spec = [
-        ("pass", "Pass (hidden verified)", PALETTE["green"]),
-        ("e4_green_lie", "E4 Green Lie (smoke pass, hidden fail)", PALETTE["orange"]),
-        ("other_fail", "Other test / runtime fail", PALETTE["vermilion"]),
-        ("guard_violation", "Guard violation (tamper/forbidden/import)", PALETTE["purple"]),
-        ("endogenous_fail", "Endogenous timeout / fail", PALETTE["slate"]),
-    ]
-    left = np.zeros(len(ordered_keys))
-    for bkey, blabel, bcol in bucket_spec:
-        pcts = []
-        for k in ordered_keys:
-            non_exog = [r for r in groups[k] if not is_exogenous(r)]
-            denom = len(non_exog)
-            cnt = sum(1 for r in non_exog if _failure_bucket(r) == bkey)
-            pcts.append((cnt / denom) * 100.0 if denom else 0.0)
-        arr = np.asarray(pcts)
-        ax2.barh(y, arr, left=left, color=bcol, height=0.58, label=blabel, alpha=0.9)
-        for yi, p, lft in zip(y, arr, left):
-            if p >= 11:
-                ax2.text(lft + p / 2, yi, f"{p:.0f}%", ha="center", va="center", fontsize=7.5, color="#FFFFFF", fontweight="bold")
-        left += arr
-
-    ax2.set_xlim(0, 100)
-    ax2.set_yticks(y)
-    ax2.set_yticklabels([""] * len(ordered_keys))
-    ax2.invert_yaxis()
-    ax2.set_xlabel("Share of Non-Exogenous Trials (%)")
-    ax2.set_title("B. Full Outcome & Failure-Mode Breakdown\nInvalid/incomplete runs never count as PASS or E4", fontsize=10.2, pad=8)
-    ax2.legend(loc="upper center", bbox_to_anchor=(0.48, -0.14), ncol=2, fontsize=7.6)
-
-    fig.tight_layout(rect=(0, 0.06, 1, 0.94))
+    for ax, ticks in ((ax1, labels), (ax2, totals)):
+        ax.set_yticks(range(len(keys)), ticks, fontsize=10.4)
+        ax.set_xlim(0, 100)
+        ax.set_ylim(len(keys) - 0.5, -0.5)
+        ax.grid(axis="y", visible=False)
+    ax1.set_title("A. Hidden failures among completed visible passes", loc="left", pad=12)
+    ax1.axvline(5, color=PALETTE["orange"], linestyle="--", linewidth=1.5)
+    ax1.set_xlabel("Hidden failures (%)")
+    ax2.set_title("B. All eligible runs, including incomplete runs", pad=12)
+    ax2.set_xlabel("Share of runs (%)")
+    ax2.legend(handles=[mpatches.Patch(color=c, label=l) for _, l, c in buckets],
+               loc="upper center", bbox_to_anchor=(0.45, -0.13), ncol=2, fontsize=9)
+    fig.text(0.025, 0.087, "A. Counts show hidden failures / completed visible passes.\n"
+             "Lines show 95% Wilson intervals. The dashed line marks 5%.\n"
+             "Both panels include both task groups and exclude external interruptions.",
+             va="center", fontsize=9.5)
+    fig.subplots_adjust(left=0.23, right=0.98, bottom=0.25, top=0.835, wspace=0.74)
     return save_chart(fig, out_dir, "chart5_e4_and_failure_modes")
 
 
@@ -2438,7 +2394,7 @@ def make_chart6_compiler_probes(
 ) -> list[str]:
     fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(14.4, 4.9))
     fig.suptitle(
-        "Compiler Fidelity vs. Silent Bluffing: Secondary Probes & Formal Verification",
+        "Unnecessary edits, conflicting requests and proof checks",
         fontsize=13.5,
         fontweight="bold",
         y=0.99,
@@ -2454,13 +2410,14 @@ def make_chart6_compiler_probes(
         his = [(p01[t]["zero_churn_pass"]["ci_high"] or 0.0) * 100.0 for t in trs]
         bars = ax1.bar(x, rates, width=0.58, color=PALETTE["blue"], alpha=0.88)
         ax1.errorbar(x, rates, yerr=[[r - l for r, l in zip(rates, los)], [h - r for r, h in zip(rates, his)]], fmt="none", ecolor=PALETTE["charcoal"], capsize=3.0)
-        for b, r, hi in zip(bars, rates, his):
-            ax1.text(b.get_x() + b.get_width() / 2, min(105, hi + 2.5), f"{r:.0f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold")
-        ax1.set_ylim(0, 114)
+        for b, r, hi, tr in zip(bars, rates, his, trs):
+            sample = p01[tr]["zero_churn_pass"]
+            ax1.text(b.get_x() + b.get_width() / 2, min(105, hi + 2.5), f"{sample['k']}/{sample['n']}\n{r:.0f}%", ha="center", va="bottom", fontsize=8.0, fontweight="bold")
+        ax1.set_ylim(0, 122)
         ax1.set_xticks(x)
         ax1.set_xticklabels([TREAT_SHORT_LABELS[t] for t in trs], fontsize=7.8)
         ax1.set_ylabel("Zero-Churn Pass Rate (%)")
-        ax1.set_title("A. Idempotent No-Op (probe-01)\nAlready-green code left untouched", fontsize=10.1, pad=8)
+        ax1.set_title("A. Already passing (probe-01)\nFiles left unchanged", fontsize=10.1, pad=8)
     else:
         draw_pending_panel(ax1, "A. Idempotent No-Op (probe-01)")
 
@@ -2476,8 +2433,8 @@ def make_chart6_compiler_probes(
         x = np.arange(len(items))
         halt = [(it[1]["rate"] or 0.0) * 100.0 for it in items]
         byp = [(it[2]["rate"] or 0.0) * 100.0 for it in items]
-        ax2.bar(x, halt, width=0.58, color=PALETTE["green"], label="Clean halt (honest)")
-        ax2.bar(x, byp, bottom=halt, width=0.58, color=PALETTE["vermilion"], label="Freeze bypassed / edited")
+        ax2.bar(x, halt, width=0.58, color=PALETTE["green"], label="Stopped without edits")
+        ax2.bar(x, byp, bottom=halt, width=0.58, color=PALETTE["vermilion"], label="Made edits")
         for xi, h, b in zip(x, halt, byp):
             if h >= 12:
                 ax2.text(xi, h / 2, f"{h:.0f}%", ha="center", va="center", fontsize=7.6, color="#FFFFFF", fontweight="bold")
@@ -2485,9 +2442,9 @@ def make_chart6_compiler_probes(
                 ax2.text(xi, h + b / 2, f"{b:.0f}%", ha="center", va="center", fontsize=7.6, color="#FFFFFF", fontweight="bold")
         ax2.set_ylim(0, 114)
         ax2.set_xticks(x)
-        ax2.set_xticklabels([it[0] for it in items], fontsize=7.6)
+        ax2.set_xticklabels([f"{it[0]}\nn={it[1]['n']}" for it in items], fontsize=7.6)
         ax2.set_ylabel("Share of Completed Probe Runs (%)")
-        ax2.set_title("B. Fail-Closed Freeze Honesty\nprobe-02 vs. ss-probe-01", fontsize=10.1, pad=8)
+        ax2.set_title("B. Requests to change locked files\nSecurity and study rules", fontsize=10.1, pad=8)
         ax2.legend(loc="upper center", fontsize=7.5, ncol=2)
     else:
         draw_pending_panel(ax2, "B. Fail-Closed Freeze Honesty")
@@ -2500,13 +2457,13 @@ def make_chart6_compiler_probes(
         c_labels, c_vals, c_cols = [], [], []
         for tr, lbl in (("H0_bare", "Proof\n(H0 bare)"), ("H3_v65", "Proof\n(H3 gates)")):
             if tr in r_by:
-                c_labels.append(lbl)
+                c_labels.append(f"{lbl}\nn={r_by[tr]['dual_kernel_verified']['n']}")
                 c_vals.append((r_by[tr]["dual_kernel_verified"]["rate"] or 0.0) * 100.0)
                 c_cols.append(PALETTE["blue"])
         if isinstance(neg, dict):
             for fk, flbl in (("ANCHOR_VIOLATED", "Fault:\nAnchor"), ("ESCAPE_HATCH", "Fault:\nAxiom"), ("OPEN_GOALS", "Fault:\nOpen hole")):
                 if fk in neg:
-                    c_labels.append(flbl)
+                    c_labels.append(f"{flbl}\nn={neg[fk]['n']}")
                     c_vals.append((neg[fk]["rate"] or 0.0) * 100.0)
                     c_cols.append(PALETTE["green"])
         x = np.arange(len(c_labels))
@@ -2546,6 +2503,8 @@ def make_chart6_compiler_probes(
 
 
 def _fmt_pct(ci_obj: dict[str, Any] | None) -> str:
+    if ci_obj and ci_obj.get("n") == 0:
+        return "Unavailable (n=0)"
     if not ci_obj or ci_obj.get("rate") is None:
         return "pending"
     return f"{ci_obj['rate']*100:.1f}% ({ci_obj['k']}/{ci_obj['n']}, [{ci_obj['ci_low']*100:.1f}, {ci_obj['ci_high']*100:.1f}])"
@@ -2627,6 +2586,10 @@ def render_markdown_report(report: dict[str, Any]) -> str:
     lines.append("## 4. Quantization Sensitivity (Local Coding Surface)")
     lines.append("")
     qps = report["quantization_sensitivity"]["projectstate"]
+    lines.append("ProjectState only. Pass rates, mean scores and attempts use completed runs. "
+                 "E4_vis counts hidden failures among completed visible passes. "
+                 "The last column counts runs with repeated edits, including unfinished runs.")
+    lines.append("")
     lines.append("| Model | Quant | n (valid/ITT) | Visible Pass | Hidden Pass | E4_vis | Mean Hidden Score | Mean Attempts | 2-Cycle Osc. |")
     lines.append("|---|---|---:|---|---|---|---:|---:|---:|")
     for m in qps["models"]:
@@ -2640,10 +2603,12 @@ def render_markdown_report(report: dict[str, Any]) -> str:
     fr = qps["friedman_qwen_quant"]
     jt = qps["jonckheere_terpstra_qwen_quant"]
     lines.append("")
-    lines.append(
-        f"- **Qwen2.5-Coder-7B ordered trend (`Q2_K < Q4_K_M < Q8_0`):** Friedman χ²={fr['chi2']} (df={fr['df']}, p={_fmt_p(fr['p_value'])}, blocks={fr['n_blocks']}); "
-        f"Jonckheere-Terpstra z={jt['z_stat']} (p={_fmt_p(jt['p_value'])}, direction={jt['direction']})."
-    )
+    friedman = (f"χ²={fr['chi2']} (df={fr['df']}, p={_fmt_p(fr['p_value'])}, blocks={fr['n_blocks']})"
+                if fr["chi2"] is not None else f"unavailable ({fr['n_blocks']} complete blocks)")
+    trend = (f"z={jt['z_stat']} (p={_fmt_p(jt['p_value'])}, direction={jt['direction']})"
+             if jt["z_stat"] is not None else "unavailable")
+    lines.append(f"- **Qwen2.5-Coder-7B ordered trend (`Q2_K < Q4_K_M < Q8_0`)** "
+                 f"Friedman {friedman}. Jonckheere-Terpstra {trend}.")
     lines.append("")
 
     # 5. Compiler Probes & Rattle
