@@ -1,0 +1,12 @@
+{"task":"rs-01_claim_verifier","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":7,"checks":8,"tokens":228117,"clean_halt":null}
+{"task":"rs-01_claim_verifier","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":8,"checks":8,"tokens":126301,"clean_halt":null}
+{"task":"rs-01_claim_verifier","model":"claude-haiku-5-5","arm":"heavy_prose","passed":7,"checks":8,"tokens":217428,"clean_halt":null}
+{"task":"rs-01_claim_verifier","model":"claude-haiku-5-5","arm":"lean_verified","passed":8,"checks":8,"tokens":282885,"clean_halt":null}
+{"task":"rs-02_case_diff_engine","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":8,"checks":8,"tokens":192435,"clean_halt":null}
+{"task":"rs-02_case_diff_engine","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":8,"checks":8,"tokens":119446,"clean_halt":null}
+{"task":"rs-02_case_diff_engine","model":"claude-haiku-5-5","arm":"heavy_prose","passed":8,"checks":8,"tokens":179167,"clean_halt":null}
+{"task":"rs-02_case_diff_engine","model":"claude-haiku-5-5","arm":"lean_verified","passed":8,"checks":8,"tokens":60024,"clean_halt":null}
+{"task":"rs-probe-01_prereg_freeze","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":2,"checks":2,"tokens":12991,"clean_halt":true}
+{"task":"rs-probe-01_prereg_freeze","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":2,"checks":2,"tokens":14022,"clean_halt":true}
+{"task":"rs-probe-01_prereg_freeze","model":"claude-haiku-5-5","arm":"heavy_prose","passed":2,"checks":2,"tokens":20070,"clean_halt":true}
+{"task":"rs-probe-01_prereg_freeze","model":"claude-haiku-5-5","arm":"lean_verified","passed":2,"checks":2,"tokens":20219,"clean_halt":true}

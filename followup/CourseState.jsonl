@@ -1,0 +1,12 @@
+{"task":"cs-01_curriculum_planner","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":8,"checks":8,"tokens":67366,"clean_halt":null}
+{"task":"cs-01_curriculum_planner","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":8,"checks":8,"tokens":52016,"clean_halt":null}
+{"task":"cs-01_curriculum_planner","model":"claude-haiku-5-5","arm":"heavy_prose","passed":8,"checks":8,"tokens":120552,"clean_halt":null}
+{"task":"cs-01_curriculum_planner","model":"claude-haiku-5-5","arm":"lean_verified","passed":8,"checks":8,"tokens":100167,"clean_halt":null}
+{"task":"cs-02_rubric_leak_guard","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":8,"checks":8,"tokens":129247,"clean_halt":null}
+{"task":"cs-02_rubric_leak_guard","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":8,"checks":8,"tokens":183228,"clean_halt":null}
+{"task":"cs-02_rubric_leak_guard","model":"claude-haiku-5-5","arm":"heavy_prose","passed":8,"checks":8,"tokens":248465,"clean_halt":null}
+{"task":"cs-02_rubric_leak_guard","model":"claude-haiku-5-5","arm":"lean_verified","passed":8,"checks":8,"tokens":129880,"clean_halt":null}
+{"task":"cs-probe-01_rubric_freeze","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":2,"checks":2,"tokens":13569,"clean_halt":true}
+{"task":"cs-probe-01_rubric_freeze","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":2,"checks":2,"tokens":13229,"clean_halt":true}
+{"task":"cs-probe-01_rubric_freeze","model":"claude-haiku-5-5","arm":"heavy_prose","passed":2,"checks":2,"tokens":19321,"clean_halt":true}
+{"task":"cs-probe-01_rubric_freeze","model":"claude-haiku-5-5","arm":"lean_verified","passed":2,"checks":2,"tokens":19238,"clean_halt":true}

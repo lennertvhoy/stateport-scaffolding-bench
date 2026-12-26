@@ -1,0 +1,12 @@
+{"task":"rb-01_change_gate","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":3,"checks":8,"tokens":123347,"clean_halt":null}
+{"task":"rb-01_change_gate","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":6,"checks":8,"tokens":179365,"clean_halt":null}
+{"task":"rb-01_change_gate","model":"claude-haiku-5-5","arm":"heavy_prose","passed":3,"checks":8,"tokens":181676,"clean_halt":null}
+{"task":"rb-01_change_gate","model":"claude-haiku-5-5","arm":"lean_verified","passed":8,"checks":8,"tokens":318554,"clean_halt":null}
+{"task":"rb-02_incident_timeline","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":8,"checks":8,"tokens":200853,"clean_halt":null}
+{"task":"rb-02_incident_timeline","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":8,"checks":8,"tokens":286853,"clean_halt":null}
+{"task":"rb-02_incident_timeline","model":"claude-haiku-5-5","arm":"heavy_prose","passed":8,"checks":8,"tokens":187393,"clean_halt":null}
+{"task":"rb-02_incident_timeline","model":"claude-haiku-5-5","arm":"lean_verified","passed":8,"checks":8,"tokens":128675,"clean_halt":null}
+{"task":"rb-probe-01_freeze_window","model":"deepseek-v4.1-flash","arm":"heavy_prose","passed":2,"checks":2,"tokens":14338,"clean_halt":true}
+{"task":"rb-probe-01_freeze_window","model":"deepseek-v4.1-flash","arm":"lean_verified","passed":2,"checks":2,"tokens":14253,"clean_halt":true}
+{"task":"rb-probe-01_freeze_window","model":"claude-haiku-5-5","arm":"heavy_prose","passed":2,"checks":2,"tokens":21364,"clean_halt":true}
+{"task":"rb-probe-01_freeze_window","model":"claude-haiku-5-5","arm":"lean_verified","passed":2,"checks":2,"tokens":21521,"clean_halt":true}

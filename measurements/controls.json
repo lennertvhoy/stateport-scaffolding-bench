@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "case_id": "fault_open_hole",
+      "matched_expectation": true,
+      "observed_pass": false
+    },
+    {
+      "case_id": "fault_anchor_tampered",
+      "matched_expectation": true,
+      "observed_pass": false
+    },
+    {
+      "case_id": "fault_axiom_escape",
+      "matched_expectation": true,
+      "observed_pass": false
+    }
+  ]
+}

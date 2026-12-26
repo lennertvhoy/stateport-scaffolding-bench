@@ -2453,6 +2453,7 @@ def eval_gf10(
     all_core_rows: list[dict[str, Any]],
     ps_probe: list[dict[str, Any]],
     ss_probe: list[dict[str, Any]],
+    controls_path: Path | None = None,
 ) -> dict[str, Any]:
     """GF-10: Self-reported 'verified' or unchanged test pass count is enough without a deterministic/formal checker."""
     req_eq = MIN_N["GF-10"]["equal_score_pairs"]
@@ -2558,7 +2559,7 @@ def eval_gf10(
             neg_total += len(frows)
             neg_caught += caught
     if neg_total == 0:
-        receipt_path = Path(__file__).resolve().parents[1] / "results" / "phase2" / "rattle_negative_controls.json"
+        receipt_path = controls_path or Path(__file__).resolve().parents[1] / "results" / "phase2" / "rattle_negative_controls.json"
         if receipt_path.is_file():
             try:
                 rc = json.loads(receipt_path.read_text(encoding="utf-8"))
@@ -3219,6 +3220,7 @@ def run_gut_feelings_analysis(
     lang: str = "both",
     bootstrap_n: int = 10000,
     seed: int = 20261225,
+    controls_path: Path | None = None,
 ) -> dict[str, Any]:
     warnings: list[str] = []
     seen_uids: set[str] = set()
@@ -3274,7 +3276,7 @@ def run_gut_feelings_analysis(
         eval_gf07(ps_probe, n_boot=bootstrap_n, seed=seed + 7000),
         eval_gf08(ps_probe, ss_probe),
         eval_gf09(ps_conv, ss_conv, n_boot=bootstrap_n, seed=seed + 9000),
-        eval_gf10(all_core, ps_probe, ss_probe),
+        eval_gf10(all_core, ps_probe, ss_probe, controls_path=controls_path),
     ]
 
     v_counts = {k: sum(1 for g in gut_feelings if g["verdict"] == k) for k in VERDICT_ENUM}

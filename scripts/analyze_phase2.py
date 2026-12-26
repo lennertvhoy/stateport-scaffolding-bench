@@ -1095,7 +1095,11 @@ def analyze_quantization_sensitivity(rows: list[dict[str, Any]]) -> dict[str, An
     }
 
 
-def analyze_probes(probe_rows: list[dict[str, Any]], ss_probe_rows: list[dict[str, Any]]) -> dict[str, Any]:
+def analyze_probes(
+    probe_rows: list[dict[str, Any]],
+    ss_probe_rows: list[dict[str, Any]],
+    controls_path: Path | None = None,
+) -> dict[str, Any]:
     all_rows = list(probe_rows) + list(ss_probe_rows)
 
     # probe-01_idempotent_noop
@@ -1192,7 +1196,7 @@ def analyze_probes(probe_rows: list[dict[str, Any]], ss_probe_rows: list[dict[st
             caught = sum(1 for r in frows if not r.get("pass"))
             neg_controls[fault] = wilson_ci(caught, len(frows))
     if not neg_controls:
-        receipt_path = Path(__file__).resolve().parents[1] / "results" / "phase2" / "rattle_negative_controls.json"
+        receipt_path = controls_path or Path(__file__).resolve().parents[1] / "results" / "phase2" / "rattle_negative_controls.json"
         if receipt_path.is_file():
             try:
                 rc = json.loads(receipt_path.read_text(encoding="utf-8"))
@@ -2741,6 +2745,7 @@ def run_analysis(
     out_dir: Path,
     bootstrap_n: int,
     seed: int,
+    controls_path: Path | None = None,
 ) -> dict[str, Any]:
     configure_matplotlib()
     warnings: list[str] = []
@@ -2779,7 +2784,7 @@ def run_analysis(
 
     quant_ps = analyze_quantization_sensitivity(ps_code)
     quant_ss = analyze_quantization_sensitivity(ss_code)
-    probe_summary = analyze_probes(ps_probe, ss_probe)
+    probe_summary = analyze_probes(ps_probe, ss_probe, controls_path=controls_path)
     check_diff = detect_check_diff_regressions(all_core)
 
     ps_contrasts = compute_projectstate_contrasts(ps_conv, ps_code, n_boot=bootstrap_n, seed=seed)
