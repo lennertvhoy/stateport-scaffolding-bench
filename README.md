@@ -15,7 +15,7 @@ Every benchmark run executes live inside **StatePort** (a local-first governed r
 - **Live Template Value A/B Round 1 (`PROMOTE` on both tracks, holdout-verified):** Compressing process prose while keeping every executable Python verifier lowered human-value loss `L(T)` on both **StudyState** (`0.4364 -> 0.3203`, `Delta L = -0.1161`, holdout `-0.1128`, `-94.8%` prose, all `40` verifiers kept) and **ProjectState** (`0.0444 -> 0.0254`, `Delta L = -0.0190`, holdout `-0.0342`, `-67.2%` prose, both verifiers kept).
 
 Companion publications:
-- English technical paper (HTML / Markdown / PDF): [stateport.dev/papers/stateport-empirical-benchmark-v1.0.html](https://stateport.dev/papers/stateport-empirical-benchmark-v1.0.html)
+- English technical paper (HTML / Markdown / PDF): [lennertvhoy.github.io/StatePort-Site/papers/stateport-empirical-benchmark-v1.0.html](https://lennertvhoy.github.io/StatePort-Site/papers/stateport-empirical-benchmark-v1.0.html)
 - Flemish/Dutch empirical essay: [lennertvhoy.github.io/harness-benchmark/](https://lennertvhoy.github.io/harness-benchmark/)
 
 ## Repository Layout
